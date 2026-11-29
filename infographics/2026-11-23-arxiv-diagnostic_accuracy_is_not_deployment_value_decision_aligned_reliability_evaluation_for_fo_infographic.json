@@ -1,19 +1,19 @@
 {
-  "key_insight": "Better uncertainty, calibration, or ranking diagnostics do not necessarily improve materials screening decisions or reduce DFT costs.",
-  "engineering_relevance": "Evaluate reliability interventions by how much DFT verification they avoid while preserving required recall of near-hull candidates.",
+  "key_insight": "Better reliability diagnostics do not necessarily improve materials screening; their value depends on whether acting on them reduces DFT verification while preserving required recall.",
+  "engineering_relevance": "Evaluate MLIP reliability interventions against screening cost and near-hull candidate recall, rather than relying on calibration or ranking metrics alone.",
   "method": [
-    "Evaluate MACE-MP, CHGNet, and Orb V3 for crystal-structure screening before DFT verification.",
-    "Test novelty detection, sparse DFT calibration, and chemistry-level ranking audits against a decision-aligned objective.",
-    "Use two-oracle analysis to distinguish misaligned reliability targets from finite-budget audit limitations."
+    "Evaluate MACE-MP, CHGNet, and Orb V3 for candidate crystal screening before DFT verification.",
+    "Test novelty detection, sparse DFT calibration, and chemistry-level ranking audits.",
+    "Use a DFT-avoidance objective at required recall and two-oracle analysis to examine decision alignment."
   ],
-  "evidence_signal": "Across all three interventions, diagnostic gains did not reliably improve screening; oracle analysis showed that model-selection value depended on whether screening used formation energies or hull-aligned predictions.",
-  "watch_item": "Sparse audit-based routing was not robustly beneficial in the evaluated settings, so deployment gains require validation against the actual screening objective and information-acquisition cost.",
+  "evidence_signal": "Across the three interventions, diagnostic gains did not reliably translate into better screening, and finite-budget audits failed to realize the oracle value in the evaluated hull-aligned setting.",
+  "watch_item": "Results depend on the screening objective: even perfect knowledge of average ranking reliability can select the wrong model under formation-energy screening.",
   "hashtags": [
     "#MaterialsDiscovery",
     "#MachineLearnedPotentials",
     "#DFT",
-    "#AIReliability",
-    "#DecisionAlignedEvaluation"
+    "#DecisionAlignedEvaluation",
+    "#AIReliability"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Diagnostic Accuracy Is Not Deployment Value: Decision-Aligned Reliability Evaluation for Foundation MLIPs in Materials Discovery",
   "paper_date": "2026-11-23",
   "paper_category": "Materials Discovery",
-  "generated_at": "2026-11-28T18:40:55",
+  "generated_at": "2026-11-29T18:59:51",
   "generator": "openai"
 }
