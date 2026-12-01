@@ -1,0 +1,26 @@
+{
+  "key_insight": "ERStream removes the neural activation memory bottleneck in charge-aware molecular dynamics by recomputing activations tile by tile without changing the trained potential.",
+  "engineering_relevance": "Memory-bounded GPU execution enables larger atomistic simulations of electrostatic, interfacial, and field-driven phenomena.",
+  "method": [
+    "Apply GPU streaming to learned-charge equivariant MACE-ER and DPA4C-ER potentials.",
+    "Discard forward activations before the global electrostatic solve, then recompute them per tile.",
+    "Evaluate long-range forces and Born-effective-charge response at every step."
+  ],
+  "evidence_signal": "The abstract reports 300 million water atoms on one B200 and 81 million on one RTX 5090 with one-layer MACE-ER, 7.8× speed-up on eight GPUs for a 2.1-million-atom solvated protein, and reproduction of SrTiO₃ phonon splitting and water-cluster infrared spectra.",
+  "watch_item": "Activation recomputation adds work, and the abstract does not quantify its runtime overhead or remaining memory demands beyond neural activations.",
+  "hashtags": [
+    "#AIMaterialsScience",
+    "#MolecularDynamics",
+    "#MachineLearningPotentials",
+    "#GPUComputing",
+    "#Electrostatics"
+  ],
+  "model": "gpt-6.1-sol",
+  "service_tier": "ultrafast",
+  "paper_id": "2026-11-27-arxiv-scaling_charge_aware_machine_learning_molecular_dynamics_through_memory_bounded_gpu_stream",
+  "paper_title": "Scaling charge-aware machine learning molecular dynamics through memory-bounded GPU streaming",
+  "paper_date": "2026-11-27",
+  "paper_category": "AI materials science",
+  "generated_at": "2026-11-30T23:59:27",
+  "generator": "openai"
+}
