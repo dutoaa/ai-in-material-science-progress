@@ -1,17 +1,17 @@
 {
-  "key_insight": "MTP-GPU accelerates compact moment tensor potentials, delivering 2–3× faster molecular dynamics than MTP-Kokkos for level-16 metal models on A100 and H200 GPUs.",
-  "engineering_relevance": "Faster evaluation and fitting make system-specific potentials more practical for large-scale materials simulations, including on lower-cost GPUs.",
+  "key_insight": "MTP-GPU accelerates compact moment tensor potentials, delivering 2–3× faster level-16 metal simulations than MTP-Kokkos on A100 and H200 GPUs.",
+  "engineering_relevance": "Faster molecular dynamics and GPU-assisted fitting make system-specific potentials more practical for larger atomistic studies and model-level trade-offs.",
   "method": [
-    "CUDA implementation integrates MD evaluation into LAMMPS and potential fitting into MLIP-3.",
+    "CUDA implementation integrates MD evaluation with LAMMPS and potential fitting with MLIP-3.",
     "Avoids storing the moment Jacobian, parallelizes independent contractions, and selects shared or global memory at runtime.",
-    "Moves loss gradients and least-squares assembly to the GPU, with optional single-precision MD."
+    "Runs fitting gradients and least-squares assembly on GPUs, with optional single-precision MD."
   ],
-  "evidence_signal": "Benchmarks span metals, silicon, silica, and a Ta–V–Cr–W alloy; a 1,000-atom level-12 simulation reaches 0.55 μs/day on one H200.",
-  "watch_item": "Performance depends on model level and hardware: MTP-Kokkos is faster for the tested level-8 alloy model.",
+  "evidence_signal": "Benchmarks cover metals, silicon, silica, and a Ta–V–Cr–W alloy; a 1,000-atom level-12 simulation reaches 0.55 μs/day on one H200.",
+  "watch_item": "Performance depends on model level and hardware: MTP-Kokkos remains faster for the tested level-8 alloy model.",
   "hashtags": [
     "#AIMaterialsScience",
-    "#MachineLearningPotentials",
     "#MolecularDynamics",
+    "#MachineLearningPotentials",
     "#GPUComputing",
     "#ComputationalMaterials"
   ],
@@ -21,6 +21,6 @@
   "paper_title": "MTP-GPU: Accelerating moment tensor potential evaluation and training on graphics processors",
   "paper_date": "2026-12-02",
   "paper_category": "AI materials science",
-  "generated_at": "2026-12-03T13:05:37",
+  "generated_at": "2026-12-04T19:35:48",
   "generator": "openai"
 }
