@@ -1,6 +1,6 @@
 # AI materials science Progress Public Resources
 
-Generated: 2026-12-05
+Generated: 2026-12-06
 Public site: https://dutoaa.github.io/ai-in-material-science-progress/
 
 ## 1. The Transition Metal Oxide Nanogenerator Landscape: Materials, Mechanisms, and Applications
