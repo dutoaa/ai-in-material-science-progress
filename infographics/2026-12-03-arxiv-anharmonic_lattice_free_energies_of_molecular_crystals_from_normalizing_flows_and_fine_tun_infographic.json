@@ -1,19 +1,19 @@
 {
-  "key_insight": "Normalizing flows paired with fine-tuned interatomic potentials efficiently estimate anharmonic crystal free energies, revealing corrections large enough to matter for polymorph stability.",
-  "engineering_relevance": "Accounting for anharmonic entropy could improve thermodynamic stability predictions when selecting molecular crystal forms.",
+  "key_insight": "Normalizing flows paired with fine-tuned interatomic potentials efficiently estimate anharmonic molecular-crystal free energies, revealing corrections dominated by configurational entropy.",
+  "engineering_relevance": "Accounting for anharmonicity could improve polymorph stability predictions because its free-energy corrections are comparable to differences between competing crystal forms.",
   "method": [
     "Fine-tune MACE-MP0-b3 potentials to vdW-DF2 reference calculations.",
-    "Sample anharmonic potential energy surfaces with classical NVT molecular dynamics.",
-    "Train normalizing flows on sampled configurations to estimate entropic contributions and compare free energies with a harmonic baseline."
+    "Sample anharmonic potential energy surfaces using classical NVT molecular dynamics.",
+    "Train normalizing flows on sampled configurations to estimate anharmonic entropy and single-shot free energies."
   ],
-  "evidence_signal": "Across X23, anharmonic free-energy corrections average 0.85 kJ/mol in absolute magnitude and exceed 1 kJ/mol for approximately 40% of systems, with entropy dominating.",
-  "watch_item": "Accuracy depends on the fine-tuned potentials and configurational sampling; classical simulations do not capture nuclear quantum effects.",
+  "evidence_signal": "Across X23, anharmonic lattice free-energy corrections average 0.85 kJ/mol in absolute magnitude and exceed 1 kJ/mol for approximately 40% of systems; mean absolute entropic and energetic contributions are approximately 1.00 and 0.27 kJ/mol, respectively.",
+  "watch_item": "Accuracy depends on potential fidelity and configurational sampling; classical simulations do not include nuclear quantum effects.",
   "hashtags": [
     "#MolecularCrystals",
     "#NormalizingFlows",
     "#MachineLearningPotentials",
-    "#FreeEnergy",
-    "#PolymorphStability"
+    "#Anharmonicity",
+    "#FreeEnergy"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Anharmonic Lattice Free Energies of Molecular Crystals from Normalizing Flows and Fine-Tuned Machine Learning Interatomic Potentials",
   "paper_date": "2026-12-03",
   "paper_category": "Crystal and Structure",
-  "generated_at": "2026-12-06T19:01:58",
+  "generated_at": "2026-12-08T00:19:01",
   "generator": "openai"
 }

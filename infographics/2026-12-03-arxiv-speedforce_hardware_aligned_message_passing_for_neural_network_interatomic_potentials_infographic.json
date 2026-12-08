@@ -1,17 +1,17 @@
 {
-  "key_insight": "SpeedForce accelerates neural interatomic energy and force calculations by up to 72.7× while maintaining comparable or better accuracy by reducing message-passing memory traffic.",
-  "engineering_relevance": "Lower evaluation costs and larger supported atom counts expand the practical scale and duration of molecular dynamics simulations.",
+  "key_insight": "SpeedForce accelerates neural interatomic energy and force calculations by up to 72.7× through hardware-aligned message passing, with comparable or better accuracy than leading baselines.",
+  "engineering_relevance": "Lower evaluation cost and memory use enable molecular dynamics at larger system sizes and longer timescales on a single GPU.",
   "method": [
-    "Perform dense feature projections once per atom rather than per message.",
+    "Perform dense feature projections once per atom rather than per edge.",
     "Use simple pairwise operations to construct messages.",
-    "Accumulate messages directly in on-chip registers, avoiding intermediate message storage in global memory."
+    "Accumulate messages in on-chip registers, reducing global-memory traffic during message passing and differentiation."
   ],
-  "evidence_signal": "Across Defective Bilayer Graphene, Formate Decomposition, and Zeolite datasets, the 0.94M-parameter model matches or exceeds the best baseline accuracy; on one NVIDIA H100, it supports 412,776 atoms, 8.8× the largest baseline-supported system.",
-  "watch_item": "Performance is reported on a single NVIDIA H100; speedups and capacity gains on other hardware remain to be established.",
+  "evidence_signal": "Across Defective Bilayer Graphene, Formate Decomposition, and Zeolite datasets, the 0.94M-parameter model matches or outperforms the best baselines in energy and force prediction; single-H100 tests support 412,776 atoms, 8.8× the largest baseline-supported system.",
+  "watch_item": "Reported speed and capacity gains are from a single NVIDIA H100; performance portability to other hardware remains unestablished by the abstract.",
   "hashtags": [
+    "#AIForMaterials",
     "#MolecularDynamics",
     "#InteratomicPotentials",
-    "#MaterialsAI",
     "#GPUComputing",
     "#MessagePassing"
   ],
@@ -21,6 +21,6 @@
   "paper_title": "SpeedForce: Hardware-Aligned Message Passing for Neural Network Interatomic Potentials",
   "paper_date": "2026-12-03",
   "paper_category": "Microstructure",
-  "generated_at": "2026-12-06T19:01:55",
+  "generated_at": "2026-12-08T00:18:52",
   "generator": "openai"
 }
