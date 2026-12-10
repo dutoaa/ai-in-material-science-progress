@@ -1,15 +1,15 @@
 {
-  "key_insight": "SevenNet-Charge predicts electron density using frozen foundation interatomic-potential representations, matching specialist-model accuracy while running 10–15× faster.",
-  "engineering_relevance": "A lightweight density readout enables efficient band-gap and charge estimation across multiple DFT settings without retraining the foundation model.",
+  "key_insight": "SevenNet-Charge reuses a frozen foundation interatomic potential to predict electron densities accurately, with 10–15× faster inference than specialist models.",
+  "engineering_relevance": "A lightweight density readout enables efficient electronic-property calculations while supporting multiple exchange-correlation functionals and pseudopotentials.",
   "method": [
-    "Reuse frozen MLIP representations pretrained on energies and forces from millions of structures.",
+    "Reuse frozen representations pretrained on energies and forces of millions of structures.",
     "Train only a lightweight electron-density readout.",
-    "Condition the readout on the exchange-correlation functional and pseudopotential."
+    "Condition the readout on the functional and pseudopotential."
   ],
-  "evidence_signal": "On the Materials Project test set, density NMAE is 0.60%, with derived non-self-consistent band-gap and Bader-charge MAEs of 0.062 eV and 0.027 e; HSE06 training requires about 2.5× fewer labels than existing models.",
-  "watch_item": "Generalization to unseen chemistries and DFT settings is not established by the abstract.",
+  "evidence_signal": "On the Materials Project test set, density NMAE is 0.60%, with non-self-consistent band-gap and Bader-charge MAEs of 0.062 eV and 0.027 e; HSE06 training requires about 2.5× fewer labels than existing models.",
+  "watch_item": "The reported benchmarks do not establish generalization to unseen material classes or DFT settings, or end-to-end speedups for self-consistent calculations.",
   "hashtags": [
-    "#AIForMaterials",
+    "#AIMaterials",
     "#ElectronDensity",
     "#FoundationModels",
     "#DensityFunctionalTheory",
@@ -21,6 +21,6 @@
   "paper_title": "Frozen foundation interatomic potentials enable fast and data-efficient electron density prediction",
   "paper_date": "2026-12-07",
   "paper_category": "Property Prediction",
-  "generated_at": "2026-12-08T22:12:31",
+  "generated_at": "2026-12-10T01:16:43",
   "generator": "openai"
 }
