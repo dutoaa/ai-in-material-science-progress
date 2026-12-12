@@ -1,6 +1,6 @@
 # AI materials science Progress Public Resources
 
-Generated: 2026-12-11
+Generated: 2026-12-12
 Public site: https://dutoaa.github.io/ai-in-material-science-progress/
 
 ## 1. Finite-Temperature Potential Energy Surfaces for Universal Machine Learning Interatomic Potentials
