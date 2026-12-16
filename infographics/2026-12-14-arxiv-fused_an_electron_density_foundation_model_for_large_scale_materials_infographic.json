@@ -1,13 +1,13 @@
 {
-  "key_insight": "FUSED learns local, site-resolved all-electron densities to transfer from small training cells to large materials while fixing long-range electrostatics through low-order multipole moments.",
-  "engineering_relevance": "Predicted densities enable a single non-self-consistent electronic-structure step, reducing reliance on costly self-consistency cycles for large moiré, incommensurate, and disordered structures.",
+  "key_insight": "FUSED learns local, site-resolved all-electron densities to transfer from small training cells to large materials while preserving long-range electrostatics through low-order multipole moments.",
+  "engineering_relevance": "Predicted densities enable a single non-self-consistent electronic-structure step for large moiré, incommensurate, and disordered systems, reducing reliance on costly self-consistent DFT.",
   "method": [
     "Train on fully relativistic, site-resolved Kohn–Sham densities generated with FPLO.",
-    "Use a shared, data-derived radial basis across elements and materials, compressing densities to approximately 6 kB per atom.",
-    "Infer electron density and perform one non-self-consistent step to obtain electronic bands."
+    "Use one data-derived radial basis shared across elements and materials, compressing densities to approximately 6 kB per atom.",
+    "Infer electron density, then compute bands in a single non-self-consistent step."
   ],
-  "evidence_signal": "The training set contains 67k fully relativistic bilayer unit cells in 4.6 GB; evaluated large-structure bands match self-consistent results with a reported mean error of 1.85 meV.",
-  "watch_item": "Generalization beyond the represented bilayer chemistries and structures requires further validation.",
+  "evidence_signal": "The abstract reports training on 67k bilayer unit cells occupying 4.6 GB and a mean band error of 1.85 meV relative to self-consistent results for moiré, incommensurate, and disordered structures.",
+  "watch_item": "Transferability beyond the reported training chemistry and structural regimes requires validation; the abstract does not specify those coverage limits.",
   "hashtags": [
     "#AIMaterials",
     "#ElectronDensity",
@@ -21,6 +21,6 @@
   "paper_title": "FUSED: An electron-density foundation model for large-scale materials",
   "paper_date": "2026-12-14",
   "paper_category": "Crystal and Structure",
-  "generated_at": "2026-12-15T08:16:42",
+  "generated_at": "2026-12-16T04:56:24",
   "generator": "openai"
 }

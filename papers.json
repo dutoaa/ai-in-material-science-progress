@@ -26,17 +26,17 @@
         "url": "https://arxiv.org/pdf/2612.21401v1"
       }
     ],
-    "score": 102,
+    "score": 97,
     "infographic": {
-      "key_insight": "CatHamIP unifies interatomic potentials and spin-polarized electronic Hamiltonians in one equivariant graph neural network for heterogeneous catalysis.",
-      "engineering_relevance": "It enables electronic-structure analysis alongside geometry optimization, reaction-path searches, and molecular dynamics to connect catalytic behavior with atomic motion.",
+      "key_insight": "CatHamIP unifies interatomic potentials and spin-polarized electronic Hamiltonians in one equivariant graph neural network, linking catalytic dynamics to electronic structure.",
+      "engineering_relevance": "The model enables electronic-structure analysis during geometry optimization, reaction-path searches, and molecular dynamics of heterogeneous catalysts.",
       "method": [
-        "Predicts energies, forces, stress, and spin-polarized Kohn–Sham Hamiltonian matrices for multielement periodic systems.",
-        "Pretrains on DFT energies, forces, and stresses plus spin-independent Hamiltonians distilled from a general-purpose model.",
-        "Fine-tunes on spin-polarized DFT data, mainly for metal surfaces and adsorbates."
+        "Predict energies, forces, stress, and spin-polarized Kohn–Sham Hamiltonian matrices for multielement periodic systems.",
+        "Pretrain on DFT energies, forces, and stresses plus spin-independent Hamiltonians distilled from a general-purpose model.",
+        "Fine-tune on spin-polarized DFT data, mainly for metal surfaces and adsorbates."
       ],
-      "evidence_signal": "Surface-test accuracy approached that of separate specialist models, while H₂/Cu(111) reaction-path predictions and O/Co(0001) electronic trends agreed with DFT.",
-      "watch_item": "Transferability beyond the studied metal surfaces and adsorbates remains to be established; the abstract provides no numerical error or runtime benchmarks.",
+      "evidence_signal": "Surface tests approached separate specialist-model accuracy, while H₂ dissociation on Cu(111) and O dynamics on Co(0001) reproduced DFT reaction and electronic-structure trends.",
+      "watch_item": "Transferability beyond the studied metal surfaces and adsorbates remains to be established; the abstract provides no numerical error or computational-speed benchmarks.",
       "hashtags": [
         "#AIMaterials",
         "#HeterogeneousCatalysis",
@@ -50,7 +50,62 @@
       "paper_title": "CatHamIP: A Unified Machine Learning Interatomic Potential and Electronic Hamiltonian Model for Heterogeneous Catalysis",
       "paper_date": "2026-12-14",
       "paper_category": "Materials Discovery",
-      "generated_at": "2026-12-15T08:16:21",
+      "generated_at": "2026-12-16T04:55:54",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-14-arxiv-accelerated_thermomechanics_of_polycrystals_with_symmetry_aware_machine_learning",
+    "arxiv_id": "2612.23354v1",
+    "date": "2026-12-14",
+    "title": "Accelerated thermomechanics of polycrystals with symmetry-aware machine learning",
+    "authors": "Julian Schmid, Aaditya Rau, Teddy Koker, Spencer Wyant, Raúl Radovitzky, Tess Smidt",
+    "abstract": "Predicting the bulk thermomechanical response of polycrystalline ceramics is critical for engineering applications in high-temperature environments. The effective response of a polycrystal is influenced by the anisotropic elasticity and heat conduction within its grains, and the thermal resistance of its grain boundaries. Direct microstructure-resolving simulations of polycrystals are computationally expensive and do not provide a functional dependence of the response on the microstructure or applied loading. Motivated by these deficiencies, graph neural networks (GNN) have emerged as efficient surrogates for such simulations. However, existing GNN approaches do not exploit the symmetry of the constituent crystals, which must therefore be learned from the data at the expense of data efficiency. Further, there is no guarantee of invariance under the appropriate symmetry group. In this work, we propose and compare strategies for incorporating relevant symmetries into GNN surrogates of polycrystals through several inductive and observation biases. Using the variational principles of elasticity and heat conduction, we decompose the polycrystal response into contributions of the individual grains and grain boundaries, and use these as the predictive targets. We demonstrate our approach on cubic and hexagonal polycrystalline silicon carbide, a standard high-temperature ceramic. Models with symmetry as an inductive bias outperform those that learn it from data augmentation, particularly in the low-data regime. Though they are trained only on the local contributions, the surrogates recover the effective stiffness and conductivity tensors to within 1.5% of direct simulation on average. Our framework makes it feasible to explore various tasks that would be prohibitively expensive with direct simulation.",
+    "category": "Crystal and Structure",
+    "source": "arXiv",
+    "published": "2026-12-14T21:47:53Z",
+    "updated": "2026-12-14T21:47:53Z",
+    "primary_category": "physics.comp-ph",
+    "categories": [
+      "physics.comp-ph",
+      "cond-mat.mtrl-sci",
+      "cs.LG"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.23354v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.23354v1"
+      }
+    ],
+    "score": 88,
+    "infographic": {
+      "key_insight": "Embedding crystal symmetries into graph neural networks improves data-efficient prediction of polycrystal thermomechanics compared with learning symmetry through data augmentation.",
+      "engineering_relevance": "These surrogates enable efficient exploration of ceramic stiffness and heat conduction for high-temperature applications without repeated, costly microstructure-resolving simulations.",
+      "method": [
+        "Incorporate crystal symmetries into GNN surrogates through inductive biases and compare against observation-based approaches.",
+        "Use variational principles to define grain and grain-boundary contributions as local prediction targets.",
+        "Recover effective stiffness and conductivity tensors from predicted local contributions."
+      ],
+      "evidence_signal": "On cubic and hexagonal silicon carbide polycrystals, symmetry-inductive models performed best, particularly with limited data, and recovered effective tensors within 1.5% of direct simulation on average.",
+      "watch_item": "Validation is reported for silicon carbide; transfer to other materials and crystal symmetries remains to be established.",
+      "hashtags": [
+        "#AIForMaterials",
+        "#GraphNeuralNetworks",
+        "#CrystalSymmetry",
+        "#Polycrystals",
+        "#Thermomechanics"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-14-arxiv-accelerated_thermomechanics_of_polycrystals_with_symmetry_aware_machine_learning",
+      "paper_title": "Accelerated thermomechanics of polycrystals with symmetry-aware machine learning",
+      "paper_date": "2026-12-14",
+      "paper_category": "Crystal and Structure",
+      "generated_at": "2026-12-16T04:55:57",
       "generator": "openai"
     }
   },
@@ -79,22 +134,22 @@
         "url": "https://arxiv.org/pdf/2612.19022v1"
       }
     ],
-    "score": 90,
+    "score": 85,
     "infographic": {
-      "key_insight": "PolyCoSci uses an LLM agent to revise polymer-family searches from prior molecular dynamics outcomes, reaching all four thermal-conductivity targets in two independent campaigns.",
-      "engineering_relevance": "Adaptive family selection can reduce costly molecular dynamics evaluations when searching for higher-thermal-conductivity polymers.",
+      "key_insight": "PolyCoSci combines an LLM agent, GNN ranking, and molecular dynamics feedback to adapt polymer searches and clear thermal-conductivity targets with fewer evaluations than its allotted budget.",
+      "engineering_relevance": "Adaptive selection of polymer families could reduce costly simulation work when screening materials for thermal applications.",
       "method": [
-        "Define candidate polymer families using substructure queries.",
-        "Select batches ranked by a graph neural network trained on molecular dynamics data.",
-        "Revise searches using above-, near-, or below-target outcomes, recording queries, batches, and rationales before simulation."
+        "Define candidate polymer families using agent-generated substructure queries.",
+        "Select batches using a GNN trained on molecular dynamics data.",
+        "Revise each search round using prior results categorized relative to conductivity targets."
       ],
-      "evidence_signal": "The two campaigns cleared targets spanning 0.45–0.60 W/(m K) after 27 and 30 MD evaluations, respectively, within an 80-evaluation budget per campaign; in the first, 12 of 27 candidates reached ≥0.45 W/(m K), versus 0 of 30 random candidates.",
-      "watch_item": "Evidence is limited to two simulation-based campaigns; experimental thermal-conductivity validation is not reported in the abstract.",
+      "evidence_signal": "Two independent campaigns cleared all four targets from 0.45 to 0.60 W/(m K) using 27 and 30 MD evaluations against budgets of 80 each; continuing the para-aramid GNN ranking without the agent yielded no candidates above 0.55 W/(m K) in 26 further evaluations.",
+      "watch_item": "Evidence is limited to two simulation-based campaigns; experimental validation and broader search robustness remain unestablished.",
       "hashtags": [
+        "#AIMaterials",
         "#PolymerDiscovery",
         "#MolecularDynamics",
-        "#AIAgents",
-        "#GraphNeuralNetworks",
+        "#LLMAgents",
         "#ThermalConductivity"
       ],
       "model": "gpt-6.1-sol",
@@ -103,7 +158,7 @@
       "paper_title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
       "paper_date": "2026-12-11",
       "paper_category": "Property Prediction",
-      "generated_at": "2026-12-15T08:16:24",
+      "generated_at": "2026-12-16T04:56:00",
       "generator": "openai"
     }
   },
@@ -132,23 +187,23 @@
         "url": "https://arxiv.org/pdf/2612.22002v1"
       }
     ],
-    "score": 83,
+    "score": 78,
     "infographic": {
-      "key_insight": "dMRI-Agent automates diffusion MRI workflows from natural-language instructions using an expert-guided LLM agent integrated into 3D Slicer.",
-      "engineering_relevance": "The system reduces manual coordination across neuroimaging tools, making complex brain microstructure and connectivity analyses more accessible.",
+      "key_insight": "dMRI-Agent uses an LLM-driven agent to automate diffusion MRI workflows from natural-language instructions, reproducing manual reference outputs in reported evaluations.",
+      "engineering_relevance": "The system reduces expert coordination across heterogeneous neuroimaging tools, offering a practical architecture for automating complex scientific workflows.",
       "method": [
-        "Expert-guided protocols constrain workflow decisions using established dMRI practices.",
+        "Expert-guided protocols constrain decisions using established dMRI analysis practices.",
         "An adaptive Planner–Executor architecture separates global planning from stage-level execution.",
-        "3D Slicer supports user interaction, data management, and result visualization."
+        "3D Slicer integration supports user interaction, data management, and result visualization."
       ],
-      "evidence_signal": "Across heterogeneous datasets and benchmark workflows, dMRI-Agent reproduced manually generated reference outputs at substantially lower computational cost than representative general-purpose agents.",
-      "watch_item": "The abstract does not quantify accuracy or cost savings, leaving performance on unfamiliar datasets and workflows uncertain.",
+      "evidence_signal": "Evaluations across heterogeneous datasets and benchmark dMRI workflows reproduced manually generated reference outputs at substantially lower computational cost than representative general-purpose agents.",
+      "watch_item": "The abstract does not quantify accuracy or computational savings, leaving robustness on unfamiliar datasets and workflows uncertain.",
       "hashtags": [
         "#DiffusionMRI",
         "#Microstructure",
         "#LLMAgents",
-        "#Neuroimaging",
-        "#WorkflowAutomation"
+        "#ScientificAutomation",
+        "#Neuroimaging"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -156,7 +211,61 @@
       "paper_title": "dMRI-Agent: An LLM-Driven Intelligent Agent for Automating Computational Diffusion MRI Workflows",
       "paper_date": "2026-12-14",
       "paper_category": "Microstructure",
-      "generated_at": "2026-12-15T08:16:25",
+      "generated_at": "2026-12-16T04:56:02",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-15-arxiv-tailoring_interfacial_properties_of_polymer_grafted_nanoparticle_composites_via_loop_linea",
+    "arxiv_id": "2612.24743v1",
+    "date": "2026-12-15",
+    "title": "Tailoring Interfacial Properties of Polymer Grafted Nanoparticle Composites via Loop-Linear Topological Graft Blends",
+    "authors": "Sri Maddukuri, Christopher Mbonu, Arman Moussavi, Pinar Akcora, Sinan Keten",
+    "abstract": "Grafting polymers covalently to spherical nanoparticles (-gNPs) enables simultaneous control of dispersion, packing, and interfacial energy. Despite extensive studies on linear-grafted composites, the role of graft chain topology on graft brush conformation and interfacial miscibility with surrounding matrix remains poorly understood. To address this gap, poly(methyl methacrylate) (PMMA) loop-grafted nanoparticles are synthesized using the thiol-ene click reaction that connects thiol ends of linear PMMA grafts with the alkene groups of divinylbenzene. The reaction occurring at low particle solution concentrations converts only a fraction of linears into non-concatenated loops, leaving the quantification of fraction of loops and linears a challenging task for experiments. The mixture of loop and linear grafts on the same particle is instead explored computationally as a new strategy to control the interfacial properties by varying loop graft fraction (lambda_loop = 0, 0.5, and 1). Chemistry-specific coarse-grained molecular dynamics (MD) simulations are employed to investigate this effect of loop graft fraction on properties. Results show that loop grafts swell via threading with both linear grafts and matrix chains in lambda_loop = 0.5 composite, which topology-resolved entanglement analysis quantifies as loop-matrix and loop-linear primitive-path kinks. This swelling enhances the relative viscosity of loop-grafted nanocomposites as shown in both experiments and simulations. Ultimately, this work resolves how linear chains influence the conformation of loops, and establishes the loop graft fraction, lambda_loop, as a new control parameter for tuning graft conformation and interfacial mixing in grafted nanoparticle composites.",
+    "category": "Polymers and Composites",
+    "source": "arXiv",
+    "published": "2026-12-15T15:58:38Z",
+    "updated": "2026-12-15T15:58:38Z",
+    "primary_category": "cond-mat.soft",
+    "categories": [
+      "cond-mat.soft",
+      "cond-mat.mtrl-sci"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.24743v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.24743v1"
+      }
+    ],
+    "score": 75,
+    "infographic": {
+      "key_insight": "Blending loop and linear PMMA grafts on nanoparticles promotes loop swelling through threading, making graft topology a control parameter for interfacial mixing and viscosity.",
+      "engineering_relevance": "Loop fraction offers a route to tune polymer–nanoparticle interfaces and composite flow behavior without changing graft chemistry.",
+      "method": [
+        "Synthesize PMMA loop grafts using thiol–ene coupling with divinylbenzene.",
+        "Run chemistry-specific coarse-grained MD at loop fractions of 0, 0.5, and 1.",
+        "Quantify loop–matrix and loop–linear threading using topology-resolved primitive-path analysis."
+      ],
+      "evidence_signal": "Simulations identify loop swelling and threading in the 50% loop blend, while experiments and simulations show enhanced relative viscosity associated with loop grafts.",
+      "watch_item": "Experimental loop fractions are difficult to quantify, limiting direct comparison with precisely controlled simulation compositions.",
+      "hashtags": [
+        "#PolymerComposites",
+        "#GraftedNanoparticles",
+        "#PolymerTopology",
+        "#MolecularDynamics",
+        "#InterfacialEngineering"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-15-arxiv-tailoring_interfacial_properties_of_polymer_grafted_nanoparticle_composites_via_loop_linea",
+      "paper_title": "Tailoring Interfacial Properties of Polymer Grafted Nanoparticle Composites via Loop-Linear Topological Graft Blends",
+      "paper_date": "2026-12-15",
+      "paper_category": "Polymers and Composites",
+      "generated_at": "2026-12-16T04:56:04",
       "generator": "openai"
     }
   },
@@ -186,23 +295,23 @@
         "url": "https://arxiv.org/pdf/2612.22643v1"
       }
     ],
-    "score": 79,
+    "score": 74,
     "infographic": {
-      "key_insight": "Graph neural networks predict permanent-magnet performance from grain adjacency graphs, identifying easy-axis orientation as the dominant feature while capturing microstructure-dependent coercivity.",
-      "engineering_relevance": "The surrogate offers a computationally efficient route to screening NdFeB microstructures, with uncertainty estimates that can help flag unreliable extrapolations.",
+      "key_insight": "Graph neural networks predict permanent-magnet performance from grain adjacency graphs, with easy-axis orientation emerging as the dominant feature across prediction targets.",
+      "engineering_relevance": "The surrogate can accelerate microstructure screening for NdFeB magnets while providing feature-level explanations and predictive uncertainty.",
       "method": [
-        "Train separate graph neural networks on embedded Stoner–Wohlfarth model outputs for coercivity, maximum energy product, and grain-switching fields.",
-        "Use gradient-based saliency to identify influential microstructural features.",
-        "Assess uncertainty with heteroscedastic variance estimation, Monte Carlo dropout, and deep ensembles."
+        "Train on 1,612 synthetic Nd2Fe14B microstructures labeled using an embedded Stoner–Wohlfarth reduced-order model.",
+        "Use separate graph models to predict coercivity, maximum energy product, and grain-switching fields.",
+        "Analyze gradient-based saliency and estimate uncertainty using heteroscedastic variance, Monte Carlo dropout, and deep ensembles."
       ],
-      "evidence_signal": "Using 1,612 synthetic microstructures, the coercivity model achieved test-set R² = 0.97 and R² = 0.82 on larger microstructures outside the training range.",
+      "evidence_signal": "Coercivity predictions achieved test-set R² = 0.97 and R² = 0.82 on larger microstructures outside the training range.",
       "watch_item": "The surrogate systematically overestimated coercivity for underrepresented grain-size and misalignment distributions; only deep ensembles reliably flagged higher out-of-distribution epistemic uncertainty in this setup.",
       "hashtags": [
         "#GraphNeuralNetworks",
         "#PermanentMagnets",
-        "#Microstructure",
-        "#UncertaintyQuantification",
-        "#AIForMaterials"
+        "#MicrostructureDesign",
+        "#ExplainableAI",
+        "#UncertaintyQuantification"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -210,7 +319,7 @@
       "paper_title": "Graph Neural Networks for Explainable and Uncertainty-Aware Design of Permanent-Magnet Microstructures",
       "paper_date": "2026-12-14",
       "paper_category": "Microstructure",
-      "generated_at": "2026-12-15T08:16:28",
+      "generated_at": "2026-12-16T04:56:05",
       "generator": "openai"
     }
   },
@@ -241,23 +350,23 @@
         "url": "https://arxiv.org/pdf/2612.20583v1"
       }
     ],
-    "score": 79,
+    "score": 74,
     "infographic": {
       "key_insight": "CatalytOne unifies catalytic property prediction and CIF-level inverse design in a shared graph–text representation space.",
-      "engineering_relevance": "A unified model could reduce representation mismatch between structure generation and property evaluation, improving the reliability of materials discovery workflows.",
+      "engineering_relevance": "A unified model could reduce representation mismatches between structure generation and property evaluation, improving the reliability of materials discovery workflows.",
       "method": [
         "Combine graph and text inputs in a multimodal large language model.",
-        "Jointly fine-tune on property prediction and inverse design.",
-        "Apply Group Relative Policy Optimization with multi-objective rewards that include generated CIF physical plausibility."
+        "Jointly train property prediction and inverse design through supervised fine-tuning.",
+        "Apply Group Relative Policy Optimization with multi-objective rewards, including generated CIF physical plausibility."
       ],
       "evidence_signal": "The abstract reports strong performance on both tasks but provides no dataset details, quantitative metrics, or baseline comparisons.",
-      "watch_item": "Physical-plausibility rewards do not establish experimental feasibility; generated structures require independent validation.",
+      "watch_item": "Shared representations and plausibility rewards do not by themselves establish physical validity or generalization to unfamiliar catalysts.",
       "hashtags": [
-        "#MaterialsDiscovery",
+        "#AIForMaterials",
         "#Catalysis",
-        "#MultimodalAI",
         "#InverseDesign",
-        "#GraphLearning"
+        "#MultimodalAI",
+        "#MaterialsDiscovery"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -265,7 +374,7 @@
       "paper_title": "CatalytOne: A Graph-Language Multimodal Model for Catalytic Materials",
       "paper_date": "2026-12-13",
       "paper_category": "Materials Discovery",
-      "generated_at": "2026-12-15T08:16:30",
+      "generated_at": "2026-12-16T04:56:07",
       "generator": "openai"
     }
   },
@@ -294,23 +403,23 @@
         "url": "https://arxiv.org/pdf/2612.22296v1"
       }
     ],
-    "score": 77,
+    "score": 72,
     "infographic": {
-      "key_insight": "CrystalGenBench finds that plausible crystal generation does not guarantee productive discovery, with over 40-fold variation in discovery productivity across evaluated methods.",
-      "engineering_relevance": "Materials discovery workflows should optimize physically viable, diverse prototype discovery per total generation-and-evaluation time rather than generation speed or material yield alone.",
+      "key_insight": "CrystalGenBench finds that viable crystal generation does not guarantee productive discovery: models differ by over 40-fold in discovery productivity when evaluation costs are included.",
+      "engineering_relevance": "Materials-discovery pipelines should optimize distinct prototype discovery, predicted synthesis support and total runtime—not just the number of viable generated structures.",
       "method": [
-        "Train 12 representative generative models from scratch on 1.16 million viability-screened Crystoria structures.",
-        "Benchmark against conventional substitution-relaxation using unified energetic, harmonic-phonon and structural-matching protocols.",
-        "Assess yield, efficiency, predicted synthesizability, innovation and diversity (YESID)."
+        "Train 12 representative generative models from scratch on 1.16 million Crystoria structures screened for thermodynamic and dynamical viability.",
+        "Benchmark against conventional substitution–relaxation using unified energetic, harmonic-phonon and structural-matching protocols.",
+        "Assess yield, efficiency, predicted synthesizability, innovation and diversity through the YESID framework."
       ],
-      "evidence_signal": "At comparable material yields, distinct new prototype counts differed fivefold; the leading model achieved approximately 10 times the discovery productivity of conventional substitution.",
-      "watch_item": "Synthesizability is predicted rather than experimentally demonstrated, and downstream evaluation dominates runtime.",
+      "evidence_signal": "At comparable material yields, distinct new prototype counts differ fivefold; the leading model achieves approximately ten times the discovery productivity of conventional substitution.",
+      "watch_item": "Synthesizability is predicted, not experimentally demonstrated; new-prototype discoveries receive favorable predictions less often than known-prototype discoveries (25.3% versus 37.9%).",
       "hashtags": [
         "#AIForMaterials",
         "#CrystalGeneration",
         "#MaterialsDiscovery",
-        "#GenerativeModels",
-        "#CrystalGenBench"
+        "#GenerativeAI",
+        "#ScientificBenchmarking"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -318,7 +427,168 @@
       "paper_title": "CrystalGenBench: benchmarking crystal generative models for physically viable prototype discovery",
       "paper_date": "2026-12-14",
       "paper_category": "Materials Discovery",
-      "generated_at": "2026-12-15T08:16:32",
+      "generated_at": "2026-12-16T04:56:09",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-15-arxiv-facto_acks2_a_charge_density_informed_machine_learning_interatomic_potential_for_reactive",
+    "arxiv_id": "2612.23832v1",
+    "date": "2026-12-15",
+    "title": "FACTO-ACKS2: A charge-density-informed machine learning interatomic potential for reactive electrode-electrolyte interfaces",
+    "authors": "Taiping Hu, Runze Liu, Li Fu, Chang Han, Siyuan Liu, Tianze Zheng",
+    "abstract": "Machine learning interatomic potentials (MLIPs) have substantially advanced atomistic simulations of bulk materials, yet their application to lithium-ion battery solid-electrolyte interfaces (SEIs) remains challenging. Electrochemical reactions involve charge transfer, interfacial polarization, and variable ionic charge states, thus demanding an explicitly long-range electrostatic interaction formulation, whereas existing electrostatic MLIPs rely either on arbitrary partial-charge partitioning or on latent charges without self-consistent charge equilibration. Here we introduce FACTO-ACKS2, a charge-density-informed framework that couples a local equivariant FACTO model with our proposed core-valence Atom-Condensed Kohn-Sham DFT Approximated to Second Order (ACKS2) nonlocal self-consistent electrostatic module. The framework is trained end-to-end against smeared reciprocal-space charge densities together with total energies and atomic forces, without requiring partition-derived atomic charge labels. We further construct a dataset containing more than 124 thousand interfacial configurations for metallic Li, lithiated graphite, and lithiated silicon anodes, paired with electrolyte formulations covering 3 common lithium salts, 20 primary electrolyte solvents, and 20 additives. Extensive evaluations demonstrate that FACTO-ACKS2 not only achieves high accuracy within explored formulation spaces, but also generalizes robustly across long-timescale reactive trajectories, large-size interfacial systems, and even solvent and additive molecules unseen in our training set. Overall, by integrating reciprocal-space charge density, energy, and force supervision, FACTO-ACKS2 enables predictive, first-principles-accurate simulations of complex electrochemical interfaces while maintaining explicit electronic fidelity.",
+    "category": "Energy Materials",
+    "source": "arXiv",
+    "published": "2026-12-15T06:20:56Z",
+    "updated": "2026-12-15T06:20:56Z",
+    "primary_category": "cond-mat.mtrl-sci",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.23832v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.23832v1"
+      }
+    ],
+    "score": 71,
+    "infographic": {
+      "key_insight": "FACTO-ACKS2 combines a local equivariant interatomic potential with self-consistent long-range electrostatics to model reactive battery interfaces without partition-derived atomic charge labels.",
+      "engineering_relevance": "The framework could support predictive atomistic studies of electrolyte decomposition and solid-electrolyte interphase formation across multiple anode chemistries.",
+      "method": [
+        "Couple local FACTO predictions to a core-valence ACKS2 electrostatic module.",
+        "Train end-to-end on smeared reciprocal-space charge densities, total energies, and atomic forces.",
+        "Resolve charge transfer and interfacial polarization through self-consistent electrostatics."
+      ],
+      "evidence_signal": "The abstract reports over 124,000 interface configurations spanning three anode types, three lithium salts, 20 primary solvents, and 20 additives, with evaluations on long reactive trajectories, larger systems, and unseen molecules.",
+      "watch_item": "The abstract does not quantify accuracy or the computational overhead of self-consistent electrostatics, leaving practical cost–accuracy trade-offs unclear.",
+      "hashtags": [
+        "#MachineLearningPotentials",
+        "#BatteryInterfaces",
+        "#Electrostatics",
+        "#AtomisticSimulation",
+        "#MaterialsAI"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-15-arxiv-facto_acks2_a_charge_density_informed_machine_learning_interatomic_potential_for_reactive",
+      "paper_title": "FACTO-ACKS2: A charge-density-informed machine learning interatomic potential for reactive electrode-electrolyte interfaces",
+      "paper_date": "2026-12-15",
+      "paper_category": "Energy Materials",
+      "generated_at": "2026-12-16T04:56:10",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-15-arxiv-learning_fermi_surfaces_from_quasiparticle_interference_with_conditional_generative_diffus",
+    "arxiv_id": "2612.24484v1",
+    "date": "2026-12-15",
+    "title": "Learning Fermi surfaces from quasiparticle interference with conditional generative diffusion models",
+    "authors": "Greta Lupi, Kasper Vesala, Anouar Moustaj, Ziying Wang, Somesh C. Ganguli, Adolfo O. Fumega",
+    "abstract": "Quasiparticle-interference (QPI) imaging is a central strategy to probe the electronic structure of quantum materials, including weakly interacting and strongly correlated systems. While electronic structure dictates the QPI, extracting a Fermi surface from a QPI map remains an open challenge, since different electronic structures can lead to similar QPI patterns. Here we show that generative machine learning based on a conditional diffusion model trained by combining theoretical first-principles electronic structures and effective models enables inferring Fermi surfaces from experimental QPI maps. We first demonstrate the methodology in a square-lattice family of band structures, showing that our algorithm predicts the multiple solutions compatible with simulated QPI. We then demonstrate our method with experimental measurements of 1H-NbSe$_2$, showing that the predicted Fermi surfaces from experimental data follow the prediction from first-principles methods. Finally, we take a first step towards strongly correlated materials with experimental QPI of the monolayer Mott insulator 1T-TaSe$_2$, and analyze the prospects of using our methodology for learning the electronic dispersion of Hubbard bands. Our results establish generative models trained on theoretical simulations as a promising strategy to learn Fermi surfaces from QPI measurements, providing a starting point for machine-learning-enabled extraction of quasiparticle dispersions from STM measurements.",
+    "category": "Crystal and Structure",
+    "source": "arXiv",
+    "published": "2026-12-15T13:40:44Z",
+    "updated": "2026-12-15T13:40:44Z",
+    "primary_category": "cond-mat.str-el",
+    "categories": [
+      "cond-mat.str-el",
+      "cond-mat.mtrl-sci"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.24484v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.24484v1"
+      }
+    ],
+    "score": 69,
+    "infographic": {
+      "key_insight": "Conditional diffusion models can infer multiple Fermi surfaces compatible with quasiparticle-interference (QPI) maps, addressing a nonunique inverse problem.",
+      "engineering_relevance": "The approach offers a route to extracting electronic-structure information from scanning tunneling microscopy measurements using models trained on theoretical simulations.",
+      "method": [
+        "Train a conditional diffusion model using first-principles electronic structures and effective models.",
+        "Generate candidate Fermi surfaces conditioned on QPI maps.",
+        "Test on simulated square-lattice bands and experimental QPI from 1H-NbSe₂ and 1T-TaSe₂."
+      ],
+      "evidence_signal": "The model recovered multiple compatible solutions for simulated QPI, while predictions from experimental 1H-NbSe₂ data followed first-principles results.",
+      "watch_item": "QPI inversion remains nonunique, and extracting Hubbard-band dispersions in strongly correlated materials is still exploratory.",
+      "hashtags": [
+        "#AIMaterialsScience",
+        "#DiffusionModels",
+        "#FermiSurface",
+        "#QuasiparticleInterference",
+        "#ScanningTunnelingMicroscopy"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-15-arxiv-learning_fermi_surfaces_from_quasiparticle_interference_with_conditional_generative_diffus",
+      "paper_title": "Learning Fermi surfaces from quasiparticle interference with conditional generative diffusion models",
+      "paper_date": "2026-12-15",
+      "paper_category": "Crystal and Structure",
+      "generated_at": "2026-12-16T04:56:12",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-15-arxiv-atomistic_structure_dynamics_and_thermomechanical_properties_of_vitrimer_nanocomposites",
+    "arxiv_id": "2612.23497v1",
+    "date": "2026-12-15",
+    "title": "Atomistic Structure, Dynamics and Thermomechanical Properties of Vitrimer Nanocomposites",
+    "authors": "Olivier Couture, Argyrios Karatrantos, Daniel F. Schmidt, Matthias Rupp",
+    "abstract": "Vitrimer nanocomposites as a class of polymeric materials have gained significant attention of late for their dynamic crosslinks and tunable mechanical properties. However, an atomistic explanation of how nanofillers impact the dynamics of vitrimers has not yet been reached. To investigate the atomistic impact of grafted and ungrafted nanofillers on vitrimers, we performed molecular dynamics simulations. We compare the structure and dynamics of a vitrimer and its nanocomposites with both grafted and ungrafted polyoctahedral silsesquioxane (POSS) nanofillers with a thermoset control. Our results for the unfilled vitrimer and thermoset systems match experimental observations. We also find that the impact of POSS functionalization on the structure and thermomechanical properties of the nanocomposites may be rationalized by considering the changes in free volume and the crosslink density. Our results show that bond exchange reactions (BERs) and segmental dynamics are slowed by the inclusion of both ungrafted and grafted POSS, with more significant effects in the latter case. Finally, comparisons with the vitrimer system without bond exchanges reveal that the bond exchange reactions (BERs) have a major impact on the material's properties, along with the rigidity of its constituents. These results have implications for the design of vitrimer nanocomposites more broadly.",
+    "category": "Polymers and Composites",
+    "source": "arXiv",
+    "published": "2026-12-15T00:33:03Z",
+    "updated": "2026-12-15T00:33:03Z",
+    "primary_category": "cond-mat.soft",
+    "categories": [
+      "cond-mat.soft",
+      "cond-mat.mtrl-sci"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.23497v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.23497v1"
+      }
+    ],
+    "score": 69,
+    "infographic": {
+      "key_insight": "POSS nanofillers slow bond exchange reactions and segmental dynamics in vitrimers, with stronger effects for grafted fillers.",
+      "engineering_relevance": "Nanofiller functionalization offers a route to tune vitrimer thermomechanical properties, but designers must account for slower molecular rearrangement.",
+      "method": [
+        "Atomistic molecular dynamics of unfilled vitrimers and grafted or ungrafted POSS nanocomposites.",
+        "Comparisons with a thermoset control and a vitrimer without bond exchanges.",
+        "Analysis of structure, dynamics, free volume, crosslink density and thermomechanical properties."
+      ],
+      "evidence_signal": "Unfilled vitrimer and thermoset simulations match experimental observations, while nanocomposite simulations link functionalization effects to free volume and crosslink density.",
+      "watch_item": "The abstract does not report direct experimental validation of the nanocomposite predictions or quantitative effect sizes.",
+      "hashtags": [
+        "#Vitrimers",
+        "#Nanocomposites",
+        "#MolecularDynamics",
+        "#PolymerScience",
+        "#MaterialsDesign"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-15-arxiv-atomistic_structure_dynamics_and_thermomechanical_properties_of_vitrimer_nanocomposites",
+      "paper_title": "Atomistic Structure, Dynamics and Thermomechanical Properties of Vitrimer Nanocomposites",
+      "paper_date": "2026-12-15",
+      "paper_category": "Polymers and Composites",
+      "generated_at": "2026-12-16T04:56:14",
       "generator": "openai"
     }
   },
@@ -347,17 +617,17 @@
         "url": "https://arxiv.org/pdf/2612.20764v1"
       }
     ],
-    "score": 74,
+    "score": 69,
     "infographic": {
-      "key_insight": "Explainable machine learning links Debye temperature to four elastic and structural descriptors, enabling physics-guided discovery of high-Debye-temperature materials.",
-      "engineering_relevance": "The resulting design principles can guide screening for extreme thermal and mechanical applications, but high Debye temperature alone does not guarantee high thermal conductivity.",
+      "key_insight": "Explainable machine learning links Debye temperature to four elastic and structural descriptors, enabling targeted discovery of materials with extreme vibrational properties.",
+      "engineering_relevance": "The resulting design rules can guide screening for high-temperature ceramics and materials with unusual mechanical or thermal behavior.",
       "method": [
         "Use partial least squares regression to reduce over 20 properties to shear modulus, Young’s modulus, atomic volume, and density.",
-        "Apply SISSO symbolic regression to derive an analytical scaling relation consistent with the elastic Debye description.",
-        "Screen the Open Quantum Materials Database and investigate phonon behavior with first-principles calculations."
+        "Apply SISSO symbolic regression to derive an analytical scaling relation consistent with elastic Debye theory.",
+        "Screen the Open Quantum Materials Database and assess candidates with first-principles phonon calculations."
       ],
-      "evidence_signal": "The framework uses over 11,000 inorganic compounds, reports agreement with a broad experimental dataset, and identifies 23 dynamically stable compounds with Debye temperatures above 1,000 K.",
-      "watch_item": "Dynamical stability does not establish synthesizability, and thermal-transport performance requires assessing optical phonons and scattering beyond Debye temperature.",
+      "evidence_signal": "Using more than 11,000 inorganic compounds, the framework reports agreement with broad experimental data and identifies 23 dynamically stable candidates with Debye temperatures above 1,000 K.",
+      "watch_item": "High Debye temperature alone does not guarantee high lattice thermal conductivity; optical phonons and scattering require separate evaluation.",
       "hashtags": [
         "#MaterialsDiscovery",
         "#ExplainableAI",
@@ -371,7 +641,7 @@
       "paper_title": "Explainable Learning of Debye Temperature for Physics-Guided Materials Discovery",
       "paper_date": "2026-12-13",
       "paper_category": "Materials Discovery",
-      "generated_at": "2026-12-15T08:16:34",
+      "generated_at": "2026-12-16T04:56:15",
       "generator": "openai"
     }
   },
@@ -402,17 +672,17 @@
         "url": "https://arxiv.org/pdf/2612.20220v1"
       }
     ],
-    "score": 74,
+    "score": 69,
     "infographic": {
-      "key_insight": "AuditMatML turns machine-learning rankings into budget-aware materials discovery by combining adaptive screening with an independent audit to control the false discovery rate.",
-      "engineering_relevance": "The framework helps allocate costly ab initio verification while accounting for competing crystal phases and energy-reference differences in stability assessment.",
+      "key_insight": "AuditMatML combines machine-learning screening with a fresh target-pool audit to control false discovery rate while directing limited ab initio verification toward promising candidates.",
+      "engineering_relevance": "The framework supports compute-efficient materials discovery while accounting for competing crystal phases and energy-reference differences in stability assessment.",
       "method": [
-        "Use pilot results to guide candidate screening.",
-        "Audit a fresh sample from the target pool using an adaptive conformal framework.",
-        "Verify selected candidates while controlling false discoveries."
+        "Use pilot-guided screening to prioritize candidates.",
+        "Apply an adaptive conformal framework with a fresh target-pool audit.",
+        "Allocate verification effort while controlling false discovery rate."
       ],
-      "evidence_signal": "Across 1.27 million entries and ten alternatives, AuditMatML achieved the highest mean certified recall among FDR-controlling methods; in a GNoME campaign, it confirmed 335 previously unverified stable crystals versus 21 for historical-prior screening.",
-      "watch_item": "A fresh target-pool audit adds verification cost—17% of total audit-and-verification compute in the reported GNoME campaign—and must be budgeted explicitly.",
+      "evidence_signal": "Across 1.27 million candidate entries and comparisons with ten alternatives, AuditMatML achieved the highest mean certified recall among FDR-controlling procedures; in a GNoME campaign, it confirmed 335 previously unverified stable crystals versus 21 with historical-prior screening.",
+      "watch_item": "Implementation requires a fresh target-pool audit and consistent stability references; the audit consumed 17% of total audit-and-verification compute in the reported GNoME campaign.",
       "hashtags": [
         "#MaterialsDiscovery",
         "#MachineLearning",
@@ -426,7 +696,7 @@
       "paper_title": "Trustworthy materials discovery from machine learning at a fraction of ab initio cost",
       "paper_date": "2026-12-12",
       "paper_category": "Materials Discovery",
-      "generated_at": "2026-12-15T08:16:35",
+      "generated_at": "2026-12-16T04:56:17",
       "generator": "openai"
     }
   },
@@ -455,17 +725,17 @@
         "url": "https://arxiv.org/pdf/2612.22351v1"
       }
     ],
-    "score": 73,
+    "score": 68,
     "infographic": {
-      "key_insight": "Separating stress relaxation from elastic response prevents molecular dynamics from misreading stress drift as increased stiffness in porous solid oxide fuel cell layers.",
-      "engineering_relevance": "More reliable temperature-dependent stiffness estimates can support predictions of thermal cracking and delamination in porous fuel cell layers.",
+      "key_insight": "Separating residual-stress drift from elastic response removes an apparent temperature-induced stiffening in molecular dynamics of porous solid oxide fuel cell layers.",
+      "engineering_relevance": "More reliable temperature-dependent stiffness estimates can improve stress predictions for porous fuel cell layers vulnerable to cracking and delamination.",
       "method": [
-        "Compact nanoparticles into porous LSCF, GDC and a 50/50 composite, then apply three thermal cycles.",
-        "Run six deformation modes at temperatures from 300 to 1100 K.",
-        "Fit stress-drift, strain-history and elastic terms jointly to extract all 21 elastic constants."
+        "Compact nanoparticles into porous LSCF, gadolinium-doped ceria and a 50/50 composite.",
+        "Run three thermal cycles and separate deformation simulations from 300 to 1100 K.",
+        "Fit stress drift, strain history and all 21 elastic constants jointly across six deformation runs."
       ],
-      "evidence_signal": "Conventional fits show a bulk-modulus rise with temperature unsupported by box fluctuations; drift–history regression yields elastic and shear moduli lower at 1100 K than at 300 K in all three structures.",
-      "watch_item": "Thermal expansion coefficients are about half the measured magnitudes, indicating remaining limits in quantitative agreement with experiments.",
+      "evidence_signal": "Conventional fitting produced rising bulk moduli with temperature in LSCF and GDC, unsupported by box fluctuations; drift–history regression yielded lower elastic and shear moduli at 1100 K than at 300 K for all three structures.",
+      "watch_item": "Thermal expansion coefficients were about half the dilatometry values, indicating quantitative discrepancies that warrant validation before engineering use.",
       "hashtags": [
         "#MolecularDynamics",
         "#SolidOxideFuelCells",
@@ -479,7 +749,60 @@
       "paper_title": "Separating stress drift from stiffness in molecular dynamics of porous solid oxide fuel cell layers",
       "paper_date": "2026-12-14",
       "paper_category": "Polymers and Composites",
-      "generated_at": "2026-12-15T08:16:38",
+      "generated_at": "2026-12-16T04:56:19",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-15-arxiv-large_deformation_thermoviscoelastic_constitutive_response_of_an_open_cell_polymeric_foam",
+    "arxiv_id": "2612.24793v1",
+    "date": "2026-12-15",
+    "title": "Large-deformation thermoviscoelastic constitutive response of an open-cell polymeric foam material",
+    "authors": "Xiangyu Sun, Jialiang Tao, Beijun Shen, Alexander K. Landauer, Thao D. Nguyen, David L. Henann",
+    "abstract": "Viscoelastic polymeric foams are widely used in engineering applications where their low density, high compliance, and large compressibility are desirable. However, understanding their mechanical response is challenging because of their heterogeneous microstructure and highly rate- and temperature-dependent viscoelastic behavior. In this study, we characterized an open-cell polyurethane foam through uniaxial tension and compression experiments over a wide range of temperatures and strain rates. Digital image correlation (DIC) was employed to capture deformation fields, revealing pronounced strain localization during compression, whereas a more homogeneous deformation was observed under tension, leading to nonlinear tension-compression asymmetry. Moreover, the foam exhibited strongly rate- and temperature-dependent behavior, posing significant challenges for constitutive modeling. Here, we developed and calibrated a finite-deformation constitutive model, incorporating both temperature and rate effects to capture the nonlinear viscoelastic response under compression. The model accounts for the high compressibility associated with pore compaction, pronounced volumetric-distortional coupling, and the temperature- and rate-sensitive non-equilibrium response. Furthermore, unloading behavior was described through the incorporation of a back-stress contribution to the non-equilibrium response. The proposed model showed good agreement with experimental results under uniaxial compression across a wide range of temperatures and strain rates. These results suggest that the model can be applicable to a broad class of open-cell polymer foams undergoing compression-dominated finite deformations.",
+    "category": "Crystal and Structure",
+    "source": "arXiv",
+    "published": "2026-12-15T16:19:13Z",
+    "updated": "2026-12-15T16:19:13Z",
+    "primary_category": "cond-mat.soft",
+    "categories": [
+      "cond-mat.soft"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.24793v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.24793v1"
+      }
+    ],
+    "score": 67,
+    "infographic": {
+      "key_insight": "A finite-deformation thermoviscoelastic model captures the compression response of open-cell polyurethane foam by incorporating pore compaction, volumetric–distortional coupling, and temperature- and rate-dependent behavior.",
+      "engineering_relevance": "The model could support simulations of lightweight foam components undergoing large, compression-dominated deformations across varying temperatures and loading rates.",
+      "method": [
+        "Characterize foam through uniaxial tension and compression tests across temperatures and strain rates.",
+        "Use digital image correlation to measure deformation fields and identify compression-induced strain localization.",
+        "Calibrate a finite-deformation constitutive model with a back-stress contribution to describe unloading."
+      ],
+      "evidence_signal": "The abstract reports good agreement with uniaxial compression experiments across a wide range of temperatures and strain rates, without quantitative error metrics.",
+      "watch_item": "Validation beyond uniaxial compression, including multiaxial loading and other foam systems, is not established in the abstract.",
+      "hashtags": [
+        "#PolymerFoams",
+        "#Thermoviscoelasticity",
+        "#ConstitutiveModeling",
+        "#FiniteDeformation",
+        "#DigitalImageCorrelation"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-15-arxiv-large_deformation_thermoviscoelastic_constitutive_response_of_an_open_cell_polymeric_foam",
+      "paper_title": "Large-deformation thermoviscoelastic constitutive response of an open-cell polymeric foam material",
+      "paper_date": "2026-12-15",
+      "paper_category": "Crystal and Structure",
+      "generated_at": "2026-12-16T04:56:21",
       "generator": "openai"
     }
   },
@@ -508,21 +831,21 @@
         "url": "https://arxiv.org/pdf/2612.21872v1"
       }
     ],
-    "score": 72,
+    "score": 67,
     "infographic": {
-      "key_insight": "Wannier interpolation from a few high-symmetry DFT calculations enables efficient modeling of twisted transition metal dichalcogenide homobilayers across a wide range of twist angles.",
-      "engineering_relevance": "The approach balances predictive detail and computational effort, offering an alternative to full-supercell DFT and small-angle continuum models.",
+      "key_insight": "Wannier interpolation from a few high-symmetry DFT calculations enables efficient modeling of twisted MoSe₂ bilayers across a wide range of twist angles.",
+      "engineering_relevance": "The approach offers a practical middle ground between small-angle continuum models and computationally demanding full-supercell DFT for predicting twist-dependent electronic structure.",
       "method": [
-        "Interpolate Wannier Hamiltonians from DFT calculations for high-symmetry stackings.",
-        "Systematically truncate interlayer coupling in reciprocal space.",
-        "Analyze effective bands and hopping between mini-Brillouin zones."
+        "Interpolate Wannier-based electronic models between high-symmetry bilayer stackings.",
+        "Systematically truncate reciprocal-space interlayer coupling.",
+        "Analyze effective bands and interlayer-distance relaxation effects."
       ],
       "evidence_signal": "Applications to bilayer MoSe₂ reveal momentum-specific hybridization at large twist angles and reproduce Q- and Γ-point miniband structure at small angles with first-order interlayer-distance relaxation.",
-      "watch_item": "The small-angle treatment omits reconstruction effects, and the abstract reports no quantitative accuracy or runtime benchmarks.",
+      "watch_item": "The abstract provides no quantitative accuracy or runtime benchmarks, and the treatment does not include full structural reconstruction.",
       "hashtags": [
         "#WannierInterpolation",
-        "#MoireMaterials",
         "#TwistedBilayers",
+        "#MoireMaterials",
         "#DFT",
         "#ComputationalMaterials"
       ],
@@ -532,7 +855,7 @@
       "paper_title": "Efficient Wannier interpolation for transition metal dichalcogenide homobilayers over a wide range of twist angles",
       "paper_date": "2026-12-14",
       "paper_category": "Crystal and Structure",
-      "generated_at": "2026-12-15T08:16:40",
+      "generated_at": "2026-12-16T04:56:22",
       "generator": "openai"
     }
   },
@@ -562,17 +885,17 @@
         "url": "https://arxiv.org/pdf/2612.22153v1"
       }
     ],
-    "score": 71,
+    "score": 66,
     "infographic": {
-      "key_insight": "FUSED learns local, site-resolved all-electron densities to transfer from small training cells to large materials while fixing long-range electrostatics through low-order multipole moments.",
-      "engineering_relevance": "Predicted densities enable a single non-self-consistent electronic-structure step, reducing reliance on costly self-consistency cycles for large moiré, incommensurate, and disordered structures.",
+      "key_insight": "FUSED learns local, site-resolved all-electron densities to transfer from small training cells to large materials while preserving long-range electrostatics through low-order multipole moments.",
+      "engineering_relevance": "Predicted densities enable a single non-self-consistent electronic-structure step for large moiré, incommensurate, and disordered systems, reducing reliance on costly self-consistent DFT.",
       "method": [
         "Train on fully relativistic, site-resolved Kohn–Sham densities generated with FPLO.",
-        "Use a shared, data-derived radial basis across elements and materials, compressing densities to approximately 6 kB per atom.",
-        "Infer electron density and perform one non-self-consistent step to obtain electronic bands."
+        "Use one data-derived radial basis shared across elements and materials, compressing densities to approximately 6 kB per atom.",
+        "Infer electron density, then compute bands in a single non-self-consistent step."
       ],
-      "evidence_signal": "The training set contains 67k fully relativistic bilayer unit cells in 4.6 GB; evaluated large-structure bands match self-consistent results with a reported mean error of 1.85 meV.",
-      "watch_item": "Generalization beyond the represented bilayer chemistries and structures requires further validation.",
+      "evidence_signal": "The abstract reports training on 67k bilayer unit cells occupying 4.6 GB and a mean band error of 1.85 meV relative to self-consistent results for moiré, incommensurate, and disordered structures.",
+      "watch_item": "Transferability beyond the reported training chemistry and structural regimes requires validation; the abstract does not specify those coverage limits.",
       "hashtags": [
         "#AIMaterials",
         "#ElectronDensity",
@@ -586,7 +909,113 @@
       "paper_title": "FUSED: An electron-density foundation model for large-scale materials",
       "paper_date": "2026-12-14",
       "paper_category": "Crystal and Structure",
-      "generated_at": "2026-12-15T08:16:42",
+      "generated_at": "2026-12-16T04:56:24",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-15-arxiv-chemical_control_of_compensated_ferrimagnetism_in_perovskite_like_metal_organic_frameworks",
+    "arxiv_id": "2612.24230v1",
+    "date": "2026-12-15",
+    "title": "Chemical Control of Compensated Ferrimagnetism in Perovskite-Like Metal-Organic Frameworks",
+    "authors": "Diego López-Alcalá, Alberto M. Ruiz, José J. Baldoví",
+    "abstract": "Fully compensated ferrimagnets (FC-FiMs), which combine zero net magnetization with spin-polarized electronic bands, are promising candidates for spintronics. Molecular frameworks have recently been proposed as platforms to realize such states, as exemplified by Cr(pyz)$_3$ (pyz = pyrazine), an FC-FiM that orders magnetically well above room temperature. Here, we introduce a general chemical design strategy to control fully compensated ferrimagnetism in the perovskite-like M(pyz)$_3$ family through ion intercalation, metal substitution and ligand substitution. Using first-principles calculations and atomistic spin dynamics simulations, we show that the magnetic properties of these frameworks are governed by the interplay between the electron configuration of the metal and the reduction state of the pyz sublattice. Replacing Cr with V removes one electron per formula unit and breaks the magnetic compensation, whereas Li intercalation in the pores adds one electron to the framework. On this basis, LiV(pyz)$_3$ emerges as an FC-FiM with spin-polarized bands and a magnetic ordering temperature of 370 K, whose band gap (0.15 eV) is an order of magnitude smaller than that of Cr(pyz)$_3$ (1.7 eV). Furthermore, a screening of ligands with extended $π$ conjugation that preserve the lattice symmetry identifies new Cr(L)$_3$ frameworks that retain the magnetic compensation while reducing the band gap. Finally, we show that LiV(pyz)$_3$ sustains fully spin-polarized charge transport upon electron doping despite its vanishing net magnetization, with the sign of the spin polarization selected by the type of charge carrier. This work establishes the electron count of the redox-active scaffold as the key design parameter of radical-bridged compensated ferrimagnets, enabling the rational design of stray-field-free molecular magnets for next-generation spintronic devices.",
+    "category": "Crystal and Structure",
+    "source": "arXiv",
+    "published": "2026-12-15T11:03:26Z",
+    "updated": "2026-12-15T11:03:26Z",
+    "primary_category": "cond-mat.mtrl-sci",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.24230v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.24230v1"
+      }
+    ],
+    "score": 65,
+    "infographic": {
+      "key_insight": "Controlling the electron count of redox-active metal–organic frameworks enables zero-net-magnetization ferrimagnets with spin-polarized electronic bands.",
+      "engineering_relevance": "These frameworks offer a chemical design route toward stray-field-free spintronic materials with tunable band gaps and spin-selective transport.",
+      "method": [
+        "First-principles calculations of electronic and magnetic properties.",
+        "Atomistic spin dynamics simulations of magnetic ordering.",
+        "Chemical tuning through metal substitution, Li intercalation and extended-π ligand screening."
+      ],
+      "evidence_signal": "Calculations predict compensated LiV(pyz)₃ with a 370 K ordering temperature and a 0.15 eV band gap, versus 1.7 eV for Cr(pyz)₃, plus fully spin-polarized transport upon electron doping.",
+      "watch_item": "The predictions require experimental validation, including stable Li incorporation and controlled doping without disrupting magnetic compensation.",
+      "hashtags": [
+        "#CompensatedFerrimagnetism",
+        "#MetalOrganicFrameworks",
+        "#Spintronics",
+        "#ComputationalMaterials",
+        "#CrystalEngineering"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-15-arxiv-chemical_control_of_compensated_ferrimagnetism_in_perovskite_like_metal_organic_frameworks",
+      "paper_title": "Chemical Control of Compensated Ferrimagnetism in Perovskite-Like Metal-Organic Frameworks",
+      "paper_date": "2026-12-15",
+      "paper_category": "Crystal and Structure",
+      "generated_at": "2026-12-16T04:56:26",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-15-arxiv-linear_stability_analysis_of_pulsatile_viscoelastic_channel_flow",
+    "arxiv_id": "2612.24044v1",
+    "date": "2026-12-15",
+    "title": "Linear stability analysis of pulsatile viscoelastic channel flow",
+    "authors": "Duosi Fan, Chiyu Xie",
+    "abstract": "We investigate the linear stability of pulsatile viscoelastic channel flow using Floquet analysis, focusing on the elasticity-modified Tollmien-Schlichting (TS) wall mode in the inertia-dominated regime. Employing an analytical time-periodic base flow, we show that sufficiently strong fluid elasticity can reverse the stabilizing effect of high-frequency pulsation. For instance, at a Womersley number $Wo=13$, pulsation stabilizes Newtonian flow but destabilizes its viscoelastic counterpart at high Weissenberg numbers ($Wi$). We identify a crossover Womersley number, $Wo^*$, separating pulsation-induced destabilization from stabilization. Its dependence on $Wi$ is non-monotonic, exhibiting a slight decrease at lower $Wi$ followed by a pronounced rise at higher $Wi$. This increase becomes more pronounced as the solvent-to-total viscosity ratio decreases, thereby substantially extending the destabilizing frequency range. A Floquet averaged perturbation kinetic energy analysis reveals distinct mechanisms governing this stability transition. At weak elasticity, Reynolds stress production remains the primary energy source, and stabilization with increasing Wo stems mainly from its suppression. At strong elasticity, however, positive polymer stress work becomes the dominant energy source while Reynolds stress production acts as an energy sink. Although polymer stress work increases with $Wo$, concurrent rises in solvent viscous dissipation and negative Reynolds stress production outweigh this input, driving stabilization. These findings demonstrate that elasticity fundamentally alters both the stability response to pulsation and the energetic origin of the frequency-dependent transition.",
+    "category": "Polymers and Composites",
+    "source": "arXiv",
+    "published": "2026-12-15T09:01:13Z",
+    "updated": "2026-12-15T09:01:13Z",
+    "primary_category": "physics.flu-dyn",
+    "categories": [
+      "physics.flu-dyn"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.24044v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.24044v1"
+      }
+    ],
+    "score": 65,
+    "infographic": {
+      "key_insight": "Strong fluid elasticity can turn high-frequency pulsation from stabilizing to destabilizing in channel flow by shifting the dominant perturbation energy source from Reynolds stresses to polymer stress work.",
+      "engineering_relevance": "Pulsatile processing of viscoelastic fluids may require elasticity-dependent operating frequencies to avoid amplifying flow disturbances.",
+      "method": [
+        "Analytical time-periodic channel-flow base state",
+        "Floquet linear stability analysis of the elasticity-modified Tollmien–Schlichting wall mode",
+        "Floquet-averaged perturbation kinetic energy budget"
+      ],
+      "evidence_signal": "At Wo = 13, pulsation stabilizes Newtonian flow but destabilizes high-Wi viscoelastic flow; the crossover frequency varies non-monotonically with Wi and rises more strongly at lower solvent viscosity fractions.",
+      "watch_item": "The analysis concerns linear disturbances in inertia-dominated channel flow and does not establish nonlinear stability or performance in practical processing geometries.",
+      "hashtags": [
+        "#ViscoelasticFlow",
+        "#FlowStability",
+        "#FloquetAnalysis",
+        "#PolymerProcessing",
+        "#ComputationalRheology"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-15-arxiv-linear_stability_analysis_of_pulsatile_viscoelastic_channel_flow",
+      "paper_title": "Linear stability analysis of pulsatile viscoelastic channel flow",
+      "paper_date": "2026-12-15",
+      "paper_category": "Polymers and Composites",
+      "generated_at": "2026-12-16T04:56:27",
       "generator": "openai"
     }
   },
@@ -615,22 +1044,22 @@
         "url": "https://arxiv.org/pdf/2612.21778v1"
       }
     ],
-    "score": 70,
+    "score": 65,
     "infographic": {
-      "key_insight": "Short-range ML interatomic potentials without explicit electrostatics underestimate BaTiO₃’s ferroelectric transition temperature by about 55 K relative to longer-range potentials because they undervalue the energy needed to break aligned dipole chains.",
-      "engineering_relevance": "Reliable prediction of ferroelectric operating temperatures requires potentials that capture dipole-chain energetics, not just accurate energies and forces in small simulation cells.",
+      "key_insight": "Short-range ML interatomic potentials without explicit electrostatics underestimate BaTiO₃’s ferroelectric transition temperature by about 55 K relative to longer-range potentials because they undervalue the energy required to break aligned dipole chains.",
+      "engineering_relevance": "Accurate prediction of ferroelectric phase stability requires potentials that capture dipolar correlations, not just local energies and forces.",
       "method": [
-        "Train ML interatomic potentials on PBEsol DFT energies, forces and stresses for BaTiO₃ configurations.",
-        "Compare different effective interaction ranges and treatments of explicit electrostatics.",
-        "Use metadynamics to evaluate the tetragonal–cubic transition and analyze dipole correlations."
+        "Train ML interatomic potentials on PBEsol DFT energies, forces and stresses.",
+        "Compare different effective interaction radii, with and without explicit electrostatics.",
+        "Use metadynamics to evaluate tetragonal–cubic transitions and dipole correlations."
       ],
-      "evidence_signal": "Metadynamics reveals an approximately 55 K transition-temperature difference despite accurate small-cell energy and force predictions, while needle-like dipole correlations persist into the cubic phase.",
-      "watch_item": "Strong dipole-chain correlations produce significant finite-size effects, so transition-temperature estimates require careful simulation-cell convergence checks.",
+      "evidence_signal": "Despite accurate small-cell energy and force predictions, the shortest-range potentials without explicit electrostatics predict transition temperatures about 55 K below longer-range models, while needle-like dipole correlations persist into the cubic phase.",
+      "watch_item": "Dipole-chain correlations produce significant finite-size effects, so small-cell validation alone cannot establish transition-temperature accuracy.",
       "hashtags": [
         "#MachineLearningPotentials",
-        "#Ferroelectrics",
         "#BaTiO3",
-        "#Electrostatics",
+        "#Ferroelectrics",
+        "#LongRangeElectrostatics",
         "#MaterialsSimulation"
       ],
       "model": "gpt-6.1-sol",
@@ -639,441 +1068,7 @@
       "paper_title": "Using machine learning to determine the effect of long-range electrostatics on the ferroelectric transition in BaTiO$_3$",
       "paper_date": "2026-12-14",
       "paper_category": "Microstructure",
-      "generated_at": "2026-12-15T08:16:43",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-13-arxiv-the_structural_stability_and_lattice_dynamics_of_yco_5_and_y_co_1_x_cu_x_5_alloys",
-    "arxiv_id": "2612.20696v1",
-    "date": "2026-12-13",
-    "title": "The structural stability and lattice dynamics of YCo$_5$ and Y(Co$_{1-x}$Cu$_x$)$_5$ alloys",
-    "authors": "Priyanka Sinha, Alexander B. Shick, Dominik Legut",
-    "abstract": "Using spin-polarized density functional theory and finite-displacement phonon calculations, we study the site preference, phase stability, and lattice dynamics of Cu-substituted YCo$_5$, with particular attention to the predicted Co($2c$)-driven lattice instability of the parent compound. Calculations are performed for YCo$_5$, YCo$_4$Cu, YCo$_3$Cu$_2$, and YCu$_5$. Cu strongly prefers the $2c$ site in the Y plane: in YCo$_4$Cu, the $2c$ configuration is 85 meV/f.u. lower in energy than the $3g$ one, and the ground state of YCo$_3$Cu$_2$ has both $2c$ sites occupied by Cu. Cu is nearly nonmagnetic and reduces the magnetization by about 1.7 $μ_\\mathrm{B}$ per Cu atom. All substituted compounds are stable with respect to the elements, but their mixing energies relative to YCo$_5$ and YCu$_5$ are positive ($+0.17$ and $+0.28$ eV/f.u. for the lowest-energy YCo$_4$Cu and YCo$_3$Cu$_2$ configurations), indicating a tendency toward Co/Cu segregation at low temperature. For YCo$_5$ we find an imaginary phonon branch near the $L$ point dominated by Co($2c$) vibrations. Cu on a $2c$ site removes this instability and strongly reduces the density of states at the Fermi level, whereas configurations with Cu only on $3g$ sites remain dynamically unstable. The energetically favored configurations are thus also the dynamically stable ones, which shows that the Co($2c$) sublattice controls both the site preference and the lattice stability of Cu-substituted YCo$_5$.",
-    "category": "Crystal and Structure",
-    "source": "arXiv",
-    "published": "2026-12-13T12:14:16Z",
-    "updated": "2026-12-13T12:14:16Z",
-    "primary_category": "cond-mat.mtrl-sci",
-    "categories": [
-      "cond-mat.mtrl-sci"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.20696v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.20696v1"
-      }
-    ],
-    "score": 68,
-    "infographic": {
-      "key_insight": "Cu preferentially occupies the 2c sites in YCo₅, removing the predicted Co(2c)-driven phonon instability while reducing magnetization.",
-      "engineering_relevance": "Targeting Cu substitution to the 2c sublattice offers a route to lattice stabilization, with trade-offs in magnetization and low-temperature mixing stability.",
-      "method": [
-        "Spin-polarized density functional theory",
-        "Finite-displacement phonon calculations",
-        "Site-configuration and energy comparisons for YCo₅, YCo₄Cu, YCo₃Cu₂, and YCu₅"
-      ],
-      "evidence_signal": "In YCo₄Cu, Cu at 2c is favored over 3g by 85 meV/f.u. and removes the imaginary phonon branch; magnetization decreases by about 1.7 μB per Cu atom.",
-      "watch_item": "Positive mixing energies of +0.17 and +0.28 eV/f.u. for the favored substituted configurations indicate a tendency toward Co/Cu segregation at low temperature.",
-      "hashtags": [
-        "#ComputationalMaterials",
-        "#DensityFunctionalTheory",
-        "#LatticeDynamics",
-        "#SiteSelectiveSubstitution",
-        "#MagneticMaterials"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-13-arxiv-the_structural_stability_and_lattice_dynamics_of_yco_5_and_y_co_1_x_cu_x_5_alloys",
-      "paper_title": "The structural stability and lattice dynamics of YCo$_5$ and Y(Co$_{1-x}$Cu$_x$)$_5$ alloys",
-      "paper_date": "2026-12-13",
-      "paper_category": "Crystal and Structure",
-      "generated_at": "2026-12-15T08:16:45",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-14-arxiv-interstitial_fe_tuned_electronic_and_magnetic_landscape_of_fe_1_se",
-    "arxiv_id": "2612.22484v1",
-    "date": "2026-12-14",
-    "title": "Interstitial Fe tuned electronic and magnetic landscape of Fe$_{1+δ}$Se",
-    "authors": "Jing Jiang, Yu-Qi Wang, Jun Fan, Zi-Feng Pan, Zhong-Yi Lu, Kai Liu",
-    "abstract": "A recent experiment reported ambient-pressure superconductivity at 30 K in Fe$_{1.11}$Se [M. Yang et al., J. Am. Chem. Soc. 148, 6695 (2026)], challenging the conventional view that even 3% excess Fe suppresses superconductivity in bulk FeSe. To clarify the relationship between interstitial Fe concentration and superconductivity in Fe$_{1+δ}$Se, we systematically investigate its electronic and magnetic structures for $δ= 0$, 0.0625, 0.1250, and 0.1875 via a closed-loop workflow combining density functional theory (DFT) and an effective Heisenberg spin model, where the DFT-parameterized model enumerates candidate magnetic configurations prior to DFT verification. This approach uncovers a previously unidentified mixed-dimer antiferromagnetic (AFM) state and reveals pronounced AFM fluctuations near $δ= 0.16$, where the uniformly oriented dimer AFM state is nearly degenerate with randomly mixed orthogonal dimer configurations, potentially suppressing the nematic phase in Fe$_{1+δ}$Se. Furthermore, beyond donating electrons to the FeSe layers, interstitial Fe induces an orbital-selective enhancement of the $d_{xy}$ density of states and an emergent $d_{z^2}$ spectral weight near the Fermi level. These findings suggest that at higher concentrations, the interstitial-Fe-promoted magnetic transition and Fermi surface reconstruction may be closely associated with the high-$T_c$ superconductivity in Fe$_{1.11}$Se. Our work indicates that depending on concentration, interstitial Fe acts as a pair-breaking impurity or a multifunctional modulator governing AFM fluctuations and electronic structure, advancing the understanding of superconductivity in iron chalcogenides with excess Fe. This DFT-spin-model framework also establishes an efficient paradigm for exploring complex magnetic landscapes and discovering novel low-energy magnetic states in quantum materials.",
-    "category": "Crystal and Structure",
-    "source": "arXiv",
-    "published": "2026-12-14T15:26:55Z",
-    "updated": "2026-12-14T15:26:55Z",
-    "primary_category": "cond-mat.supr-con",
-    "categories": [
-      "cond-mat.supr-con",
-      "cond-mat.mtrl-sci",
-      "cond-mat.str-el"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.22484v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.22484v1"
-      }
-    ],
-    "score": 67,
-    "infographic": {
-      "key_insight": "Interstitial Fe can reshape FeSe’s magnetic and electronic landscape, with concentration-dependent effects that may help explain enhanced superconductivity rather than only suppress it.",
-      "engineering_relevance": "Controlling excess Fe offers a potential route to tune magnetic competition and orbital electronic structure in iron-chalcogenide superconductors.",
-      "method": [
-        "Calculate electronic and magnetic structures using density functional theory (DFT).",
-        "Enumerate candidate magnetic configurations with a DFT-parameterized Heisenberg spin model.",
-        "Verify candidates with DFT in a closed-loop workflow."
-      ],
-      "evidence_signal": "Calculations at δ = 0, 0.0625, 0.1250, and 0.1875 identify a new mixed-dimer AFM state, indicate near-degenerate dimer configurations around δ ≈ 0.16, and reveal enhanced d_xy and emergent d_z² spectral weight near the Fermi level.",
-      "watch_item": "The proposed connection to 30 K superconductivity is suggestive; the abstract does not report a calculated transition temperature or direct experimental validation of the predicted magnetic states.",
-      "hashtags": [
-        "#FeSe",
-        "#InterstitialEngineering",
-        "#DensityFunctionalTheory",
-        "#MagneticMaterials",
-        "#Superconductivity"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-14-arxiv-interstitial_fe_tuned_electronic_and_magnetic_landscape_of_fe_1_se",
-      "paper_title": "Interstitial Fe tuned electronic and magnetic landscape of Fe$_{1+δ}$Se",
-      "paper_date": "2026-12-14",
-      "paper_category": "Crystal and Structure",
-      "generated_at": "2026-12-15T08:16:47",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-14-arxiv-from_electrofreezing_to_quantum_destabilization_of_mb_pol_water_under_electric_fields",
-    "arxiv_id": "2612.21819v1",
-    "date": "2026-12-14",
-    "title": "From electrofreezing to quantum destabilization of MB-pol water under electric fields",
-    "authors": "Richa Rashmi, Gaetano Denaro, Ethan F. Bull-Vulpe, Henry Agnew, Francesco Paesani, Giuseppe Cassone",
-    "abstract": "The response of liquid water to intense electric fields couples molecular polarization, cooperative hydrogen-bond (HB) reorganization, and proton transfer. Here, we develop a finite-field implementation of MB-pol to investigate bulk water using classical molecular dynamics (MD) and path-integral molecular dynamics (PIMD), supplemented by ring-polymer molecular dynamics (RPMD) for approximate quantum dynamics. A static homogeneous field progressively aligns the molecular dipoles and enhances their magnitudes, promotes tetrahedral and six-membered-ring order, suppresses HB exchange and translational motion, and produces persistent orientational correlations. At 0.3 V/A, no sustained translational diffusion is resolved over the analyzed time interval, and orientational and HB correlations become long-lived. Analysis of the oxygen structure factor, local environments, crystalline-cluster connectivity, and HB-ring topology reveals extensive, connected ice-like local order in PIMD simulations at 0.4 V/A, consistent with partial crystallization, with nearly 90% of molecules in ice-like environments and \\sim93% of HB rings being six-membered. This state differs from the amorphous ferroelectric glassy water (f-GW) state previously obtained from ab initio molecular dynamics simulations at 0.15 V/A, showing that field-induced arrest can lead to distinct microscopic structures. MB-pol simulations including quantum fluctuations lose stability between 0.4 and 0.5 V/A, compared with approximately 0.9 V/A with classical nuclei. Although MB-pol does not describe molecular dissociation, its PIMD trajectories lose stability at field strengths close to the ionization thresholds reported in field-emitter experiments. This proximity, together with the observed enhancement of proton-sharing fluctuations, suggests that the loss of stability may signal the approach to a dissociative regime.",
-    "category": "Crystal and Structure",
-    "source": "arXiv",
-    "published": "2026-12-14T09:17:45Z",
-    "updated": "2026-12-14T09:17:45Z",
-    "primary_category": "physics.chem-ph",
-    "categories": [
-      "physics.chem-ph"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.21819v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.21819v1"
-      }
-    ],
-    "score": 67,
-    "infographic": {
-      "key_insight": "Strong electric fields drive MB-pol water toward arrested, connected ice-like order, while nuclear quantum fluctuations lower the field threshold for simulation instability.",
-      "engineering_relevance": "These results inform molecular modeling of water under intense electric fields by distinguishing structural ordering, dynamical arrest, and potential proximity to dissociation.",
-      "method": [
-        "Implement static homogeneous electric fields in MB-pol.",
-        "Compare classical MD with PIMD and approximate quantum dynamics from RPMD.",
-        "Analyze molecular polarization, hydrogen-bond networks, diffusion, and crystalline order."
-      ],
-      "evidence_signal": "At 0.4 V/Å, PIMD shows nearly 90% ice-like molecular environments and approximately 93% six-membered hydrogen-bond rings; quantum simulations lose stability between 0.4 and 0.5 V/Å versus approximately 0.9 V/Å classically.",
-      "watch_item": "MB-pol cannot describe molecular dissociation, so trajectory instability near experimental ionization thresholds is suggestive rather than direct evidence of ionization.",
-      "hashtags": [
-        "#ComputationalMaterials",
-        "#WaterStructure",
-        "#ElectricFields",
-        "#NuclearQuantumEffects",
-        "#MolecularDynamics"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-14-arxiv-from_electrofreezing_to_quantum_destabilization_of_mb_pol_water_under_electric_fields",
-      "paper_title": "From electrofreezing to quantum destabilization of MB-pol water under electric fields",
-      "paper_date": "2026-12-14",
-      "paper_category": "Crystal and Structure",
-      "generated_at": "2026-12-15T08:16:49",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-11-arxiv-high_dimensional_neural_network_potentials_for_silicon_graphene_interfaces_graphene_and_bu",
-    "arxiv_id": "2612.19205v1",
-    "date": "2026-12-11",
-    "title": "High-Dimensional Neural Network Potentials for Silicon/Graphene Interfaces, Graphene, and Bulk Silicon",
-    "authors": "Rumana Hasan, Dibakar Datta",
-    "abstract": "Interfaces between dissimilar materials govern the structural, mechanical, and transport properties of many functional devices. Silicon/graphene heterostructures are promising for energy storage, as graphene can provide mechanical confinement and conductive pathways while accommodating structural changes in Si. Their atomistic description is nevertheless challenging: the interfacial region combines disordered Si, graphitic carbon, lattice defects, and heterogeneous Si--C and van der Waals interactions, while density functional theory (DFT), although accurate, is restricted to small systems and short timescales. To address this, we develop three high-dimensional neural network potentials (HDNNPs) based on atom-centered symmetry functions for amorphous Si/graphene interfaces, graphene, and bulk Si, trained on DFT and ab initio molecular dynamics reference data. The datasets comprise 4811, 5346, and 4200 configurations, respectively, sampled between 300 and 1600 K. Sequential five-stage hyperparameter screening reveals system-dependent optimal angular exponents, symmetry-function scaling, cutoff functions and radii, and Kalman-filter parameters. The potentials achieve respective test root-mean-square errors of 0.989, 0.724, and 4.268 meV/atom for energies and 155.0, 66.2, and 128.2 meV $Å^{-1}$ for forces, with small generalization gaps. Validation on independent structures shows that test-level accuracy is retained for configurations whose local environments are represented in the reference data, whereas larger deviations arise for multilayer graphene, double interfaces, and new defect combinations that are absent from the training data. These results provide a foundation for large-scale atomistic simulations at near-DFT accuracy within the reference domain and suggest that the HDNNPs can be improved by expanding the reference datasets without modifying the network architecture.",
-    "category": "Crystal and Structure",
-    "source": "arXiv",
-    "published": "2026-12-11T05:07:16Z",
-    "updated": "2026-12-11T05:07:16Z",
-    "primary_category": "cond-mat.mtrl-sci",
-    "categories": [
-      "cond-mat.mtrl-sci",
-      "physics.comp-ph"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.19205v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.19205v1"
-      }
-    ],
-    "score": 67,
-    "infographic": {
-      "key_insight": "Three system-specific neural network potentials reproduce DFT energies with low test errors for silicon/graphene interfaces, graphene, and bulk silicon within represented local environments.",
-      "engineering_relevance": "These potentials provide a foundation for large-scale atomistic simulations relevant to silicon/graphene energy-storage materials.",
-      "method": [
-        "Train atom-centered symmetry-function HDNNPs on DFT and ab initio molecular dynamics data.",
-        "Use separate reference datasets for amorphous Si/graphene interfaces, graphene, and bulk Si.",
-        "Optimize descriptors, cutoffs, and Kalman-filter parameters through five-stage hyperparameter screening."
-      ],
-      "evidence_signal": "Datasets contain 4,811, 5,346, and 4,200 configurations sampled at 300–1600 K; respective test energy RMSEs are 0.989, 0.724, and 4.268 meV/atom, with force RMSEs of 155.0, 66.2, and 128.2 meV/Å.",
-      "watch_item": "Accuracy degrades for unrepresented environments, including multilayer graphene, double interfaces, and new defect combinations; broader reference data are needed before extrapolative use.",
-      "hashtags": [
-        "#MachineLearningPotentials",
-        "#MaterialsScience",
-        "#SiliconGraphene",
-        "#AtomisticSimulation",
-        "#DFT"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-11-arxiv-high_dimensional_neural_network_potentials_for_silicon_graphene_interfaces_graphene_and_bu",
-      "paper_title": "High-Dimensional Neural Network Potentials for Silicon/Graphene Interfaces, Graphene, and Bulk Silicon",
-      "paper_date": "2026-12-11",
-      "paper_category": "Crystal and Structure",
-      "generated_at": "2026-12-15T08:16:50",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-14-arxiv-beyond_energies_and_forces_latent_representations_of_foundation_interatomic_potentials",
-    "arxiv_id": "2612.21444v1",
-    "date": "2026-12-14",
-    "title": "Beyond Energies and Forces: Latent Representations of Foundation Interatomic Potentials",
-    "authors": "Liping Liu, Pranoy Ray, Andrea Darù, Hongliang Xin, Laura Gagliardi",
-    "abstract": "What do foundation machine-learned interatomic potentials learn beyond energies and forces? Here we investigate whether the information contained in these models can be used to predict properties for which they were not explicitly trained. We extract atomic embeddings from the energy prediction head of the Universal Model for Atoms (UMA) and use them to construct representations of molecules and materials without retraining the foundation model. Using a common strategy, we predict adsorption energies on metal surfaces, relaxed energies of high-entropy oxides, formation energies and bulk moduli of high-entropy alloys, and electronic properties and bond dissociation energies of fluorinated molecules. We also show that these representations complement conventional chemical and structural descriptors for predicting methane uptake in metal-organic frameworks. The resulting models achieve accuracy comparable to or better than that of models developed specifically for these systems. For high-entropy alloys, accurate predictions across thousands of compositions are obtained using only 100 training structures. Furthermore, distances between latent representations allow us to select representative training structures before their target properties are known, often improving prediction accuracy relative to random selection. These results demonstrate that the chemical information learned by foundation interatomic potentials can be reused to predict diverse properties and guide the selection of structures for subsequent calculations, reducing the need for both property-specific representations and additional reference data.",
-    "category": "Property Prediction",
-    "source": "arXiv",
-    "published": "2026-12-14T03:56:58Z",
-    "updated": "2026-12-14T03:56:58Z",
-    "primary_category": "cond-mat.mtrl-sci",
-    "categories": [
-      "cond-mat.mtrl-sci",
-      "cond-mat.dis-nn",
-      "physics.chem-ph"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.21444v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.21444v1"
-      }
-    ],
-    "score": 66,
-    "infographic": {
-      "key_insight": "Atomic embeddings from a foundation interatomic potential can predict diverse molecular and materials properties beyond its energy-and-force training targets without retraining the foundation model.",
-      "engineering_relevance": "Reusing learned representations can reduce property-specific feature engineering and reference calculations for materials screening.",
-      "method": [
-        "Extract atomic embeddings from the Universal Model for Atoms (UMA) energy prediction head.",
-        "Construct molecular and materials representations for downstream property prediction.",
-        "Use latent-space distances to select representative structures before their target properties are known."
-      ],
-      "evidence_signal": "Across adsorption, oxides, alloys, fluorinated molecules, and metal-organic frameworks, predictions were comparable to or better than specialized models; high-entropy alloy predictions covered thousands of compositions using only 100 training structures.",
-      "watch_item": "The abstract does not establish performance outside the evaluated chemical domains; new applications still require labeled reference data and validation.",
-      "hashtags": [
-        "#AIMaterials",
-        "#InteratomicPotentials",
-        "#LatentRepresentations",
-        "#PropertyPrediction",
-        "#DataEfficientLearning"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-14-arxiv-beyond_energies_and_forces_latent_representations_of_foundation_interatomic_potentials",
-      "paper_title": "Beyond Energies and Forces: Latent Representations of Foundation Interatomic Potentials",
-      "paper_date": "2026-12-14",
-      "paper_category": "Property Prediction",
-      "generated_at": "2026-12-15T08:16:52",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-13-arxiv-computational_insights_into_rb2agbibr6_fasni3_dual_absorber_perovskite_solar_cells_for_eff",
-    "arxiv_id": "2612.21042v1",
-    "date": "2026-12-13",
-    "title": "Computational Insights into Rb2AgBiBr6/FASnI3 Dual-Absorber Perovskite Solar Cells for Efficient Lead-Free Photovoltaics",
-    "authors": "Abdullah Saleh, Md Bin Yeamin, Md Tashfiq Bin Kashem",
-    "abstract": "The development of efficient lead-free perovskite solar cells remains challenging owing to the limited spectral utilization of inorganic double perovskites and the unfavorable recombination and stability characteristics of tin-based perovskites. Here, a dual-absorber architecture integrating rubidium silver bismuth bromide (Rb2AgBiBr6) and formamidinium tin iodide (FASnI3) within a common junction is investigated to exploit their complementary optoelectronic properties. A physics-based numerical framework implemented in Silvaco ATLAS is employed to elucidate the interplay between optical absorption, carrier transport, and recombination. Incorporating FASnI3 beneath Rb2AgBiBr6 broadens the spectral response, increasing the short-circuit current density from 10.0 to 30.42 mA cm-2 and the power conversion efficiency (PCE) from 9.27% to 26.22%, despite a reduction in photovoltage. Systematic parametric investigations reveal that a thinner Rb2AgBiBr6 layer combined with a thicker FASnI3 layer and low acceptor concentrations favors efficient carrier collection. Bulk recombination within FASnI3 and interfacial recombination at the Rb2AgBiBr6/FASnI3 and FASnI3/Cu2O junctions are identified as the dominant recombination-related constraints. With optimized material and device parameters, the proposed architecture achieves a predicted open-circuit voltage of 1.086 V, short-circuit current density of 32.05 mA cm-2, fill factor of 85.21%, and PCE of 29.65% under standard operating conditions. Beyond efficiency optimization, this work establishes design guidelines for integrating inorganic double perovskites with tin-based absorbers, identifying critical material and interfacial requirements for experimental realization and opening avenues for combined spectral management and interface engineering in lead-free perovskite photovoltaics.",
-    "category": "Energy Materials",
-    "source": "arXiv",
-    "published": "2026-12-13T18:27:08Z",
-    "updated": "2026-12-13T18:27:08Z",
-    "primary_category": "cond-mat.mtrl-sci",
-    "categories": [
-      "cond-mat.mtrl-sci",
-      "physics.app-ph"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.21042v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.21042v1"
-      }
-    ],
-    "score": 66,
-    "infographic": {
-      "key_insight": "Simulated Rb2AgBiBr6/FASnI3 dual-absorber solar cells broaden spectral utilization and reach a predicted optimized efficiency of 29.65% without lead.",
-      "engineering_relevance": "Pairing complementary absorbers offers a route to higher photocurrent, provided bulk and interface recombination are controlled.",
-      "method": [
-        "Physics-based device simulation in Silvaco ATLAS.",
-        "Parametric studies of absorber thickness, acceptor concentration, and recombination.",
-        "Optimization of material and device parameters."
-      ],
-      "evidence_signal": "Adding FASnI3 increased simulated efficiency from 9.27% to 26.22%; optimization yielded 29.65% efficiency, 1.086 V open-circuit voltage, 32.05 mA/cm² short-circuit current density, and 85.21% fill factor.",
-      "watch_item": "Performance remains a numerical prediction requiring experimental validation, particularly of FASnI3 bulk quality and recombination at both adjoining interfaces.",
-      "hashtags": [
-        "#LeadFreePerovskites",
-        "#DualAbsorber",
-        "#SolarCells",
-        "#DeviceSimulation",
-        "#InterfaceEngineering"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-13-arxiv-computational_insights_into_rb2agbibr6_fasni3_dual_absorber_perovskite_solar_cells_for_eff",
-      "paper_title": "Computational Insights into Rb2AgBiBr6/FASnI3 Dual-Absorber Perovskite Solar Cells for Efficient Lead-Free Photovoltaics",
-      "paper_date": "2026-12-13",
-      "paper_category": "Energy Materials",
-      "generated_at": "2026-12-15T08:16:54",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-14-arxiv-hybridized_electronic_states_in_tmd_heterobilayers_revealed_by_van_der_waals_tunneling_spe",
-    "arxiv_id": "2612.22808v1",
-    "date": "2026-12-14",
-    "title": "Hybridized electronic states in TMD heterobilayers revealed by van der Waals tunneling spectroscopy",
-    "authors": "Karolina Łempicka-Mirek, Jonas D. Ziegler, Jiang Cao, Nicolas Vetsch, Shengyu Shan, Yang Xu",
-    "abstract": "The electronic band structure is the critical characteristic of crystalline materials, determining their electrical and optical properties. Experimental investigations of electronic energy states are essential for both advancing materials science and driving technological innovation. Here, we introduce van der Waals tunneling spectroscopy as a method for probing the intrinsic electronic band structure of transition metal dichalcogenide heterobilayers. Using vertical Au/hBN/graphene tunnel junctions, we resolve multiple features in the differential conductance of TMD bilayers. For WS2/MoS2, comparison of the sequence and relative spacing of the measured features with the valley-resolved density of states calculated by density functional theory supports assignments to electronic states near Γ, K, M, and Q. In particular, the two prominent positive-bias resonances are consistent with interlayer hybridized valence states near Γ. The TMD bilayer sits on the grounded graphene electrode, outside the hBN tunnel barrier, allowing its electronic states to be probed without a separate electrostatic gate or applying an electric field. The signatures persist up to room temperature and across multiple material combinations, demonstrating the versatility of our approach.",
-    "category": "Crystal and Structure",
-    "source": "arXiv",
-    "published": "2026-12-14T17:58:31Z",
-    "updated": "2026-12-14T17:58:31Z",
-    "primary_category": "cond-mat.mes-hall",
-    "categories": [
-      "cond-mat.mes-hall",
-      "cond-mat.mtrl-sci",
-      "physics.optics"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.22808v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.22808v1"
-      }
-    ],
-    "score": 65,
-    "infographic": {
-      "key_insight": "Van der Waals tunneling spectroscopy reveals electronic-state signatures in TMD heterobilayers, including resonances consistent with interlayer-hybridized valence states near Γ.",
-      "engineering_relevance": "The approach supports characterization of layered semiconductor band structures for electronic and optoelectronic engineering without a separate electrostatic gate.",
-      "method": [
-        "Use vertical Au/hBN/graphene tunnel junctions with the TMD heterobilayer on grounded graphene, outside the tunnel barrier.",
-        "Measure differential conductance to resolve electronic-state features.",
-        "Compare feature sequences and relative spacings with valley-resolved density functional theory calculations."
-      ],
-      "evidence_signal": "For WS2/MoS2, measured features support assignments near Γ, K, M, and Q; signatures persist up to room temperature and across multiple material combinations.",
-      "watch_item": "Valley and hybridization assignments rely on comparison with calculated density of states; the abstract provides no quantitative uncertainty for these assignments.",
-      "hashtags": [
-        "#VanDerWaals",
-        "#TunnelingSpectroscopy",
-        "#TMDHeterobilayers",
-        "#ElectronicStructure",
-        "#MaterialsScience"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-14-arxiv-hybridized_electronic_states_in_tmd_heterobilayers_revealed_by_van_der_waals_tunneling_spe",
-      "paper_title": "Hybridized electronic states in TMD heterobilayers revealed by van der Waals tunneling spectroscopy",
-      "paper_date": "2026-12-14",
-      "paper_category": "Crystal and Structure",
-      "generated_at": "2026-12-15T08:16:56",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-14-arxiv-evaluation_of_first_principles_hubbard_and_hund_corrected_dft_for_defect_formation_energie",
-    "arxiv_id": "2612.22082v1",
-    "date": "2026-12-14",
-    "title": "Evaluation of first-principles Hubbard and Hund corrected DFT for defect formation energies in non-magnetic transition metal oxides",
-    "authors": "Daniel S. Lambert, David D. O'Regan",
-    "abstract": "Recent advances have shown that first-principles DFT+U techniques, such as DFT+U+J with parameters from linear response, are capable of high bandgap accuracy in transition metal oxides at a fraction of the computational cost of hybrid functionals. Extending the use of these functionals to defect calculations could save computational resources, but there is limited knowledge on whether such techniques are capable of reliably modelling defect energies. Furthermore, the use of separate U and J values for the same atomic species in different chemical environments, within the same system, can introduce significant errors into formation energy calculations. In this work, for ZrO2, HfO2, and TiO2, we compare calculated defect properties for PBE, DFT+U+J, and prior results from the literature. For ZrO2 and HfO2, we identify three different practical methods that address the environment-dependent U and J value problem acceptably well, unlike the default naïve approach that yields unphysical defect formation energies. Our proposed techniques all yield formation energies, transition levels and defect concentration predictions that, while not identical to each other, are qualitatively in line with literature values. In TiO2, the formation energies are reasonably accurate, yet the localisation behaviour differs from that of the most reliable literature comparators, indicating a remaining difficulty for DFT+U+J with shallow defect levels.",
-    "category": "Property Prediction",
-    "source": "arXiv",
-    "published": "2026-12-14T12:05:22Z",
-    "updated": "2026-12-14T12:05:22Z",
-    "primary_category": "cond-mat.mtrl-sci",
-    "categories": [
-      "cond-mat.mtrl-sci",
-      "physics.chem-ph",
-      "physics.comp-ph"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.22082v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.22082v1"
-      }
-    ],
-    "score": 65,
-    "infographic": {
-      "key_insight": "First-principles DFT+U+J can yield qualitatively credible defect predictions in ZrO2 and HfO2 when environment-dependent U and J values are handled carefully.",
-      "engineering_relevance": "The approach could reduce computational costs for oxide defect modelling relative to hybrid functionals, supporting materials screening.",
-      "method": [
-        "Compare PBE and linear-response DFT+U+J defect calculations with literature results for ZrO2, HfO2 and TiO2.",
-        "Evaluate three practical treatments of environment-dependent U and J values in ZrO2 and HfO2.",
-        "Assess formation energies, transition levels, defect concentrations and localisation behaviour."
-      ],
-      "evidence_signal": "All three treatments give qualitatively literature-consistent predictions for ZrO2 and HfO2, whereas the naïve approach produces unphysical formation energies.",
-      "watch_item": "TiO2 formation energies are reasonably accurate, but localisation differs from the most reliable literature comparators, highlighting difficulty with shallow defect levels.",
-      "hashtags": [
-        "#ComputationalMaterials",
-        "#DensityFunctionalTheory",
-        "#HubbardU",
-        "#DefectEngineering",
-        "#TransitionMetalOxides"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-14-arxiv-evaluation_of_first_principles_hubbard_and_hund_corrected_dft_for_defect_formation_energie",
-      "paper_title": "Evaluation of first-principles Hubbard and Hund corrected DFT for defect formation energies in non-magnetic transition metal oxides",
-      "paper_date": "2026-12-14",
-      "paper_category": "Property Prediction",
-      "generated_at": "2026-12-15T08:16:57",
+      "generated_at": "2026-12-16T04:56:30",
       "generator": "openai"
     }
   }

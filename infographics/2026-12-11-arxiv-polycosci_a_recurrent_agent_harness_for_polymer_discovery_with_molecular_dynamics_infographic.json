@@ -1,18 +1,18 @@
 {
-  "key_insight": "PolyCoSci uses an LLM agent to revise polymer-family searches from prior molecular dynamics outcomes, reaching all four thermal-conductivity targets in two independent campaigns.",
-  "engineering_relevance": "Adaptive family selection can reduce costly molecular dynamics evaluations when searching for higher-thermal-conductivity polymers.",
+  "key_insight": "PolyCoSci combines an LLM agent, GNN ranking, and molecular dynamics feedback to adapt polymer searches and clear thermal-conductivity targets with fewer evaluations than its allotted budget.",
+  "engineering_relevance": "Adaptive selection of polymer families could reduce costly simulation work when screening materials for thermal applications.",
   "method": [
-    "Define candidate polymer families using substructure queries.",
-    "Select batches ranked by a graph neural network trained on molecular dynamics data.",
-    "Revise searches using above-, near-, or below-target outcomes, recording queries, batches, and rationales before simulation."
+    "Define candidate polymer families using agent-generated substructure queries.",
+    "Select batches using a GNN trained on molecular dynamics data.",
+    "Revise each search round using prior results categorized relative to conductivity targets."
   ],
-  "evidence_signal": "The two campaigns cleared targets spanning 0.45–0.60 W/(m K) after 27 and 30 MD evaluations, respectively, within an 80-evaluation budget per campaign; in the first, 12 of 27 candidates reached ≥0.45 W/(m K), versus 0 of 30 random candidates.",
-  "watch_item": "Evidence is limited to two simulation-based campaigns; experimental thermal-conductivity validation is not reported in the abstract.",
+  "evidence_signal": "Two independent campaigns cleared all four targets from 0.45 to 0.60 W/(m K) using 27 and 30 MD evaluations against budgets of 80 each; continuing the para-aramid GNN ranking without the agent yielded no candidates above 0.55 W/(m K) in 26 further evaluations.",
+  "watch_item": "Evidence is limited to two simulation-based campaigns; experimental validation and broader search robustness remain unestablished.",
   "hashtags": [
+    "#AIMaterials",
     "#PolymerDiscovery",
     "#MolecularDynamics",
-    "#AIAgents",
-    "#GraphNeuralNetworks",
+    "#LLMAgents",
     "#ThermalConductivity"
   ],
   "model": "gpt-6.1-sol",
@@ -21,6 +21,6 @@
   "paper_title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
   "paper_date": "2026-12-11",
   "paper_category": "Property Prediction",
-  "generated_at": "2026-12-15T08:16:24",
+  "generated_at": "2026-12-16T04:56:00",
   "generator": "openai"
 }
