@@ -1,18 +1,18 @@
 {
-  "key_insight": "Graph neural networks predict permanent-magnet performance from grain adjacency graphs, with easy-axis orientation emerging as the dominant feature across prediction targets.",
-  "engineering_relevance": "The surrogate can reduce reliance on expensive micromagnetic modeling when screening NdFeB microstructures, while uncertainty estimates help flag unfamiliar designs.",
+  "key_insight": "Graph neural networks predict permanent-magnet properties from grain adjacency graphs, identifying easy-axis orientation as the dominant feature while retaining microstructure sensitivity for coercivity.",
+  "engineering_relevance": "The surrogate offers a computationally efficient route to screening NdFeB microstructures, with uncertainty estimates to flag potentially unreliable predictions.",
   "method": [
-    "Train on 1,612 synthetic Nd2Fe14B microstructures with a non-magnetic intergranular phase, using an embedded Stoner–Wohlfarth model as the reference.",
-    "Use separate graph models to predict coercivity, maximum energy product, and grain-level switching fields; interpret predictions with gradient-based saliency.",
-    "Assess uncertainty using heteroscedastic variance estimation, Monte Carlo dropout, and deep ensembles."
+    "Train on 1,612 synthetic Nd2Fe14B microstructures labeled using an embedded Stoner–Wohlfarth reduced-order model.",
+    "Use three independently trained models to predict coercivity, maximum energy product, and grain-switching fields.",
+    "Apply gradient-based saliency and compare heteroscedastic variance estimation, Monte Carlo dropout, and deep ensembles."
   ],
-  "evidence_signal": "Coercivity predictions achieved test-set R² = 0.97 and R² = 0.82 on larger microstructures outside the training range; only deep ensembles reliably increased epistemic uncertainty for out-of-distribution structures in this setup.",
-  "watch_item": "For poorly represented grain-size distributions and easy-axis misalignments, the surrogate reproduced qualitative coercivity trends but systematically overestimated coercivity.",
+  "evidence_signal": "Coercivity predictions achieve test-set R² = 0.97 and R² = 0.82 on larger microstructures outside the training range; only deep ensembles reliably flag higher out-of-distribution epistemic uncertainty in this setup.",
+  "watch_item": "For underrepresented grain-size distributions and easy-axis misalignments, the surrogate reproduces qualitative coercivity trends but systematically overestimates coercivity.",
   "hashtags": [
     "#GraphNeuralNetworks",
+    "#MaterialsInformatics",
     "#PermanentMagnets",
     "#MicrostructureDesign",
-    "#ExplainableAI",
     "#UncertaintyQuantification"
   ],
   "model": "gpt-6.1-sol",
@@ -21,6 +21,6 @@
   "paper_title": "Graph Neural Networks for Explainable and Uncertainty-Aware Design of Permanent-Magnet Microstructures",
   "paper_date": "2026-12-14",
   "paper_category": "Microstructure",
-  "generated_at": "2026-12-17T17:03:27",
+  "generated_at": "2026-12-18T16:37:10",
   "generator": "openai"
 }

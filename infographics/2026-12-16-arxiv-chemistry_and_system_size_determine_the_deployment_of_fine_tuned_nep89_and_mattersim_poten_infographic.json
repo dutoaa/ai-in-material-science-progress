@@ -1,19 +1,19 @@
 {
-  "key_insight": "Fine-tuning NEP89 and MatterSim improves static accuracy but can worsen relaxed structures, making deployment dependent on chemistry, task, and system size.",
-  "engineering_relevance": "MatterSim is faster up to 8,192 atoms, while NEP89 is faster beyond that size and reaches 54,000 atoms using about 2 GiB.",
+  "key_insight": "Fine-tuning improves static prediction errors but can worsen relaxed structures, making chemistry, task, and system size critical to choosing NEP89 or MatterSim.",
+  "engineering_relevance": "MatterSim is faster up to 8,192 atoms, while NEP89 is faster above that size and reaches 54,000 atoms using approximately 2 GiB.",
   "method": [
-    "Benchmark base potentials on 9,989 OQMD crystals.",
+    "Benchmark base NEP89 and MatterSim on 9,989 OQMD crystals.",
     "Compare base and fine-tuned models across five target systems.",
-    "Evaluate static errors, relaxed structures, starting-point consistency, and computational cost."
+    "Evaluate static errors, relaxation accuracy, starting-point consistency, and computational cost."
   ],
-  "evidence_signal": "Fine-tuning reduced static errors by 7.1–98.6%, but increased relaxation RMSD and volume error in lithium-battery materials and halide perovskites while reducing both in Nb–Ta–Ti–Hf alloys.",
-  "watch_item": "Validate relaxation quality for each target chemistry rather than assuming lower static errors imply more reliable structures.",
+  "evidence_signal": "Fine-tuning reduced static errors by 7.1–98.6% but increased relaxation RMSD and volume error in lithium-battery materials and halide perovskites, while reducing both in Nb-Ta-Ti-Hf alloys.",
+  "watch_item": "Do not select a fine-tuned potential using static errors alone; validate relaxation behavior for the target chemistry and benchmark performance on deployment hardware.",
   "hashtags": [
-    "#MaterialsScience",
-    "#MachineLearningPotentials",
-    "#AtomisticSimulation",
-    "#CrystalStructures",
-    "#ScientificComputing"
+    "#AIMaterials",
+    "#InteratomicPotentials",
+    "#MaterialsSimulation",
+    "#FineTuning",
+    "#ComputationalMaterials"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Chemistry and System Size Determine the Deployment of Fine-Tuned NEP89 and MatterSim Potentials",
   "paper_date": "2026-12-16",
   "paper_category": "Crystal and Structure",
-  "generated_at": "2026-12-17T17:02:59",
+  "generated_at": "2026-12-18T16:36:42",
   "generator": "openai"
 }
