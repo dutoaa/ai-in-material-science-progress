@@ -1,13 +1,13 @@
 {
-  "key_insight": "Light-Cone Monte Carlo batches sufficiently separated local edits and reuses intermediate graph-network features while preserving exact Metropolis inference.",
-  "engineering_relevance": "The method accelerates repeated energy evaluations in atomistic Monte Carlo without changing the message-passing model’s predictions.",
+  "key_insight": "Light-Cone Monte Carlo batches sufficiently separated local edits and reuses cached message-passing features while preserving exact incremental inference inside Metropolis chains.",
+  "engineering_relevance": "The method reduces repeated neural-potential evaluation costs, accelerating atomistic Monte Carlo sampling without changing the model’s energy predictions beyond numerical precision.",
   "method": [
-    "For an L-layer, one-hop network on a fixed graph, batch edits more than 2L hops apart using a shared cache snapshot.",
-    "Commit any accepted subset while restoring cached features to those of a fresh forward pass.",
-    "For a nonlinear readout of a pooled summary, run acceptance tests sequentially while evaluating local edits in parallel."
+    "For an L-layer, one-hop network on a fixed graph, batch edits more than 2L hops apart using one cache snapshot.",
+    "Commit any accepted subset and update affected cached features to match a fresh forward pass.",
+    "With a nonlinear readout of a pooled summary, run acceptance tests sequentially while batching local feature calculations."
   ],
-  "evidence_signal": "Across seven interatomic potentials, double-precision energy differences matched full evaluation within 3×10⁻⁹ eV; on a 128,000-atom alloy, caching delivered 3.2–8.8× lower steady-state time per trial than optimised local recomputation across four potentials in double and mixed precision.",
-  "watch_item": "The guarantee assumes a fixed graph with one-hop message passing and sufficient edit separation; changing graph connectivity requires additional care.",
+  "evidence_signal": "Across seven interatomic potentials, double-precision energy differences matched full evaluation within 3×10^-9 eV; on a 128,000-atom alloy, four potentials achieved 3.2–8.8× lower steady-state time per trial than optimised local recomputation in double and mixed precision.",
+  "watch_item": "The exact batching guarantee assumes a fixed graph and sufficient edit separation; cache storage and sequential acceptance tests may limit practical gains.",
   "hashtags": [
     "#AIMaterialsScience",
     "#MonteCarlo",
@@ -21,6 +21,6 @@
   "paper_title": "Light-Cone Monte Carlo: Exact Batched Incremental Inference of Message-Passing Networks inside Metropolis Chains",
   "paper_date": "2026-12-16",
   "paper_category": "AI materials science",
-  "generated_at": "2026-12-18T16:37:08",
+  "generated_at": "2026-12-19T15:41:30",
   "generator": "openai"
 }
