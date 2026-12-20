@@ -1,19 +1,19 @@
 {
-  "key_insight": "HIVE refines machine-learned Kohn–Sham Hamiltonians step by step and uses dispersion among stepwise estimates to rank likely errors without reference labels.",
-  "engineering_relevance": "The error ranking can help prioritize structures for costly DFT recomputation while improving prediction accuracy through additional rollout steps without retraining.",
+  "key_insight": "HIVE refines machine-learned Kohn–Sham Hamiltonians step by step and uses variation among stepwise estimates to rank likely errors without reference labels.",
+  "engineering_relevance": "The model can help prioritize structures for costly DFT recomputation while improving prediction accuracy through additional inference steps without retraining.",
   "method": [
-    "Train an equivariant model at randomly sampled points along a deterministic path from zero to the target Hamiltonian.",
-    "Repeatedly apply the same learned field to the evolving Hamiltonian during inference.",
+    "Train an equivariant model at randomly sampled points on a deterministic path from zero to the target Hamiltonian.",
+    "Repeatedly apply the same learned field to refine the evolving Hamiltonian prediction.",
     "Average stepwise estimates for the final prediction and use their dispersion as an error-ranking score."
   ],
-  "evidence_signal": "Across four periodic benchmarks with PBE and HSE06 labels, HIVE improves the best reported Hamiltonian MAE on three and matches it on one; dispersion achieves Spearman correlations of 0.98–0.99 with per-structure error on structural shifts in three PBE systems.",
-  "watch_item": "Dispersion provides a relative error ranking, not a calibrated error bound; its reliability beyond the evaluated structural shifts remains to be established.",
+  "evidence_signal": "Across four periodic PBE/HSE06 benchmarks, HIVE improves the best reported Hamiltonian MAE on three and matches it on one; dispersion achieves Spearman correlations of 0.98–0.99 with per-structure error on newly DFT-labelled structural shifts in three PBE systems.",
+  "watch_item": "Dispersion provides an error ranking rather than a calibrated error bound, and its reliability beyond the tested structural shifts remains to be established.",
   "hashtags": [
     "#AIMaterials",
-    "#HamiltonianLearning",
-    "#DensityFunctionalTheory",
+    "#KohnSham",
+    "#DFT",
     "#EquivariantLearning",
-    "#ErrorRanking"
+    "#UncertaintyQuantification"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Stepwise Refinement and Label-Free Error Ranking for Kohn-Sham Hamiltonians",
   "paper_date": "2026-12-17",
   "paper_category": "Crystal and Structure",
-  "generated_at": "2026-12-19T15:41:09",
+  "generated_at": "2026-12-20T15:56:57",
   "generator": "openai"
 }

@@ -1,6 +1,6 @@
 # AI materials science Progress Public Resources
 
-Generated: 2026-12-19
+Generated: 2026-12-20
 Public site: https://dutoaa.github.io/ai-in-material-science-progress/
 
 ## 1. Discovering internal states for multi-scale constitutive modelling of granular materials
