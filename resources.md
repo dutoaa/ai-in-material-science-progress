@@ -1,9 +1,33 @@
 # AI materials science Progress Public Resources
 
-Generated: 2026-12-20
+Generated: 2026-12-21
 Public site: https://dutoaa.github.io/ai-in-material-science-progress/
 
-## 1. Discovering internal states for multi-scale constitutive modelling of granular materials
+## 1. PhononAgent: Efficient and Autonomous Phonon Calculations via Fine-Tuning of Machine-Learned Force Fields
+
+- Date: 2026-12-18
+- Category: Crystal and Structure
+- arXiv: https://arxiv.org/abs/2612.30066v1
+- PDF: https://arxiv.org/pdf/2612.30066v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-18-arxiv-phononagent_efficient_and_autonomous_phonon_calculations_via_fine_tuning_of_machine_learne_infographic.json
+
+## 2. A machine-learned potential for charged defects in chalcogenide semiconductors
+
+- Date: 2026-12-18
+- Category: Materials Discovery
+- arXiv: https://arxiv.org/abs/2612.29862v1
+- PDF: https://arxiv.org/pdf/2612.29862v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-18-arxiv-a_machine_learned_potential_for_charged_defects_in_chalcogenide_semiconductors_infographic.json
+
+## 3. Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration
+
+- Date: 2026-12-18
+- Category: Microstructure
+- arXiv: https://arxiv.org/abs/2612.30432v1
+- PDF: https://arxiv.org/pdf/2612.30432v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-18-arxiv-machine_learning_interatomic_potentials_for_electrochemistry_merging_grace_with_acks2_char_infographic.json
+
+## 4. Discovering internal states for multi-scale constitutive modelling of granular materials
 
 - Date: 2026-12-17
 - Category: Materials Discovery
@@ -11,23 +35,15 @@ Public site: https://dutoaa.github.io/ai-in-material-science-progress/
 - PDF: https://arxiv.org/pdf/2612.28812v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-17-arxiv-discovering_internal_states_for_multi_scale_constitutive_modelling_of_granular_materials_infographic.json
 
-## 2. Generative Diffusion Surrogate for Atomistic Cyclic Fracture at SiC-SiC Bonded Interfaces
+## 5. ReFract: Projection-aware diffusion model with Radon-domain attention for noise-robust electron backscatter diffraction pattern restoration and crystallographic indexing
 
-- Date: 2026-12-16
-- Category: Microstructure
-- arXiv: https://arxiv.org/abs/2612.27316v1
-- PDF: https://arxiv.org/pdf/2612.27316v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-16-arxiv-generative_diffusion_surrogate_for_atomistic_cyclic_fracture_at_sic_sic_bonded_interfaces_infographic.json
+- Date: 2026-12-18
+- Category: Crystal and Structure
+- arXiv: https://arxiv.org/abs/2612.30273v1
+- PDF: https://arxiv.org/pdf/2612.30273v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-18-arxiv-refract_projection_aware_diffusion_model_with_radon_domain_attention_for_noise_robust_elec_infographic.json
 
-## 3. Effect of sintering temperature, post annealing and aging treatment on local functional and nano scratch behavior of spark plasma sintered NiTi alloy
-
-- Date: 2026-12-17
-- Category: Microstructure
-- arXiv: https://arxiv.org/abs/2612.29128v1
-- PDF: https://arxiv.org/pdf/2612.29128v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-17-arxiv-effect_of_sintering_temperature_post_annealing_and_aging_treatment_on_local_functional_and_infographic.json
-
-## 4. Don't Put All Your Trust in One Bucket: Support-Preserving LLM-Guided Restarts for High-Dimensional Bayesian Optimization
+## 6. Don't Put All Your Trust in One Bucket: Support-Preserving LLM-Guided Restarts for High-Dimensional Bayesian Optimization
 
 - Date: 2026-12-17
 - Category: Materials Discovery
@@ -35,7 +51,7 @@ Public site: https://dutoaa.github.io/ai-in-material-science-progress/
 - PDF: https://arxiv.org/pdf/2612.28041v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-17-arxiv-don_t_put_all_your_trust_in_one_bucket_support_preserving_llm_guided_restarts_for_high_dim_infographic.json
 
-## 5. A conditional flow matching model for heterogeneous catalyst design
+## 7. A conditional flow matching model for heterogeneous catalyst design
 
 - Date: 2026-12-17
 - Category: Materials Discovery
@@ -43,15 +59,15 @@ Public site: https://dutoaa.github.io/ai-in-material-science-progress/
 - PDF: https://arxiv.org/pdf/2612.27756v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-17-arxiv-a_conditional_flow_matching_model_for_heterogeneous_catalyst_design_infographic.json
 
-## 6. Accelerated thermomechanics of polycrystals with symmetry-aware machine learning
+## 8. Scalable Wannier Hamiltonian learning with long-range electrostatics for dynamically disordered materials
 
-- Date: 2026-12-14
-- Category: Crystal and Structure
-- arXiv: https://arxiv.org/abs/2612.23354v1
-- PDF: https://arxiv.org/pdf/2612.23354v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-14-arxiv-accelerated_thermomechanics_of_polycrystals_with_symmetry_aware_machine_learning_infographic.json
+- Date: 2026-12-18
+- Category: Property Prediction
+- arXiv: https://arxiv.org/abs/2612.30008v1
+- PDF: https://arxiv.org/pdf/2612.30008v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-18-arxiv-scalable_wannier_hamiltonian_learning_with_long_range_electrostatics_for_dynamically_disor_infographic.json
 
-## 7. Chemistry and System Size Determine the Deployment of Fine-Tuned NEP89 and MatterSim Potentials
+## 9. Chemistry and System Size Determine the Deployment of Fine-Tuned NEP89 and MatterSim Potentials
 
 - Date: 2026-12-16
 - Category: Crystal and Structure
@@ -59,7 +75,31 @@ Public site: https://dutoaa.github.io/ai-in-material-science-progress/
 - PDF: https://arxiv.org/pdf/2612.26398v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-16-arxiv-chemistry_and_system_size_determine_the_deployment_of_fine_tuned_nep89_and_mattersim_poten_infographic.json
 
-## 8. NOMUS-preview, A Neural Operator Model for Universal Simulation
+## 10. Generative Diffusion Surrogate for Atomistic Cyclic Fracture at SiC-SiC Bonded Interfaces
+
+- Date: 2026-12-16
+- Category: Microstructure
+- arXiv: https://arxiv.org/abs/2612.27316v1
+- PDF: https://arxiv.org/pdf/2612.27316v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-16-arxiv-generative_diffusion_surrogate_for_atomistic_cyclic_fracture_at_sic_sic_bonded_interfaces_infographic.json
+
+## 11. Effect of sintering temperature, post annealing and aging treatment on local functional and nano scratch behavior of spark plasma sintered NiTi alloy
+
+- Date: 2026-12-17
+- Category: Microstructure
+- arXiv: https://arxiv.org/abs/2612.29128v1
+- PDF: https://arxiv.org/pdf/2612.29128v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-17-arxiv-effect_of_sintering_temperature_post_annealing_and_aging_treatment_on_local_functional_and_infographic.json
+
+## 12. Deep machine learning interatomic potential for vanadium oxide
+
+- Date: 2026-12-17
+- Category: Crystal and Structure
+- arXiv: https://arxiv.org/abs/2612.29459v1
+- PDF: https://arxiv.org/pdf/2612.29459v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-17-arxiv-deep_machine_learning_interatomic_potential_for_vanadium_oxide_infographic.json
+
+## 13. NOMUS-preview, A Neural Operator Model for Universal Simulation
 
 - Date: 2026-12-17
 - Category: Materials Discovery
@@ -67,15 +107,7 @@ Public site: https://dutoaa.github.io/ai-in-material-science-progress/
 - PDF: https://arxiv.org/pdf/2612.27896v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-17-arxiv-nomus_preview_a_neural_operator_model_for_universal_simulation_infographic.json
 
-## 9. Stepwise Refinement and Label-Free Error Ranking for Kohn-Sham Hamiltonians
-
-- Date: 2026-12-17
-- Category: Crystal and Structure
-- arXiv: https://arxiv.org/abs/2612.29050v1
-- PDF: https://arxiv.org/pdf/2612.29050v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-17-arxiv-stepwise_refinement_and_label_free_error_ranking_for_kohn_sham_hamiltonians_infographic.json
-
-## 10. FieldForge: A Pretraining and Post-Training Framework for Flow-Based Crystal Generation
+## 14. FieldForge: A Pretraining and Post-Training Framework for Flow-Based Crystal Generation
 
 - Date: 2026-12-16
 - Category: Materials Discovery
@@ -83,7 +115,39 @@ Public site: https://dutoaa.github.io/ai-in-material-science-progress/
 - PDF: https://arxiv.org/pdf/2612.26436v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-16-arxiv-fieldforge_a_pretraining_and_post_training_framework_for_flow_based_crystal_generation_infographic.json
 
-## 11. Engineering ferromagnetism at (100) KTaO3/LaTiO3 heterointerfaces via termination control
+## 15. Thickness-Dependent Oxidation of 1T-TaS2
+
+- Date: 2026-12-18
+- Category: Crystal and Structure
+- arXiv: https://arxiv.org/abs/2612.30477v1
+- PDF: https://arxiv.org/pdf/2612.30477v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-18-arxiv-thickness_dependent_oxidation_of_1t_tas2_infographic.json
+
+## 16. Challenging the Limits of Reliable CNN Classification for a Hidden Long-Range Order
+
+- Date: 2026-12-18
+- Category: Crystal and Structure
+- arXiv: https://arxiv.org/abs/2612.31014v1
+- PDF: https://arxiv.org/pdf/2612.31014v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-18-arxiv-challenging_the_limits_of_reliable_cnn_classification_for_a_hidden_long_range_order_infographic.json
+
+## 17. LOBRE: Transferable Limit Order Book Representations for Low-Data Regimes
+
+- Date: 2026-12-18
+- Category: Crystal and Structure
+- arXiv: https://arxiv.org/abs/2612.30442v1
+- PDF: https://arxiv.org/pdf/2612.30442v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-18-arxiv-lobre_transferable_limit_order_book_representations_for_low_data_regimes_infographic.json
+
+## 18. Physics Checks Expose, but Forced Repair Fabricates: Auditing LLM Extraction of Perovskite Solar Cell Data with a Deterministic Provenance Gate
+
+- Date: 2026-12-18
+- Category: Property Prediction
+- arXiv: https://arxiv.org/abs/2612.29853v1
+- PDF: https://arxiv.org/pdf/2612.29853v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-18-arxiv-physics_checks_expose_but_forced_repair_fabricates_auditing_llm_extraction_of_perovskite_s_infographic.json
+
+## 19. Engineering ferromagnetism at (100) KTaO3/LaTiO3 heterointerfaces via termination control
 
 - Date: 2026-12-16
 - Category: Crystal and Structure
@@ -91,74 +155,10 @@ Public site: https://dutoaa.github.io/ai-in-material-science-progress/
 - PDF: https://arxiv.org/pdf/2612.25688v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-16-arxiv-engineering_ferromagnetism_at_100_ktao3_latio3_heterointerfaces_via_termination_control_infographic.json
 
-## 12. Universal charge-density model for predicting the electronic structure of high-pressure materials
+## 20. Beyond DeepLOB: Novel Deep Learning Architectures for Mid-Price Prediction of Limit Order Book
 
-- Date: 2026-12-17
+- Date: 2026-12-18
 - Category: Crystal and Structure
-- arXiv: https://arxiv.org/abs/2612.28676v1
-- PDF: https://arxiv.org/pdf/2612.28676v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-17-arxiv-universal_charge_density_model_for_predicting_the_electronic_structure_of_high_pressure_ma_infographic.json
-
-## 13. Mass-Invariant Transformation of Pinned Divacancy-Interstitial Clusters into Hexagonal {113} Phase in ion implanted and Electron irradiated Si: In situ HRTEM, GPA Study and DFT calculations
-
-- Date: 2026-12-17
-- Category: Crystal and Structure
-- arXiv: https://arxiv.org/abs/2612.28535v1
-- PDF: https://arxiv.org/pdf/2612.28535v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-17-arxiv-mass_invariant_transformation_of_pinned_divacancy_interstitial_clusters_into_hexagonal_113_infographic.json
-
-## 14. Machine-learning solute-defect binding energies across the periodic table
-
-- Date: 2026-12-15
-- Category: Materials Discovery
-- arXiv: https://arxiv.org/abs/2612.25500v1
-- PDF: https://arxiv.org/pdf/2612.25500v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-15-arxiv-machine_learning_solute_defect_binding_energies_across_the_periodic_table_infographic.json
-
-## 15. High-throughput Density Functional Theory screening of transparent ferromagnets
-
-- Date: 2026-12-17
-- Category: Materials Discovery
-- arXiv: https://arxiv.org/abs/2612.28458v1
-- PDF: https://arxiv.org/pdf/2612.28458v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-17-arxiv-high_throughput_density_functional_theory_screening_of_transparent_ferromagnets_infographic.json
-
-## 16. The fate of a grain boundary is governed by its network environment
-
-- Date: 2026-12-15
-- Category: Crystal and Structure
-- arXiv: https://arxiv.org/abs/2612.24899v1
-- PDF: https://arxiv.org/pdf/2612.24899v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-15-arxiv-the_fate_of_a_grain_boundary_is_governed_by_its_network_environment_infographic.json
-
-## 17. First-principles dielectric response and energetic-electron transport in the Fe-Cr-Nb-Zr high-entropy alloy: The role of configurational disorder
-
-- Date: 2026-12-17
-- Category: Crystal and Structure
-- arXiv: https://arxiv.org/abs/2612.29220v1
-- PDF: https://arxiv.org/pdf/2612.29220v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-17-arxiv-first_principles_dielectric_response_and_energetic_electron_transport_in_the_fe_cr_nb_zr_h_infographic.json
-
-## 18. Tailoring Interfacial Properties of Polymer Grafted Nanoparticle Composites via Loop-Linear Topological Graft Blends
-
-- Date: 2026-12-15
-- Category: Polymers and Composites
-- arXiv: https://arxiv.org/abs/2612.24743v1
-- PDF: https://arxiv.org/pdf/2612.24743v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-15-arxiv-tailoring_interfacial_properties_of_polymer_grafted_nanoparticle_composites_via_loop_linea_infographic.json
-
-## 19. Intelligent but Unanchored: Rethinking Data and Benchmarks for AI-Driven Materials Discovery
-
-- Date: 2026-12-17
-- Category: Crystal and Structure
-- arXiv: https://arxiv.org/abs/2612.27911v1
-- PDF: https://arxiv.org/pdf/2612.27911v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-17-arxiv-intelligent_but_unanchored_rethinking_data_and_benchmarks_for_ai_driven_materials_discover_infographic.json
-
-## 20. Light-Cone Monte Carlo: Exact Batched Incremental Inference of Message-Passing Networks inside Metropolis Chains
-
-- Date: 2026-12-16
-- Category: AI materials science
-- arXiv: https://arxiv.org/abs/2612.26150v1
-- PDF: https://arxiv.org/pdf/2612.26150v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-16-arxiv-light_cone_monte_carlo_exact_batched_incremental_inference_of_message_passing_networks_ins_infographic.json
+- arXiv: https://arxiv.org/abs/2612.31148v1
+- PDF: https://arxiv.org/pdf/2612.31148v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-18-arxiv-beyond_deeplob_novel_deep_learning_architectures_for_mid_price_prediction_of_limit_order_b_infographic.json

@@ -1,19 +1,19 @@
 {
-  "key_insight": "A diffusion model conditioned only on the initial microstructure predicts 17-frame atomistic crack evolution at bonded SiC–SiC interfaces under cyclic tension.",
-  "engineering_relevance": "The approach offers a potentially faster surrogate for MD when screening bonded SiC microstructures for power and high-temperature electronics.",
+  "key_insight": "A generative diffusion model predicts 17-frame atomistic crack evolution at bonded SiC–SiC interfaces from an initial microstructure image.",
+  "engineering_relevance": "The approach offers a potential rapid surrogate for molecular dynamics when screening bonded interfaces for power and high-temperature electronics.",
   "method": [
-    "Simulate 100 MD models spanning 10 grain structures and 10 void placements each over four loading cycles between 0 and 0.12 strain.",
+    "Simulate 100 models spanning 10 grain structures and 10 void placements per structure.",
     "Convert atomic configurations into images distinguishing grains, grain boundaries and cracks.",
-    "Train a conditional diffusion model to generate the full 17-frame loading history in one pass."
+    "Train a diffusion model to generate four loading cycles between 0 and 0.12 strain in one pass."
   ],
-  "evidence_signal": "On held-out models, predictions achieved mean SSIM ≈ 0.77 and MSE ≈ 0.023 relative to MD, capturing crack opening, closure and progressive grain-boundary broadening.",
-  "watch_item": "Errors are largest at peak strain, so predictions of maximum crack opening warrant particular validation.",
+  "evidence_signal": "On held-out models, predictions achieved mean SSIM ≈0.77 and MSE ≈0.023 relative to MD, reproducing crack opening, closure and progressive grain-boundary broadening.",
+  "watch_item": "Errors are largest at peak strain, so predictions warrant particular caution where crack opening is greatest.",
   "hashtags": [
     "#AIMaterials",
     "#DiffusionModels",
     "#SiliconCarbide",
-    "#FractureMechanics",
-    "#MolecularDynamics"
+    "#AtomisticSimulation",
+    "#InterfaceFracture"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Generative Diffusion Surrogate for Atomistic Cyclic Fracture at SiC-SiC Bonded Interfaces",
   "paper_date": "2026-12-16",
   "paper_category": "Microstructure",
-  "generated_at": "2026-12-20T15:56:44",
+  "generated_at": "2026-12-21T20:02:57",
   "generator": "openai"
 }
