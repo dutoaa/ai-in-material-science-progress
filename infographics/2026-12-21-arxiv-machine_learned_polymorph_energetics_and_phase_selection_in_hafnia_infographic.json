@@ -1,19 +1,19 @@
 {
-  "key_insight": "A machine-learned hafnia potential closely reproduces DFT energetics yet predicts the wrong high-temperature phase, exposing a limitation of the PBE reference rather than the fit.",
-  "engineering_relevance": "Reliable phase selection in hafnia ferroelectric devices requires validating both the learned potential and its reference physics under relevant strain and temperature conditions.",
+  "key_insight": "A machine-learned potential reproduces PBE-DFT hafnia energetics with high accuracy but predicts the wrong high-temperature phase, exposing a likely limitation of the reference rather than the fit.",
+  "engineering_relevance": "Reliable phase selection in silicon-compatible ferroelectric hafnia requires validating the underlying DFT reference, not just minimizing machine-learning errors.",
   "method": [
     "Train an equivariant MACE interatomic potential on PBE-DFT data.",
-    "Test unseen polymorph energetics, pressure crossings, elasticity, phonons, and transformation paths.",
-    "Use molecular dynamics and thermodynamic integration to evaluate temperature-driven phase selection."
+    "Evaluate unseen polymorphs, phase-crossing pressures, elasticity, phonons, and transformation paths.",
+    "Probe temperature-driven phase selection using molecular dynamics and thermodynamic integration."
   ],
-  "evidence_signal": "On structures outside training, MACE achieves 0.8 meV/atom polymorph-energy MAE and phase-crossing pressures within 0.1 GPa, but heating predicts Pbcn at 2200 K instead of the observed tetragonal phase.",
-  "watch_item": "PBE favors Pbcn over tetragonal hafnia, and its volume overestimate acts like tensile pressure; accurate fitting alone cannot correct these reference biases.",
+  "evidence_signal": "On structures outside training, MACE achieves 0.8 meV/atom polymorph-energy MAE, phase-crossing pressures within 0.1 GPa, and elastic-constant MAE of 2.3 GPa, while also matching measured Raman frequencies and elastic moduli.",
+  "watch_item": "At 2200 K, simulations select Pbcn rather than the observed tetragonal phase; the authors attribute this mismatch to PBE energetics and volume overestimation.",
   "hashtags": [
     "#AIMaterials",
     "#Hafnia",
-    "#MachineLearnedPotentials",
+    "#MachineLearningPotentials",
     "#Ferroelectrics",
-    "#PhaseTransitions"
+    "#PhaseSelection"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Machine-Learned Polymorph Energetics and Phase Selection in Hafnia",
   "paper_date": "2026-12-21",
   "paper_category": "Crystal and Structure",
-  "generated_at": "2026-12-22T17:50:38",
+  "generated_at": "2026-12-23T17:43:50",
   "generator": "openai"
 }
