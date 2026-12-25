@@ -1,6 +1,6 @@
 # AI materials science Progress Public Resources
 
-Generated: 2026-12-24
+Generated: 2026-12-25
 Public site: https://dutoaa.github.io/ai-in-material-science-progress/
 
 ## 1. Magnetic structure prediction with E(3)-equivariant graph neural networks
@@ -11,7 +11,15 @@ Public site: https://dutoaa.github.io/ai-in-material-science-progress/
 - PDF: https://arxiv.org/pdf/2612.38605v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-23-arxiv-magnetic_structure_prediction_with_e_3_equivariant_graph_neural_networks_infographic.json
 
-## 2. Development of Ab-initio Bond-Order Force Field for Molecular Dynamics Simulations of Antimonene Polymorphs Using Reinforcement Learning
+## 2. DAIMON: label-free transfer learning for interatomic potentials and electronic couplings across chemical spaces
+
+- Date: 2026-12-24
+- Category: Property Prediction
+- arXiv: https://arxiv.org/abs/2612.41086v1
+- PDF: https://arxiv.org/pdf/2612.41086v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-24-arxiv-daimon_label_free_transfer_learning_for_interatomic_potentials_and_electronic_couplings_ac_infographic.json
+
+## 3. Development of Ab-initio Bond-Order Force Field for Molecular Dynamics Simulations of Antimonene Polymorphs Using Reinforcement Learning
 
 - Date: 2026-12-23
 - Category: Crystal and Structure
@@ -19,7 +27,31 @@ Public site: https://dutoaa.github.io/ai-in-material-science-progress/
 - PDF: https://arxiv.org/pdf/2612.38284v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-23-arxiv-development_of_ab_initio_bond_order_force_field_for_molecular_dynamics_simulations_of_anti_infographic.json
 
-## 3. Design of microstructure families with targeted homogenized properties from few-shot low-rank adaptation of pretrained foundation models
+## 4. Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations
+
+- Date: 2026-12-24
+- Category: Crystal and Structure
+- arXiv: https://arxiv.org/abs/2612.41232v1
+- PDF: https://arxiv.org/pdf/2612.41232v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-24-arxiv-discovery_of_novel_second_order_nonlinear_optical_materials_via_ensemble_graph_neural_netw_infographic.json
+
+## 5. Spectra-Expert: A Literature-Derived Structured FTIR Knowledge Base for Materials Science Built with Large Language Models
+
+- Date: 2026-12-24
+- Category: Crystal and Structure
+- arXiv: https://arxiv.org/abs/2612.41290v1
+- PDF: https://arxiv.org/pdf/2612.41290v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-24-arxiv-spectra_expert_a_literature_derived_structured_ftir_knowledge_base_for_materials_science_b_infographic.json
+
+## 6. Diversity-Aware Genetic Sampling with Machine Learned Interatomic Potential Aided Generative Low-Energy Structure Search of Chemically Disordered Alloy
+
+- Date: 2026-12-24
+- Category: Crystal and Structure
+- arXiv: https://arxiv.org/abs/2612.40392v1
+- PDF: https://arxiv.org/pdf/2612.40392v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-24-arxiv-diversity_aware_genetic_sampling_with_machine_learned_interatomic_potential_aided_generati_infographic.json
+
+## 7. Design of microstructure families with targeted homogenized properties from few-shot low-rank adaptation of pretrained foundation models
 
 - Date: 2026-12-23
 - Category: Microstructure
@@ -27,7 +59,7 @@ Public site: https://dutoaa.github.io/ai-in-material-science-progress/
 - PDF: https://arxiv.org/pdf/2612.39738v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-23-arxiv-design_of_microstructure_families_with_targeted_homogenized_properties_from_few_shot_low_r_infographic.json
 
-## 4. Revisiting special quasirandom structures and small sets of ordered structures
+## 8. Revisiting special quasirandom structures and small sets of ordered structures
 
 - Date: 2026-12-22
 - Category: Crystal and Structure
@@ -35,15 +67,23 @@ Public site: https://dutoaa.github.io/ai-in-material-science-progress/
 - PDF: https://arxiv.org/pdf/2612.37977v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-22-arxiv-revisiting_special_quasirandom_structures_and_small_sets_of_ordered_structures_infographic.json
 
-## 5. Ab initio learning of electronic ground states and responses
+## 9. DiffraCSP: Asynchronous Dual-Stream Flows for Crystal Generation and Diffraction Inversion
 
-- Date: 2026-12-21
+- Date: 2026-12-24
 - Category: Crystal and Structure
-- arXiv: https://arxiv.org/abs/2612.34181v1
-- PDF: https://arxiv.org/pdf/2612.34181v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-21-arxiv-ab_initio_learning_of_electronic_ground_states_and_responses_infographic.json
+- arXiv: https://arxiv.org/abs/2612.41067v1
+- PDF: https://arxiv.org/pdf/2612.41067v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-24-arxiv-diffracsp_asynchronous_dual_stream_flows_for_crystal_generation_and_diffraction_inversion_infographic.json
 
-## 6. When does the density functional matter for the microstructure? Si diffusion in Al from first principles, propagated through a phase-field model of Si precipitation
+## 10. How Can Existing Lab Instruments Become Self-Driving? A First Look at KVM-Based Computer-Use Agents
+
+- Date: 2026-12-24
+- Category: Materials Discovery
+- arXiv: https://arxiv.org/abs/2612.40874v1
+- PDF: https://arxiv.org/pdf/2612.40874v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-24-arxiv-how_can_existing_lab_instruments_become_self_driving_a_first_look_at_kvm_based_computer_us_infographic.json
+
+## 11. When does the density functional matter for the microstructure? Si diffusion in Al from first principles, propagated through a phase-field model of Si precipitation
 
 - Date: 2026-12-23
 - Category: Microstructure
@@ -51,7 +91,7 @@ Public site: https://dutoaa.github.io/ai-in-material-science-progress/
 - PDF: https://arxiv.org/pdf/2612.39074v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-23-arxiv-when_does_the_density_functional_matter_for_the_microstructure_si_diffusion_in_al_from_fir_infographic.json
 
-## 7. CatPaw: an agentic system for computational catalysis through graph engineering
+## 12. CatPaw: an agentic system for computational catalysis through graph engineering
 
 - Date: 2026-12-22
 - Category: Materials Discovery
@@ -59,7 +99,7 @@ Public site: https://dutoaa.github.io/ai-in-material-science-progress/
 - PDF: https://arxiv.org/pdf/2612.37106v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-22-arxiv-catpaw_an_agentic_system_for_computational_catalysis_through_graph_engineering_infographic.json
 
-## 8. Phase Diagram Construction Using Universal Machine Learning Interatomic Potentials
+## 13. Phase Diagram Construction Using Universal Machine Learning Interatomic Potentials
 
 - Date: 2026-12-23
 - Category: Microstructure
@@ -67,7 +107,15 @@ Public site: https://dutoaa.github.io/ai-in-material-science-progress/
 - PDF: https://arxiv.org/pdf/2612.38088v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-23-arxiv-phase_diagram_construction_using_universal_machine_learning_interatomic_potentials_infographic.json
 
-## 9. Model-Free Stability Rules in Intermetallics from Simple Geometrical Packing
+## 14. Surface Doping Driven Electronic Modulation and Charge Transfer in P3HT/Biphenylene Hybrid Heterostructures
+
+- Date: 2026-12-24
+- Category: Crystal and Structure
+- arXiv: https://arxiv.org/abs/2612.40237v1
+- PDF: https://arxiv.org/pdf/2612.40237v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-24-arxiv-surface_doping_driven_electronic_modulation_and_charge_transfer_in_p3ht_biphenylene_hybrid_infographic.json
+
+## 15. Model-Free Stability Rules in Intermetallics from Simple Geometrical Packing
 
 - Date: 2026-12-22
 - Category: Materials Discovery
@@ -75,7 +123,23 @@ Public site: https://dutoaa.github.io/ai-in-material-science-progress/
 - PDF: https://arxiv.org/pdf/2612.37287v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-22-arxiv-model_free_stability_rules_in_intermetallics_from_simple_geometrical_packing_infographic.json
 
-## 10. Agentic Nanoindentation
+## 16. Lattice-preserving polarization rotation in $β''$-In$_2$Se$_3$ under electric field and interlayer sliding
+
+- Date: 2026-12-24
+- Category: Crystal and Structure
+- arXiv: https://arxiv.org/abs/2612.41092v1
+- PDF: https://arxiv.org/pdf/2612.41092v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-24-arxiv-lattice_preserving_polarization_rotation_in_in_2_se_3_under_electric_field_and_interlayer_infographic.json
+
+## 17. Stacking-dependent vibrations and strain-driven band-gap crossovers in Janus carbon pnictide monolayers
+
+- Date: 2026-12-23
+- Category: Microstructure
+- arXiv: https://arxiv.org/abs/2612.39795v1
+- PDF: https://arxiv.org/pdf/2612.39795v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-23-arxiv-stacking_dependent_vibrations_and_strain_driven_band_gap_crossovers_in_janus_carbon_pnicti_infographic.json
+
+## 18. Agentic Nanoindentation
 
 - Date: 2026-12-21
 - Category: Materials Discovery
@@ -83,7 +147,7 @@ Public site: https://dutoaa.github.io/ai-in-material-science-progress/
 - PDF: https://arxiv.org/pdf/2612.35516v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-21-arxiv-agentic_nanoindentation_infographic.json
 
-## 11. Atomistic Origins of Band-Gap Evolution in GeSn Alloys from Many-Body Calculations
+## 19. Atomistic Origins of Band-Gap Evolution in GeSn Alloys from Many-Body Calculations
 
 - Date: 2026-12-21
 - Category: Crystal and Structure
@@ -91,74 +155,10 @@ Public site: https://dutoaa.github.io/ai-in-material-science-progress/
 - PDF: https://arxiv.org/pdf/2612.35400v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-21-arxiv-atomistic_origins_of_band_gap_evolution_in_gesn_alloys_from_many_body_calculations_infographic.json
 
-## 12. STR-Bamba: A Hybrid Encoder-Decoder Foundation Model Unifying Molecular String Representations
-
-- Date: 2026-12-21
-- Category: Property Prediction
-- arXiv: https://arxiv.org/abs/2612.35090v1
-- PDF: https://arxiv.org/pdf/2612.35090v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-21-arxiv-str_bamba_a_hybrid_encoder_decoder_foundation_model_unifying_molecular_string_representati_infographic.json
-
-## 13. Fast Machine Learning for Science: A Community Vision
+## 20. Fast Machine Learning for Science: A Community Vision
 
 - Date: 2026-12-22
 - Category: Crystal and Structure
-- arXiv: https://arxiv.org/abs/2612.37467v2
-- PDF: https://arxiv.org/pdf/2612.37467v2
+- arXiv: https://arxiv.org/abs/2612.37467v3
+- PDF: https://arxiv.org/pdf/2612.37467v3
 - Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-22-arxiv-fast_machine_learning_for_science_a_community_vision_infographic.json
-
-## 14. From Structural Stabilization to Phase Transformation: the Role of Antiphase Boundaries in gamma-Ga2O3
-
-- Date: 2026-12-23
-- Category: Crystal and Structure
-- arXiv: https://arxiv.org/abs/2612.38883v1
-- PDF: https://arxiv.org/pdf/2612.38883v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-23-arxiv-from_structural_stabilization_to_phase_transformation_the_role_of_antiphase_boundaries_in_infographic.json
-
-## 15. Oxygen and hydrogen interactions at native vacancy complexes in TiN and CrN: a first-principles study
-
-- Date: 2026-12-23
-- Category: AI materials science
-- arXiv: https://arxiv.org/abs/2612.38074v1
-- PDF: https://arxiv.org/pdf/2612.38074v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-23-arxiv-oxygen_and_hydrogen_interactions_at_native_vacancy_complexes_in_tin_and_crn_a_first_princi_infographic.json
-
-## 16. A unifying approach to generative denoising and classical and quantum annealing
-
-- Date: 2026-12-21
-- Category: Materials Discovery
-- arXiv: https://arxiv.org/abs/2612.35169v1
-- PDF: https://arxiv.org/pdf/2612.35169v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-21-arxiv-a_unifying_approach_to_generative_denoising_and_classical_and_quantum_annealing_infographic.json
-
-## 17. Navigating the Diffraction Efficiency vs. Damage Resistance Trade-off in Hybrid Pulse Compression Gratings using Machine Learning
-
-- Date: 2026-12-23
-- Category: Materials Discovery
-- arXiv: https://arxiv.org/abs/2612.39695v1
-- PDF: https://arxiv.org/pdf/2612.39695v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-23-arxiv-navigating_the_diffraction_efficiency_vs_damage_resistance_trade_off_in_hybrid_pulse_compr_infographic.json
-
-## 18. Preparation and sintering behavior of ultra-low temperature sinterable Ag nanoparticles
-
-- Date: 2026-12-23
-- Category: Crystal and Structure
-- arXiv: https://arxiv.org/abs/2612.38411v1
-- PDF: https://arxiv.org/pdf/2612.38411v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-23-arxiv-preparation_and_sintering_behavior_of_ultra_low_temperature_sinterable_ag_nanoparticles_infographic.json
-
-## 19. MicroAgent: Agentic Learning for Microstructure Quantification from Diffusion MRI
-
-- Date: 2026-12-22
-- Category: Crystal and Structure
-- arXiv: https://arxiv.org/abs/2612.36086v1
-- PDF: https://arxiv.org/pdf/2612.36086v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-22-arxiv-microagent_agentic_learning_for_microstructure_quantification_from_diffusion_mri_infographic.json
-
-## 20. Optoelectronic and photovoltaic properties of lead-free Ca$_{3}$BiBr$_{3}$ halide perovskite under strain: a DFT and SCAPS-1D study
-
-- Date: 2026-12-20
-- Category: Crystal and Structure
-- arXiv: https://arxiv.org/abs/2612.33718v1
-- PDF: https://arxiv.org/pdf/2612.33718v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-20-arxiv-optoelectronic_and_photovoltaic_properties_of_lead_free_ca_3_bibr_3_halide_perovskite_unde_infographic.json
