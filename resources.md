@@ -1,6 +1,6 @@
 # AI materials science Progress Public Resources
 
-Generated: 2026-12-25
+Generated: 2026-12-26
 Public site: https://dutoaa.github.io/ai-in-material-science-progress/
 
 ## 1. Magnetic structure prediction with E(3)-equivariant graph neural networks
@@ -19,7 +19,15 @@ Public site: https://dutoaa.github.io/ai-in-material-science-progress/
 - PDF: https://arxiv.org/pdf/2612.41086v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-24-arxiv-daimon_label_free_transfer_learning_for_interatomic_potentials_and_electronic_couplings_ac_infographic.json
 
-## 3. Development of Ab-initio Bond-Order Force Field for Molecular Dynamics Simulations of Antimonene Polymorphs Using Reinforcement Learning
+## 3. Spectra-Expert: A Literature-Derived Structured FTIR Knowledge Base for Materials Science Built with Large Language Models
+
+- Date: 2026-12-24
+- Category: Crystal and Structure
+- arXiv: https://arxiv.org/abs/2612.41290v1
+- PDF: https://arxiv.org/pdf/2612.41290v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-24-arxiv-spectra_expert_a_literature_derived_structured_ftir_knowledge_base_for_materials_science_b_infographic.json
+
+## 4. Development of Ab-initio Bond-Order Force Field for Molecular Dynamics Simulations of Antimonene Polymorphs Using Reinforcement Learning
 
 - Date: 2026-12-23
 - Category: Crystal and Structure
@@ -27,21 +35,13 @@ Public site: https://dutoaa.github.io/ai-in-material-science-progress/
 - PDF: https://arxiv.org/pdf/2612.38284v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-23-arxiv-development_of_ab_initio_bond_order_force_field_for_molecular_dynamics_simulations_of_anti_infographic.json
 
-## 4. Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations
+## 5. Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations
 
 - Date: 2026-12-24
 - Category: Crystal and Structure
 - arXiv: https://arxiv.org/abs/2612.41232v1
 - PDF: https://arxiv.org/pdf/2612.41232v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-24-arxiv-discovery_of_novel_second_order_nonlinear_optical_materials_via_ensemble_graph_neural_netw_infographic.json
-
-## 5. Spectra-Expert: A Literature-Derived Structured FTIR Knowledge Base for Materials Science Built with Large Language Models
-
-- Date: 2026-12-24
-- Category: Crystal and Structure
-- arXiv: https://arxiv.org/abs/2612.41290v1
-- PDF: https://arxiv.org/pdf/2612.41290v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-24-arxiv-spectra_expert_a_literature_derived_structured_ftir_knowledge_base_for_materials_science_b_infographic.json
 
 ## 6. Diversity-Aware Genetic Sampling with Machine Learned Interatomic Potential Aided Generative Low-Energy Structure Search of Chemically Disordered Alloy
 
@@ -107,7 +107,15 @@ Public site: https://dutoaa.github.io/ai-in-material-science-progress/
 - PDF: https://arxiv.org/pdf/2612.38088v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-23-arxiv-phase_diagram_construction_using_universal_machine_learning_interatomic_potentials_infographic.json
 
-## 14. Surface Doping Driven Electronic Modulation and Charge Transfer in P3HT/Biphenylene Hybrid Heterostructures
+## 14. Fast Machine Learning for Science: A Community Vision
+
+- Date: 2026-12-22
+- Category: Crystal and Structure
+- arXiv: https://arxiv.org/abs/2612.37467v3
+- PDF: https://arxiv.org/pdf/2612.37467v3
+- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-22-arxiv-fast_machine_learning_for_science_a_community_vision_infographic.json
+
+## 15. Surface Doping Driven Electronic Modulation and Charge Transfer in P3HT/Biphenylene Hybrid Heterostructures
 
 - Date: 2026-12-24
 - Category: Crystal and Structure
@@ -115,7 +123,7 @@ Public site: https://dutoaa.github.io/ai-in-material-science-progress/
 - PDF: https://arxiv.org/pdf/2612.40237v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-24-arxiv-surface_doping_driven_electronic_modulation_and_charge_transfer_in_p3ht_biphenylene_hybrid_infographic.json
 
-## 15. Model-Free Stability Rules in Intermetallics from Simple Geometrical Packing
+## 16. Model-Free Stability Rules in Intermetallics from Simple Geometrical Packing
 
 - Date: 2026-12-22
 - Category: Materials Discovery
@@ -123,7 +131,7 @@ Public site: https://dutoaa.github.io/ai-in-material-science-progress/
 - PDF: https://arxiv.org/pdf/2612.37287v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-22-arxiv-model_free_stability_rules_in_intermetallics_from_simple_geometrical_packing_infographic.json
 
-## 16. Lattice-preserving polarization rotation in $β''$-In$_2$Se$_3$ under electric field and interlayer sliding
+## 17. Lattice-preserving polarization rotation in $β''$-In$_2$Se$_3$ under electric field and interlayer sliding
 
 - Date: 2026-12-24
 - Category: Crystal and Structure
@@ -131,7 +139,7 @@ Public site: https://dutoaa.github.io/ai-in-material-science-progress/
 - PDF: https://arxiv.org/pdf/2612.41092v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-24-arxiv-lattice_preserving_polarization_rotation_in_in_2_se_3_under_electric_field_and_interlayer_infographic.json
 
-## 17. Stacking-dependent vibrations and strain-driven band-gap crossovers in Janus carbon pnictide monolayers
+## 18. Stacking-dependent vibrations and strain-driven band-gap crossovers in Janus carbon pnictide monolayers
 
 - Date: 2026-12-23
 - Category: Microstructure
@@ -139,7 +147,7 @@ Public site: https://dutoaa.github.io/ai-in-material-science-progress/
 - PDF: https://arxiv.org/pdf/2612.39795v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-23-arxiv-stacking_dependent_vibrations_and_strain_driven_band_gap_crossovers_in_janus_carbon_pnicti_infographic.json
 
-## 18. Agentic Nanoindentation
+## 19. Agentic Nanoindentation
 
 - Date: 2026-12-21
 - Category: Materials Discovery
@@ -147,18 +155,10 @@ Public site: https://dutoaa.github.io/ai-in-material-science-progress/
 - PDF: https://arxiv.org/pdf/2612.35516v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-21-arxiv-agentic_nanoindentation_infographic.json
 
-## 19. Atomistic Origins of Band-Gap Evolution in GeSn Alloys from Many-Body Calculations
+## 20. Atomistic Origins of Band-Gap Evolution in GeSn Alloys from Many-Body Calculations
 
 - Date: 2026-12-21
 - Category: Crystal and Structure
 - arXiv: https://arxiv.org/abs/2612.35400v1
 - PDF: https://arxiv.org/pdf/2612.35400v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-21-arxiv-atomistic_origins_of_band_gap_evolution_in_gesn_alloys_from_many_body_calculations_infographic.json
-
-## 20. Fast Machine Learning for Science: A Community Vision
-
-- Date: 2026-12-22
-- Category: Crystal and Structure
-- arXiv: https://arxiv.org/abs/2612.37467v3
-- PDF: https://arxiv.org/pdf/2612.37467v3
-- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-22-arxiv-fast_machine_learning_for_science_a_community_vision_infographic.json

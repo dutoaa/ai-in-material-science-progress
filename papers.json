@@ -24,23 +24,23 @@
         "url": "https://arxiv.org/pdf/2612.38605v1"
       }
     ],
-    "score": 85,
+    "score": 80,
     "infographic": {
       "key_insight": "An E(3)-equivariant graph neural network predicts atom-resolved magnetic configurations directly from crystal structures.",
-      "engineering_relevance": "The framework could reduce reliance on costly candidate enumeration and accelerate screening of magnetic materials for spintronic applications.",
+      "engineering_relevance": "The framework could reduce reliance on costly candidate enumeration and accelerate screening for functional magnetic materials.",
       "method": [
-        "Self-supervised pretraining on Materials Project crystal structures learns local geometric representations.",
+        "Self-supervised pretraining learns local geometry from Materials Project crystal structures.",
         "Fine-tuning on approximately 2,500 MAGNDATA magnetic structures predicts atomic magnetic moments as axial vectors.",
-        "High-throughput DFT evaluates predicted configurations and supplies converged states for iterative model refinement."
+        "High-throughput DFT evaluates predictions and supplies converged states for iterative model refinement."
       ],
-      "evidence_signal": "The abstract reports DFT-supported energetic viability and fidelity of predictions, plus improved accuracy through iterative refinement, but provides no quantitative performance metrics.",
-      "watch_item": "Generalization to unfamiliar magnetic chemistries and low-symmetry structures needs validation beyond the reported training data.",
+      "evidence_signal": "The abstract reports DFT-supported energetic viability and fidelity of predicted configurations, plus improved accuracy through iterative refinement, but provides no numerical performance metrics.",
+      "watch_item": "Energetically viable DFT-converged predictions do not by themselves establish recovery of the true magnetic ground state.",
       "hashtags": [
-        "#AIMaterials",
+        "#AIForMaterials",
         "#MagneticMaterials",
         "#EquivariantGNN",
-        "#CrystalStructures",
-        "#DFT"
+        "#DFT",
+        "#CrystalStructures"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -48,7 +48,7 @@
       "paper_title": "Magnetic structure prediction with E(3)-equivariant graph neural networks",
       "paper_date": "2026-12-23",
       "paper_category": "Crystal and Structure",
-      "generated_at": "2026-12-25T17:28:59",
+      "generated_at": "2026-12-26T16:45:52",
       "generator": "openai"
     }
   },
@@ -77,23 +77,23 @@
         "url": "https://arxiv.org/pdf/2612.41086v1"
       }
     ],
-    "score": 81,
+    "score": 76,
     "infographic": {
-      "key_insight": "DAIMON uses domain adaptation to learn domain-invariant molecular representations, improving predictions for unseen molecules without target-domain labels.",
-      "engineering_relevance": "The framework could reduce retraining and labeling needs when transferring molecular property models to new chemical spaces.",
+      "key_insight": "DAIMON uses label-free domain adaptation to improve molecular property prediction across chemical spaces, reducing energy errors on unseen molecules by up to an order of magnitude versus an unadapted MACE baseline.",
+      "engineering_relevance": "Better transfer to unseen molecules could reduce the labeled-data and retraining burden when applying interatomic potentials to new material families.",
       "method": [
         "Learn domain-invariant molecular representations through domain adaptation.",
-        "Apply the framework to charge-transfer integral prediction.",
-        "Adapt molecular energy and force prediction models, including MACE."
+        "Transfer predictions across chemical spaces without target-domain labels.",
+        "Apply the framework to charge transfer integrals and molecular energies and forces."
       ],
-      "evidence_signal": "Across two prediction tasks, DAIMON outperforms equivalent unadapted networks, reducing MACE energy errors on unseen molecules by up to an order of magnitude.",
-      "watch_item": "The abstract does not specify dataset sizes, chemical diversity, or adaptation costs, leaving the breadth and practical overhead of transfer unclear.",
+      "evidence_signal": "The abstract reports improvements over equivalent unadapted networks on both tasks, including up to tenfold lower energy errors on unseen molecules.",
+      "watch_item": "The abstract does not specify dataset sizes, adaptation-data requirements, or how performance changes with chemical distance from the training domain.",
       "hashtags": [
         "#AIMaterials",
-        "#DomainAdaptation",
         "#TransferLearning",
+        "#DomainAdaptation",
         "#InteratomicPotentials",
-        "#MolecularMachineLearning"
+        "#MolecularPropertyPrediction"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -101,114 +101,7 @@
       "paper_title": "DAIMON: label-free transfer learning for interatomic potentials and electronic couplings across chemical spaces",
       "paper_date": "2026-12-24",
       "paper_category": "Property Prediction",
-      "generated_at": "2026-12-25T17:29:00",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-23-arxiv-development_of_ab_initio_bond_order_force_field_for_molecular_dynamics_simulations_of_anti",
-    "arxiv_id": "2612.38284v1",
-    "date": "2026-12-23",
-    "title": "Development of Ab-initio Bond-Order Force Field for Molecular Dynamics Simulations of Antimonene Polymorphs Using Reinforcement Learning",
-    "authors": "Partha Sarathi Dutta, Aditya Koneru, Adil Muhammed, Sukriti Manna, Henry Chan, Troy Loeffler",
-    "abstract": "Antimonene, a 2D allotrope of antimony has gained popularity as a 2D material for its ideal bandgap, good stability, high carrier mobility, and strong spin-orbit coupling. Understanding the structure and dynamics of antimonene polymorphs is of broad interest for diverse applications, including sensing, optoelectronics and energy storage. But despite the potential applications, there is scarcity of interatomic potentials to describe its nanoscale interactions and simulate its behavior in molecular dynamics (MD) studies. Here, in this study, we employed a hierarchical multi-reward reinforcement learning approach based on continuous action Monte Carlo tree search (c-MCTS) to find the optimal Tersoff potential parameters for modeling antimonene. These parameters were fitted to an ab-intio derived training data set comprising of crystal lattice structure, cohesive energy, equation of state, elastic constants, and phonon dispersion curves of two polymorphs of antimonene: $β$-antimonene and $α$-antimonene, which served as the training dataset. The performance of our potentials was evaluated by predicting the thermal conductivity and its temperature dependence, with comparisons made to reference DFT calculations to assess their accuracy. We also conducted mechanical fracture simulations along the armchair (AC) and zigzag (ZZ) directions, analyzing the temperature-dependent variations in fracture behavior. Using our c-MCTS workflow, we identify two best performing Tersoff potential candidates and perform a detailed analysis of their pairwise interactions, angular terms, and bond order terms to understand the differences in their performance and property predictions. This study establishes a foundation for reliable interatomic potentials for antimonene, facilitating the simulation of its various mechanical and thermal applications.",
-    "category": "Crystal and Structure",
-    "source": "arXiv",
-    "published": "2026-12-23T04:13:12Z",
-    "updated": "2026-12-23T04:13:12Z",
-    "primary_category": "cond-mat.mtrl-sci",
-    "categories": [
-      "cond-mat.mtrl-sci"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.38284v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.38284v1"
-      }
-    ],
-    "score": 77,
-    "infographic": {
-      "key_insight": "Reinforcement learning identified two leading Tersoff force-field candidates for molecular dynamics simulations of α- and β-antimonene.",
-      "engineering_relevance": "These force fields support nanoscale studies of antimonene’s thermal transport and mechanical failure for potential sensing, optoelectronic, and energy-storage applications.",
-      "method": [
-        "Optimize Tersoff parameters using hierarchical multi-reward reinforcement learning with continuous-action Monte Carlo tree search.",
-        "Fit ab initio structural, energetic, elastic, and phonon data for α- and β-antimonene.",
-        "Compare the leading candidates’ pairwise, angular, and bond-order contributions."
-      ],
-      "evidence_signal": "Evaluation included thermal conductivity and its temperature dependence against reference DFT calculations, plus temperature-dependent fracture simulations along armchair and zigzag directions.",
-      "watch_item": "The abstract reports no numerical accuracy metrics, so predictive fidelity and transferability beyond the two fitted polymorphs require further verification.",
-      "hashtags": [
-        "#Antimonene",
-        "#ReinforcementLearning",
-        "#MolecularDynamics",
-        "#InteratomicPotentials",
-        "#MaterialsScience"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-23-arxiv-development_of_ab_initio_bond_order_force_field_for_molecular_dynamics_simulations_of_anti",
-      "paper_title": "Development of Ab-initio Bond-Order Force Field for Molecular Dynamics Simulations of Antimonene Polymorphs Using Reinforcement Learning",
-      "paper_date": "2026-12-23",
-      "paper_category": "Crystal and Structure",
-      "generated_at": "2026-12-25T17:29:02",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-24-arxiv-discovery_of_novel_second_order_nonlinear_optical_materials_via_ensemble_graph_neural_netw",
-    "arxiv_id": "2612.41232v1",
-    "date": "2026-12-24",
-    "title": "Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations",
-    "authors": "Yomn Alkabakibi, Abudukadi Tudi, Artem R. Oganov",
-    "abstract": "Functional second-order nonlinear optical (NLO) crystals require a delicate balance of multiple, often competing properties. While a large second-harmonic generation (SHG) coefficient and a wide band gap are fundamental requirements, practical NLO performance also depends critically on refractive index, birefringence and phase-matchability, as well as thermal stability. Achieving an optimal combination of these interdependent properties remains a significant challenge, further compounded by the computational cost of evaluating them from first principles. An eleven-member ensemble of Atomistic Line Graph Neural Network (ALIGNN) models, trained to predict the Kurtz-Perry (KP) coefficient, is used to screen the Alexandria database, and every prediction carries a confidence measure from the spread of the ensemble. The 67,619 stable non-centrosymmetric structures were divided into non-cubic and cubic subsets, and three ranks of Pareto fronts of predicted coefficient against band gap were built over the full and the high-confidence set of each. Crystal structures that overlap between the ensemble's training set and the fronts are reproduced to the ensemble's reported accuracy. Experimentally measured NLO crystals recovered by the fronts, including CdGeAs2, LiB3O5 and Ga4PbS7, are predicted close to their measured coefficients, and for materials whose SHG response had been computed before, such as LiHgPS4, Mg(AlTe2)2 and the nitride NaNbN2, the calculations add the HSE06 band gaps and birefringences that decide their usefulness. First-principles calculations confirm 23 front members never studied for SHG as promising infrared and ultraviolet NLO materials, among them the nitride Na2HfWN4 (HSE06 gap 3.79 eV, 0.76 x AgGaS2), Be(GaS2)2 (3.00 eV, 1.17 x AgGaS2), the tellurides In2HgTe4 and Cd(Ga3Te5)2 (1.39 and 1.31 eV, 11.9 and 8.6 x AgGaS2) and the oxyfluoride Na3NbOF6 (6.07 eV, 1.2 x KDP).",
-    "category": "Crystal and Structure",
-    "source": "arXiv",
-    "published": "2026-12-24T16:40:52Z",
-    "updated": "2026-12-24T16:40:52Z",
-    "primary_category": "cond-mat.mtrl-sci",
-    "categories": [
-      "cond-mat.mtrl-sci",
-      "physics.optics"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.41232v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.41232v1"
-      }
-    ],
-    "score": 74,
-    "infographic": {
-      "key_insight": "An uncertainty-aware ensemble of graph neural networks guided first-principles discovery of 23 previously unstudied SHG candidates for infrared and ultraviolet nonlinear optics.",
-      "engineering_relevance": "The workflow prioritizes crystals that balance nonlinear optical response and band gap, accelerating candidate selection for optical frequency conversion.",
-      "method": [
-        "Screen 67,619 stable non-centrosymmetric structures using 11 ALIGNN models predicting the Kurtz–Perry coefficient.",
-        "Construct three Pareto-front ranks balancing predicted coefficient and band gap for cubic and non-cubic subsets, including high-confidence selections.",
-        "Evaluate selected candidates with first-principles calculations of SHG response, HSE06 band gaps and birefringence."
-      ],
-      "evidence_signal": "First-principles calculations identified 23 promising candidates, including Na3NbOF6 with a 6.07 eV HSE06 gap and SHG response of 1.2× KDP, while recovered experimental benchmarks were predicted close to measured coefficients.",
-      "watch_item": "Computational promise still requires experimental validation of synthesis, phase-matchability and thermal stability.",
-      "hashtags": [
-        "#AIMaterialsDiscovery",
-        "#GraphNeuralNetworks",
-        "#NonlinearOptics",
-        "#CrystalEngineering",
-        "#FirstPrinciples"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-24-arxiv-discovery_of_novel_second_order_nonlinear_optical_materials_via_ensemble_graph_neural_netw",
-      "paper_title": "Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations",
-      "paper_date": "2026-12-24",
-      "paper_category": "Crystal and Structure",
-      "generated_at": "2026-12-25T17:29:04",
+      "generated_at": "2026-12-26T16:45:54",
       "generator": "openai"
     }
   },
@@ -240,21 +133,21 @@
     ],
     "score": 72,
     "infographic": {
-      "key_insight": "Spectra-Expert uses large language models to turn scattered FTIR literature into structured, traceable evidence for materials characterization.",
-      "engineering_relevance": "Researchers can compare experimental spectra with literature-derived assignments and retrieve supporting references through a public web interface.",
+      "key_insight": "Spectra-Expert uses LLMs to turn literature-reported FTIR assignments into structured, traceable evidence for materials characterization.",
+      "engineering_relevance": "A public interface helps researchers compare experimental spectra with reported assignments and retrieve supporting references.",
       "method": [
         "Process 7,907 open-access PDFs focused primarily on carbon-based nanomaterials.",
-        "Prepare candidate FTIR properties, filter spectral ranges, and retain properties unanimously judged source-supported by four LLM judges.",
-        "Organize numerical observations and references into an openly available knowledge base."
+        "Extract candidate FTIR properties, filter numerical ranges, and validate source support using four LLM judges.",
+        "Publish retained observations in an open dataset with code and a searchable web interface."
       ],
-      "evidence_signal": "From 1,044,201 unique paragraphs, four LLM judges unanimously classified 64,280 of 81,472 candidate properties (78.90%) as source-supported, yielding 65,595 numerical FTIR observations.",
-      "watch_item": "Literature support and LLM agreement do not establish definitive peak identities; reported assignments may remain ambiguous or reflect biases in the source literature.",
+      "evidence_signal": "All four LLM judges classified 64,280 of 81,472 candidate properties (78.90%) as source-supported, yielding 65,595 numerical FTIR observations.",
+      "watch_item": "Literature support and unanimous LLM agreement do not establish definitive peak identities; coverage is concentrated on carbon-based nanomaterials.",
       "hashtags": [
         "#FTIR",
         "#MaterialsScience",
         "#LargeLanguageModels",
-        "#KnowledgeBase",
-        "#Spectroscopy"
+        "#KnowledgeExtraction",
+        "#OpenScience"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -262,7 +155,114 @@
       "paper_title": "Spectra-Expert: A Literature-Derived Structured FTIR Knowledge Base for Materials Science Built with Large Language Models",
       "paper_date": "2026-12-24",
       "paper_category": "Crystal and Structure",
-      "generated_at": "2026-12-25T17:29:06",
+      "generated_at": "2026-12-26T16:45:57",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-23-arxiv-development_of_ab_initio_bond_order_force_field_for_molecular_dynamics_simulations_of_anti",
+    "arxiv_id": "2612.38284v1",
+    "date": "2026-12-23",
+    "title": "Development of Ab-initio Bond-Order Force Field for Molecular Dynamics Simulations of Antimonene Polymorphs Using Reinforcement Learning",
+    "authors": "Partha Sarathi Dutta, Aditya Koneru, Adil Muhammed, Sukriti Manna, Henry Chan, Troy Loeffler",
+    "abstract": "Antimonene, a 2D allotrope of antimony has gained popularity as a 2D material for its ideal bandgap, good stability, high carrier mobility, and strong spin-orbit coupling. Understanding the structure and dynamics of antimonene polymorphs is of broad interest for diverse applications, including sensing, optoelectronics and energy storage. But despite the potential applications, there is scarcity of interatomic potentials to describe its nanoscale interactions and simulate its behavior in molecular dynamics (MD) studies. Here, in this study, we employed a hierarchical multi-reward reinforcement learning approach based on continuous action Monte Carlo tree search (c-MCTS) to find the optimal Tersoff potential parameters for modeling antimonene. These parameters were fitted to an ab-intio derived training data set comprising of crystal lattice structure, cohesive energy, equation of state, elastic constants, and phonon dispersion curves of two polymorphs of antimonene: $β$-antimonene and $α$-antimonene, which served as the training dataset. The performance of our potentials was evaluated by predicting the thermal conductivity and its temperature dependence, with comparisons made to reference DFT calculations to assess their accuracy. We also conducted mechanical fracture simulations along the armchair (AC) and zigzag (ZZ) directions, analyzing the temperature-dependent variations in fracture behavior. Using our c-MCTS workflow, we identify two best performing Tersoff potential candidates and perform a detailed analysis of their pairwise interactions, angular terms, and bond order terms to understand the differences in their performance and property predictions. This study establishes a foundation for reliable interatomic potentials for antimonene, facilitating the simulation of its various mechanical and thermal applications.",
+    "category": "Crystal and Structure",
+    "source": "arXiv",
+    "published": "2026-12-23T04:13:12Z",
+    "updated": "2026-12-23T04:13:12Z",
+    "primary_category": "cond-mat.mtrl-sci",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.38284v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.38284v1"
+      }
+    ],
+    "score": 72,
+    "infographic": {
+      "key_insight": "Reinforcement learning identified two leading Tersoff bond-order potential candidates for molecular dynamics simulations of α- and β-antimonene.",
+      "engineering_relevance": "These potentials support atomistic studies of antimonene’s thermal transport and mechanical fracture for potential sensing, optoelectronic, and energy-storage applications.",
+      "method": [
+        "Optimize Tersoff parameters using hierarchical multi-reward reinforcement learning with continuous-action Monte Carlo tree search.",
+        "Fit ab initio structural, energetic, elastic, and phonon data for both polymorphs.",
+        "Analyze pairwise, angular, and bond-order contributions to compare the two leading candidates."
+      ],
+      "evidence_signal": "Evaluation included thermal conductivity and its temperature dependence against reference DFT calculations, plus temperature-dependent fracture simulations along armchair and zigzag directions.",
+      "watch_item": "The abstract provides no quantitative error metrics, leaving predictive accuracy and transferability beyond the studied conditions uncertain.",
+      "hashtags": [
+        "#Antimonene",
+        "#ReinforcementLearning",
+        "#MolecularDynamics",
+        "#InteratomicPotentials",
+        "#MaterialsScience"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-23-arxiv-development_of_ab_initio_bond_order_force_field_for_molecular_dynamics_simulations_of_anti",
+      "paper_title": "Development of Ab-initio Bond-Order Force Field for Molecular Dynamics Simulations of Antimonene Polymorphs Using Reinforcement Learning",
+      "paper_date": "2026-12-23",
+      "paper_category": "Crystal and Structure",
+      "generated_at": "2026-12-26T16:45:59",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-24-arxiv-discovery_of_novel_second_order_nonlinear_optical_materials_via_ensemble_graph_neural_netw",
+    "arxiv_id": "2612.41232v1",
+    "date": "2026-12-24",
+    "title": "Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations",
+    "authors": "Yomn Alkabakibi, Abudukadi Tudi, Artem R. Oganov",
+    "abstract": "Functional second-order nonlinear optical (NLO) crystals require a delicate balance of multiple, often competing properties. While a large second-harmonic generation (SHG) coefficient and a wide band gap are fundamental requirements, practical NLO performance also depends critically on refractive index, birefringence and phase-matchability, as well as thermal stability. Achieving an optimal combination of these interdependent properties remains a significant challenge, further compounded by the computational cost of evaluating them from first principles. An eleven-member ensemble of Atomistic Line Graph Neural Network (ALIGNN) models, trained to predict the Kurtz-Perry (KP) coefficient, is used to screen the Alexandria database, and every prediction carries a confidence measure from the spread of the ensemble. The 67,619 stable non-centrosymmetric structures were divided into non-cubic and cubic subsets, and three ranks of Pareto fronts of predicted coefficient against band gap were built over the full and the high-confidence set of each. Crystal structures that overlap between the ensemble's training set and the fronts are reproduced to the ensemble's reported accuracy. Experimentally measured NLO crystals recovered by the fronts, including CdGeAs2, LiB3O5 and Ga4PbS7, are predicted close to their measured coefficients, and for materials whose SHG response had been computed before, such as LiHgPS4, Mg(AlTe2)2 and the nitride NaNbN2, the calculations add the HSE06 band gaps and birefringences that decide their usefulness. First-principles calculations confirm 23 front members never studied for SHG as promising infrared and ultraviolet NLO materials, among them the nitride Na2HfWN4 (HSE06 gap 3.79 eV, 0.76 x AgGaS2), Be(GaS2)2 (3.00 eV, 1.17 x AgGaS2), the tellurides In2HgTe4 and Cd(Ga3Te5)2 (1.39 and 1.31 eV, 11.9 and 8.6 x AgGaS2) and the oxyfluoride Na3NbOF6 (6.07 eV, 1.2 x KDP).",
+    "category": "Crystal and Structure",
+    "source": "arXiv",
+    "published": "2026-12-24T16:40:52Z",
+    "updated": "2026-12-24T16:40:52Z",
+    "primary_category": "cond-mat.mtrl-sci",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "physics.optics"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.41232v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.41232v1"
+      }
+    ],
+    "score": 69,
+    "infographic": {
+      "key_insight": "An ensemble of graph neural networks guided first-principles discovery of 23 previously unstudied SHG candidates spanning infrared and ultraviolet nonlinear optics.",
+      "engineering_relevance": "The workflow helps prioritize frequency-conversion crystals by balancing predicted nonlinear response with band gap and evaluating optical properties needed for practical performance.",
+      "method": [
+        "Screen 67,619 stable non-centrosymmetric structures using 11 ALIGNN models, with ensemble spread as a confidence measure.",
+        "Construct three Pareto-front ranks balancing predicted Kurtz–Perry coefficient and band gap across cubic, non-cubic and high-confidence subsets.",
+        "Evaluate selected candidates with first-principles calculations, including HSE06 band gaps and birefringence."
+      ],
+      "evidence_signal": "Calculations identify Na3NbOF6 with a 6.07 eV gap and SHG response of 1.2× KDP, and In2HgTe4 with a 1.39 eV gap and 11.9× AgGaS2; recovered known crystals provide additional validation.",
+      "watch_item": "Computed promise does not establish device readiness: experimental synthesis, phase-matchability and thermal stability still require validation.",
+      "hashtags": [
+        "#AIMaterialsDiscovery",
+        "#GraphNeuralNetworks",
+        "#NonlinearOptics",
+        "#FirstPrinciples",
+        "#CrystalEngineering"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-24-arxiv-discovery_of_novel_second_order_nonlinear_optical_materials_via_ensemble_graph_neural_netw",
+      "paper_title": "Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations",
+      "paper_date": "2026-12-24",
+      "paper_category": "Crystal and Structure",
+      "generated_at": "2026-12-26T16:46:01",
       "generator": "openai"
     }
   },
@@ -291,17 +291,17 @@
         "url": "https://arxiv.org/pdf/2612.40392v1"
       }
     ],
-    "score": 72,
+    "score": 67,
     "infographic": {
-      "key_insight": "Diversity-aware genetic sampling finds low-energy MoNbTaVW alloy configurations faster while producing more varied training data for generative models.",
-      "engineering_relevance": "Pairing machine-learned interatomic potentials with diversity-aware search can improve computational exploration of stable atomic arrangements in high-entropy alloys.",
+      "key_insight": "Diversity-aware genetic sampling finds low-energy MoNbTaVW alloy configurations faster and supplies better training data for generative structure discovery.",
+      "engineering_relevance": "Combining machine-learned energy evaluation with diversity-aware search can improve exploration of chemically disordered alloys under limited computational budgets.",
       "method": [
-        "Evaluate configurations using a tabulated Gaussian approximation potential (tabGAP).",
-        "Use GAASP to prioritize novelty within a prescribed energy window while favoring lower energies.",
+        "Evaluate alloy configurations using a tabulated Gaussian approximation potential (tabGAP).",
+        "Use diversity-aware GAASP to rank novelty within a prescribed energy window while favoring lower energies.",
         "Train VAEs on sampled datasets and validate generated configurations through direct tabGAP relaxation."
       ],
-      "evidence_signal": "Under equal computational budgets, diversity-aware GAASP found more symmetry-inequivalent low-energy structures, and its VAE generated more previously unseen low-energy configurations than the comparison models.",
-      "watch_item": "VAE-generated structures expanded low-energy coverage but did not beat the minimum energy found by evolutionary sampling.",
+      "evidence_signal": "Under equal computational budgets, diversity-aware GAASP outperformed energy-only GAASP and random sampling in search speed and low-energy structural diversity; its VAE also generated more previously unseen low-energy configurations at the prescribed composition.",
+      "watch_item": "VAE-generated structures expanded low-energy coverage but did not beat the evolutionary search minimum, and validation reported here relies on tabGAP rather than independent first-principles calculations.",
       "hashtags": [
         "#AIMaterials",
         "#HighEntropyAlloys",
@@ -315,7 +315,7 @@
       "paper_title": "Diversity-Aware Genetic Sampling with Machine Learned Interatomic Potential Aided Generative Low-Energy Structure Search of Chemically Disordered Alloy",
       "paper_date": "2026-12-24",
       "paper_category": "Crystal and Structure",
-      "generated_at": "2026-12-25T17:29:08",
+      "generated_at": "2026-12-26T16:46:03",
       "generator": "openai"
     }
   },
@@ -344,23 +344,23 @@
         "url": "https://arxiv.org/pdf/2612.39738v1"
       }
     ],
-    "score": 72,
+    "score": 67,
     "infographic": {
-      "key_insight": "Separating property learning from appearance learning enables a pretrained image generator to design property-targeted microstructures for a new family using only 20 example images.",
-      "engineering_relevance": "The approach supports microstructure design toward prescribed effective elastic properties when examples of a new material morphology are scarce.",
+      "key_insight": "Separating property learning from appearance learning enables a pretrained diffusion model to design microstructures with targeted effective properties using only 20 images of a new family.",
+      "engineering_relevance": "The approach supports property-driven material microstructure design when examples of a new morphology are scarce.",
       "method": [
-        "Learn property conditioning from labeled microstructures of other families using low-rank adapters.",
-        "Adapt the pretrained text-to-image diffusion model to a new family's appearance using 20 images.",
-        "Evaluate generated candidates with an FFT-based homogenization solver and select the best match."
+        "Learn property conditioning once through low-rank adaptation using labeled microstructures from other families.",
+        "Adapt the model to a new family’s appearance using 20 images.",
+        "Evaluate generated candidates with a fast FFT-based homogenization solver and select the best match."
       ],
-      "evidence_signal": "On two-phase MICRO2D microstructures, generated designs reproduced new-family morphology and closely followed target homogenized elastic properties, with transfer to other families reported.",
-      "watch_item": "The abstract provides no numerical error metrics, and final design selection still requires solver evaluation of generated candidates.",
+      "evidence_signal": "On two-phase MICRO2D microstructures, generated candidates reproduced new-family morphology and closely followed prescribed homogenized elastic properties, with transfer to other families reported.",
+      "watch_item": "Validation is limited here to two-phase MICRO2D examples, and property targeting still requires solver-based candidate evaluation.",
       "hashtags": [
         "#AIMaterials",
         "#MicrostructureDesign",
+        "#GenerativeAI",
         "#FewShotLearning",
-        "#LowRankAdaptation",
-        "#ComputationalHomogenization"
+        "#ComputationalMechanics"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -368,7 +368,7 @@
       "paper_title": "Design of microstructure families with targeted homogenized properties from few-shot low-rank adaptation of pretrained foundation models",
       "paper_date": "2026-12-23",
       "paper_category": "Microstructure",
-      "generated_at": "2026-12-25T17:29:10",
+      "generated_at": "2026-12-26T16:46:04",
       "generator": "openai"
     }
   },
@@ -397,21 +397,21 @@
         "url": "https://arxiv.org/pdf/2612.37977v1"
       }
     ],
-    "score": 71,
+    "score": 66,
     "infographic": {
-      "key_insight": "Selecting small alloy structures by energy error across many alloys matches or improves on tested correlation-based selection methods.",
-      "engineering_relevance": "Recommended structures and expected errors can help engineers choose compact models of random alloys for computational materials studies.",
+      "key_insight": "Selecting special quasirandom structures (SQSs) by energy error across alloys matches or exceeds the accuracy of tested correlation-based selection criteria at the same cell size.",
+      "engineering_relevance": "A library of recommended SQSs and weighted small sets of ordered structures (SSOSs), with expected errors, can guide compact random-alloy models for materials simulations.",
       "method": [
         "Use two universal machine-learned interatomic potentials to evaluate nearly 90 million ordered cells.",
-        "Fit cluster expansions and select special quasirandom structures (SQSs) by energy error across alloys sharing a lattice.",
-        "Evaluate transfer to unseen alloys and compare single SQSs with weighted small sets of ordered structures (SSOSs)."
+        "Fit alloy-specific cluster expansions and select SQSs by energy error across alloys sharing a lattice.",
+        "Evaluate transfer to held-out alloys and compare SQSs, SSOSs, and correlation-based selection."
       ],
-      "evidence_signal": "Across 164 binary and 1,100 three-to-five-species alloys, small energy-selected SQSs achieved typical unseen-alloy errors of 0.02–0.13 standard deviations of formation energies at compositions x = 1/8 to 7/8.",
-      "watch_item": "Accuracy depends on the underlying machine-learned potentials; multi-species SSOSs usually improve accuracy but require more calculations than a single SQS.",
+      "evidence_signal": "Across 164 binary and 1,100 three-to-five-species alloys, small energy-selected SQSs achieved typical held-out errors of 0.02–0.13 formation-energy standard deviations at compositions from 1/8 to 7/8.",
+      "watch_item": "Accuracy estimates rely on machine-learned energy models; validation against DFT remains important for target chemistries.",
       "hashtags": [
         "#AIMaterials",
         "#RandomAlloys",
-        "#QuasirandomStructures",
+        "#SpecialQuasirandomStructures",
         "#MachineLearnedPotentials",
         "#ComputationalMaterials"
       ],
@@ -421,7 +421,7 @@
       "paper_title": "Revisiting special quasirandom structures and small sets of ordered structures",
       "paper_date": "2026-12-22",
       "paper_category": "Crystal and Structure",
-      "generated_at": "2026-12-25T17:29:12",
+      "generated_at": "2026-12-26T16:46:06",
       "generator": "openai"
     }
   },
@@ -452,23 +452,23 @@
         "url": "https://arxiv.org/pdf/2612.41067v1"
       }
     ],
-    "score": 70,
+    "score": 65,
     "infographic": {
       "key_insight": "DiffraCSP unifies de novo crystal generation and diffraction-based structure determination in one continuous-flow model.",
-      "engineering_relevance": "The framework supports materials discovery both before synthesis, by proposing structures, and after synthesis, by reconstructing structures from diffraction measurements.",
+      "engineering_relevance": "The framework supports materials discovery before synthesis and structure identification afterward, without prior indexing or space-group assignment.",
       "method": [
-        "Uses asynchronous dual-stream flows with a Transformer architecture.",
-        "Reconstructs 3D crystals from full 1D powder X-ray diffraction profiles and compositional constraints, without prior indexing or space-group assignment.",
-        "Generates crystals de novo when diffraction input is absent."
+        "Uses an asynchronous dual-stream Transformer within a continuous-flow framework.",
+        "Reconstructs 3D crystals from full 1D powder X-ray diffraction profiles and compositional constraints.",
+        "Generates crystal candidates without diffraction input using the same model."
       ],
-      "evidence_signal": "On PXRD-Bench with known element counts and unseen structural prototypes, DiffraCSP recovered 51.46% of structures within 20 candidates versus 35.89% for the strongest PXRD baseline; on MP-20, it generated 1,000 crystals in 6.4 seconds, with 42.68% jointly stable, unique, and novel.",
-      "watch_item": "Performance on noisy experimental diffraction profiles and uncertain element counts is not established by the abstract.",
+      "evidence_signal": "On PXRD-Bench with known element counts and unseen structural prototypes, recovery within 20 candidates reached 51.46% versus 35.89% for the strongest PXRD baseline; on MP-20, 1,000 crystals were generated in 6.4 seconds, with 42.68% meeting stability, uniqueness, and novelty criteria jointly.",
+      "watch_item": "Performance on experimental diffraction profiles with noise, impurities, or uncertain composition is not established by the abstract.",
       "hashtags": [
         "#AIForMaterials",
         "#CrystalGeneration",
-        "#StructureDetermination",
-        "#PowderDiffraction",
-        "#MaterialsDiscovery"
+        "#DiffractionInversion",
+        "#MaterialsDiscovery",
+        "#GenerativeAI"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -476,7 +476,7 @@
       "paper_title": "DiffraCSP: Asynchronous Dual-Stream Flows for Crystal Generation and Diffraction Inversion",
       "paper_date": "2026-12-24",
       "paper_category": "Crystal and Structure",
-      "generated_at": "2026-12-25T17:29:13",
+      "generated_at": "2026-12-26T16:46:09",
       "generator": "openai"
     }
   },
@@ -506,23 +506,23 @@
         "url": "https://arxiv.org/pdf/2612.40874v1"
       }
     ],
-    "score": 70,
+    "score": 65,
     "infographic": {
-      "key_insight": "External computer-use agents could help automate GUI-only lab instruments without installing software on their control PCs.",
-      "engineering_relevance": "An IP-KVM offers a retrofit path toward self-driving laboratories by exposing screen output and keyboard–mouse control while leaving instrument PCs unchanged.",
+      "key_insight": "External KVM-based AI agents can operate legacy laboratory GUIs without installing software on instrument PCs, offering a potential route toward self-driving labs.",
+      "engineering_relevance": "An IP-KVM interface could bring GUI-only instruments into automated workflows while keeping their control PCs offline and unchanged.",
       "method": [
-        "Observe HDMI output and send USB keyboard–mouse events through an IP-KVM.",
-        "Generate single-operation tasks from software manuals using an LLM.",
-        "Judge success from recorded actions and screens using an LLM."
+        "Observe HDMI output and send USB keyboard and mouse events through an IP-KVM.",
+        "Generate single-operation evaluation tasks from software manuals using an LLM.",
+        "Judge task success from recorded actions and screens using an LLM."
       ],
-      "evidence_signal": "Across 459 basic tasks in Gatan Microscopy Suite, PPMS MultiVu, and Micro-Manager, reported success rates were 94.2–96.8% for Claude Opus 5.5 and 64.6–84.9% for GLM-5.3-Flash, without skills or instrument-specific tools.",
-      "watch_item": "These preliminary, LLM-judged results cover basic GUI operations—not validated safe, real-time execution of complex experiments on live instruments.",
+      "evidence_signal": "Across 459 basic tasks in Gatan Microscopy Suite, PPMS MultiVu, and Micro-Manager, reported success rates were 94.2–96.8% for Claude Opus 5.5 and 64.6–84.9% for GLM-5.3-Flash, without predefined skills or instrument-specific tools.",
+      "watch_item": "Success on basic GUI tasks does not establish safe, reliable performance on complex workflows or live instruments requiring real-time control.",
       "hashtags": [
         "#SelfDrivingLabs",
         "#MaterialsDiscovery",
-        "#LabAutomation",
+        "#LaboratoryAutomation",
         "#ComputerUseAgents",
-        "#IPKVM"
+        "#LegacyInstruments"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -530,7 +530,7 @@
       "paper_title": "How Can Existing Lab Instruments Become Self-Driving? A First Look at KVM-Based Computer-Use Agents",
       "paper_date": "2026-12-24",
       "paper_category": "Materials Discovery",
-      "generated_at": "2026-12-25T17:29:15",
+      "generated_at": "2026-12-26T16:46:11",
       "generator": "openai"
     }
   },
@@ -559,22 +559,22 @@
         "url": "https://arxiv.org/pdf/2612.39074v1"
       }
     ],
-    "score": 70,
+    "score": 65,
     "infographic": {
-      "key_insight": "Interface-reaction resistance screens large functional-dependent differences in Si diffusivity during precipitation, but diffusivity matters more during later coarsening.",
-      "engineering_relevance": "A resistance-equivalent diffusion length estimated from model inputs indicates when improved diffusion data are worth the cost for microstructure prediction.",
+      "key_insight": "A 27-fold difference in predicted Si diffusivity barely changes precipitation timing in AlSi10Mg because interface reactions screen diffusion, but it substantially changes later coarsening.",
+      "engineering_relevance": "Comparing interface-reaction and diffusion resistances can identify when better diffusivity data will improve microstructure predictions.",
       "method": [
         "Compute Si impurity diffusivity in fcc Al using the five-frequency model with PBE and PBEsol DFT.",
-        "Propagate both diffusivities through a published Kim–Kim–Suzuki phase-field model for AlSi10Mg heated from 400 to 700 K.",
-        "Compare precipitation and coarsening sensitivity to diffusivity, interface mobility, and quenched-in vacancies."
+        "Propagate both diffusivities through a published Kim–Kim–Suzuki phase-field model during heating from 400 to 700 K.",
+        "Compare functional sensitivity with interface mobility and quenched-in vacancy effects."
       ],
-      "evidence_signal": "Despite a 27-fold diffusivity difference at 500 K, the half-excess-Si depletion temperature shifts by less than 5 K; PBEsol leaves 45% more interface at 700 K, reduced to 22% without calibration enlargement of the thin-interface correction.",
-      "watch_item": "Results rely on an assumed diffusion attempt frequency and two-dimensional simulations, while the coarsening sensitivity also depends on thin-interface calibration.",
+      "evidence_signal": "The functional shifts half-depletion of excess matrix Si by less than 5 K, versus about 20 K for interface-mobility or vacancy changes; PBEsol leaves 45% more interface at 700 K, reduced to 22% without calibration-enlarged thin-interface correction.",
+      "watch_item": "Quantitative predictions depend on assumed diffusion attempt frequencies, two-dimensional simulations, and thin-interface calibration.",
       "hashtags": [
         "#MaterialsScience",
+        "#Microstructure",
         "#DensityFunctionalTheory",
         "#PhaseFieldModeling",
-        "#Microstructure",
         "#AdditiveManufacturing"
       ],
       "model": "gpt-6.1-sol",
@@ -583,7 +583,7 @@
       "paper_title": "When does the density functional matter for the microstructure? Si diffusion in Al from first principles, propagated through a phase-field model of Si precipitation",
       "paper_date": "2026-12-23",
       "paper_category": "Microstructure",
-      "generated_at": "2026-12-25T17:29:17",
+      "generated_at": "2026-12-26T16:46:13",
       "generator": "openai"
     }
   },
@@ -612,21 +612,21 @@
         "url": "https://arxiv.org/pdf/2612.37106v1"
       }
     ],
-    "score": 70,
+    "score": 65,
     "infographic": {
-      "key_insight": "CatPaw uses coordinated AI agents and executable workflow graphs to automate end-to-end computational catalysis studies.",
-      "engineering_relevance": "It could reduce manual coordination across catalyst modeling, first-principles calculations, validation, and analysis.",
+      "key_insight": "CatPaw automates end-to-end computational catalysis studies by coordinating scientific agents through executable workflow graphs.",
+      "engineering_relevance": "The system could reduce manual coordination in density functional theory workflows while supporting more reliable catalyst discovery.",
       "method": [
-        "Integrates 30 scientific and computational tools.",
-        "Organizes dependent calculations as directed acyclic graphs with staged validation.",
-        "Reuses memory of prior outcomes, failures, and recovery strategies."
+        "Integrates 30 tools for structure modeling, first-principles computation, validation, and analysis.",
+        "Uses a hierarchical multi-agent architecture with directed acyclic graphs and staged validation.",
+        "Stores prior outcomes, failures, and recovery strategies as reusable memory."
       ],
-      "evidence_signal": "The abstract reports better scientific accuracy and task completion than existing agent frameworks on the 72-task CatBench benchmark, plus two heterogeneous-catalysis case studies.",
+      "evidence_signal": "On the 72-task, expert-curated CatBench benchmark, CatPaw reportedly outperforms existing agent frameworks in scientific accuracy and task completion; two heterogeneous-catalysis case studies further assess its capabilities.",
       "watch_item": "The abstract provides no numerical performance gains or computational costs, limiting assessment of deployment trade-offs.",
       "hashtags": [
         "#ComputationalCatalysis",
-        "#AIAgents",
         "#MaterialsDiscovery",
+        "#AgenticAI",
         "#DensityFunctionalTheory",
         "#ScientificWorkflows"
       ],
@@ -636,7 +636,7 @@
       "paper_title": "CatPaw: an agentic system for computational catalysis through graph engineering",
       "paper_date": "2026-12-22",
       "paper_category": "Materials Discovery",
-      "generated_at": "2026-12-25T17:29:19",
+      "generated_at": "2026-12-26T16:46:14",
       "generator": "openai"
     }
   },
@@ -665,23 +665,23 @@
         "url": "https://arxiv.org/pdf/2612.38088v1"
       }
     ],
-    "score": 69,
+    "score": 64,
     "infographic": {
-      "key_insight": "Universal machine learning interatomic potentials reproduce key Al–Ge and Al–Si phase-diagram features without material-specific DFT training data, but accuracy depends strongly on the reference functional.",
-      "engineering_relevance": "These potentials offer a less computationally intensive route to alloy phase diagrams, with thermodynamic validation essential before engineering use.",
+      "key_insight": "Universal machine learning interatomic potentials reproduce key Al–Ge and Al–Si phase-diagram features without material-specific DFT data acquisition, but accuracy depends strongly on the training functional.",
+      "engineering_relevance": "These potentials offer a less computationally intensive route to phase diagrams for alloy design while requiring thermodynamic validation.",
       "method": [
-        "Evaluate four universal interatomic potentials using thermodynamic integration.",
-        "Compute Al–Ge and Al–Si binary diagrams and the Al–Ge–Si ternary eutectic valley.",
-        "Compare PBE- and r²SCAN-trained predictions, using direct DFT checks to investigate errors."
+        "Evaluate four universal machine learning interatomic potentials using thermodynamic integration.",
+        "Compute Al–Ge and Al–Si binary phase diagrams and the Al–Ge–Si ternary eutectic valley.",
+        "Use direct DFT checks to distinguish reference-functional errors from potential errors."
       ],
-      "evidence_signal": "All four potentials capture overall binary phase-diagram features; r²SCAN training reduces Ge and Si errors and brings binary eutectic temperatures close to experiment, partly through error cancellation.",
-      "watch_item": "Static energy and force benchmarks cannot establish phase-diagram accuracy because functional, training-coverage and fitting errors combine.",
+      "evidence_signal": "All four potentials reproduce overall binary phase-diagram features; r²SCAN training improves Ge and Si predictions and brings binary eutectic temperatures close to experiment, partly through error cancellation.",
+      "watch_item": "Static energy and force benchmarks cannot establish phase-diagram accuracy because functional, training-coverage and fitting errors jointly affect thermodynamic predictions.",
       "hashtags": [
         "#AIMaterials",
         "#MachineLearningPotentials",
         "#PhaseDiagrams",
-        "#AlloyThermodynamics",
-        "#ComputationalMaterials"
+        "#AlloyDesign",
+        "#ComputationalThermodynamics"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -689,329 +689,7 @@
       "paper_title": "Phase Diagram Construction Using Universal Machine Learning Interatomic Potentials",
       "paper_date": "2026-12-23",
       "paper_category": "Microstructure",
-      "generated_at": "2026-12-25T17:29:21",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-24-arxiv-surface_doping_driven_electronic_modulation_and_charge_transfer_in_p3ht_biphenylene_hybrid",
-    "arxiv_id": "2612.40237v1",
-    "date": "2026-12-24",
-    "title": "Surface Doping Driven Electronic Modulation and Charge Transfer in P3HT/Biphenylene Hybrid Heterostructures",
-    "authors": "Ali Kumralbaş, Can Çoruh, Somayyeh Alidoust, V. Ongun Özçelik",
-    "abstract": "Hybrid heterostructures provide a promising approach to controlling charge transfer and tailoring the electronic properties of conjugated polymers for photovoltaic applications. In this work, density functional theory calculations are used to examine the effects of alkali-metal and halogen functionalization on poly(3-hexylthiophene) (P3HT) / carbon biphenylene network (CBPN) heterostructures. The results show that alkali metals donate electrons to P3HT, giving rise to n-type behavior, while halogens withdraw electrons and promote p-type character. Among the investigated elements, Li produces the strongest charge donation, whereas F exhibits the strongest adsorption among the halogens. Calculations with multiple functionalizing atoms reveal different responses to increasing coverage such that charge donation per Li atom decreases, while F maintains a nearly constant charge withdrawal of approximately 0.6 e per atom. A particularly important finding is that doping can significantly modify charge redistribution across the P3HT/CBPN interface. Li functionalization leads to a total charge donation of approximately 0.9 e, with about 0.3 e transferred to the CBPN layer per atom. This additional pathway for interfacial charge transfer is absent in the pristine heterostructure and could promote charge separation and transport across the interface, with potential benefits for photovoltaic performance. In contrast, F-induced charge withdrawal takes place almost entirely within the P3HT layer. Band structure and projected density of states calculations further reveal how functionalization modifies the electronic structure of these systems. Overall, the results highlight the role of atomic doping in controlling interfacial charge transfer and suggest a route for tailoring charge redistribution in polymer-based heterostructures for photovoltaic and optoelectronic applications.",
-    "category": "Crystal and Structure",
-    "source": "arXiv",
-    "published": "2026-12-24T03:26:56Z",
-    "updated": "2026-12-24T03:26:56Z",
-    "primary_category": "cond-mat.mtrl-sci",
-    "categories": [
-      "cond-mat.mtrl-sci",
-      "cond-mat.mes-hall"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.40237v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.40237v1"
-      }
-    ],
-    "score": 68,
-    "infographic": {
-      "key_insight": "Atomic doping tunes charge redistribution in P3HT/CBPN heterostructures: Li promotes electron donation and interfacial transfer, while F withdraws charge mainly within P3HT.",
-      "engineering_relevance": "Dopant selection could help tailor polymer-based photovoltaic and optoelectronic interfaces for improved charge separation and transport.",
-      "method": [
-        "Density functional theory calculations of alkali-metal and halogen functionalization.",
-        "Charge-transfer analysis across dopant coverages and the P3HT/CBPN interface.",
-        "Band structure and projected density of states calculations."
-      ],
-      "evidence_signal": "Calculations report approximately 0.9 e donated per Li atom, including about 0.3 e transferred to CBPN, while F withdraws approximately 0.6 e per atom across the studied coverages.",
-      "watch_item": "The abstract reports computational predictions, not experimental validation or demonstrated photovoltaic efficiency gains.",
-      "hashtags": [
-        "#MaterialsScience",
-        "#DensityFunctionalTheory",
-        "#P3HT",
-        "#ChargeTransfer",
-        "#OrganicPhotovoltaics"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-24-arxiv-surface_doping_driven_electronic_modulation_and_charge_transfer_in_p3ht_biphenylene_hybrid",
-      "paper_title": "Surface Doping Driven Electronic Modulation and Charge Transfer in P3HT/Biphenylene Hybrid Heterostructures",
-      "paper_date": "2026-12-24",
-      "paper_category": "Crystal and Structure",
-      "generated_at": "2026-12-25T17:29:22",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-22-arxiv-model_free_stability_rules_in_intermetallics_from_simple_geometrical_packing",
-    "arxiv_id": "2612.37287v1",
-    "date": "2026-12-22",
-    "title": "Model-Free Stability Rules in Intermetallics from Simple Geometrical Packing",
-    "authors": "Ye Wen, Daniel Schwalbe-Koda",
-    "abstract": "Data-driven searches have proposed millions of stable inorganic crystals, but rarely derive new physical principles to explain trends among proposed structures and properties. Here, we show that a single geometric descriptor, the hard-sphere packing factor, can efficiently propose stable intermetallic compounds without any training data. Across 8,715 binary and ternary d- and f-block intermetallics in the Materials Project, we show that compounds that contract relative to Zen's law tend to lie closer to the convex hull. Using this information, we create packing maps for 920 prototypes to design new structures, showing that about half of the densest candidates lie within 100 meV/atom of the hull. After filtering the candidates for novelty against four major databases and recomputing all convex hulls with density functional theory, we found 485 novel binary and ternary structures that lie below the hull of known phases in chemical systems that have been searched for decades, on par with recent generative models despite fitting no parameters. This work provides a cheap, physically interpretable baseline for judging generative and machine-learned discovery and a physical intuition to crystal structure stability.",
-    "category": "Materials Discovery",
-    "source": "arXiv",
-    "published": "2026-12-22T15:27:17Z",
-    "updated": "2026-12-22T15:27:17Z",
-    "primary_category": "cond-mat.mtrl-sci",
-    "categories": [
-      "cond-mat.mtrl-sci",
-      "physics.chem-ph"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.37287v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.37287v1"
-      }
-    ],
-    "score": 68,
-    "infographic": {
-      "key_insight": "Simple hard-sphere packing geometry can guide the discovery of stable intermetallic structures without training data or fitted parameters.",
-      "engineering_relevance": "Packing-based screening offers a low-cost, interpretable baseline for prioritizing crystal candidates before expensive calculations and benchmarking AI discovery methods.",
-      "method": [
-        "Relate hard-sphere packing and contraction relative to Zen’s law to convex-hull stability.",
-        "Build packing maps for 920 structural prototypes to propose dense candidates.",
-        "Filter against four databases for novelty and recompute convex hulls using density functional theory."
-      ],
-      "evidence_signal": "Analysis covered 8,715 intermetallics; about half of the densest candidates were within 100 meV/atom of the hull, and DFT identified 485 novel structures below the hull of known phases.",
-      "watch_item": "Computed stability relative to known phases does not establish experimental synthesizability, and the demonstrated scope is binary and ternary d- and f-block intermetallics.",
-      "hashtags": [
-        "#MaterialsDiscovery",
-        "#Intermetallics",
-        "#CrystalPacking",
-        "#PhysicsGuidedDiscovery",
-        "#DensityFunctionalTheory"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-22-arxiv-model_free_stability_rules_in_intermetallics_from_simple_geometrical_packing",
-      "paper_title": "Model-Free Stability Rules in Intermetallics from Simple Geometrical Packing",
-      "paper_date": "2026-12-22",
-      "paper_category": "Materials Discovery",
-      "generated_at": "2026-12-25T17:29:24",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-24-arxiv-lattice_preserving_polarization_rotation_in_in_2_se_3_under_electric_field_and_interlayer",
-    "arxiv_id": "2612.41092v1",
-    "date": "2026-12-24",
-    "title": "Lattice-preserving polarization rotation in $β''$-In$_2$Se$_3$ under electric field and interlayer sliding",
-    "authors": "Rong-Hao Shi",
-    "abstract": "A direct current along the layers of ferroelectric $β''$-In$_2$Se$_3$ rotates its polarization, creates sliding faults and finally turns the crystal amorphous. Which part of the crystal yields first, and whether the lattice is damaged at that stage, remains unclear. We study this first step with density functional theory and with molecular dynamics based on a machine-learning potential validated for this phase. We apply an in-plane electric field or slide the layers past each other, and we compare the free crystal with one whose central Se atoms are held in place. The uniform polar state assigned to the experiment is a saddle point between two states with alternately tilted polarization. When these atoms are held, the energy dissipated in each sliding period disappears, and the barrier for sliding along $\\langle 11\\bar{2}0\\rangle$ rises. Under both drives, the central Se atoms move first and the polarization rotates, while the In lattice remains ordered at and above the drives that turn the polarization. Locking the central Se atoms to the neighboring In planes removes most of the work done by the field, and the lattice still remains ordered. In a defect-free crystal under uniform drive, polarization rotation in $β''$-In$_2$Se$_3$ therefore precedes damage to the lattice and leaves the lattice intact.",
-    "category": "Crystal and Structure",
-    "source": "arXiv",
-    "published": "2026-12-24T15:05:04Z",
-    "updated": "2026-12-24T15:05:04Z",
-    "primary_category": "cond-mat.mtrl-sci",
-    "categories": [
-      "cond-mat.mtrl-sci",
-      "cond-mat.mes-hall"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.41092v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.41092v1"
-      }
-    ],
-    "score": 67,
-    "infographic": {
-      "key_insight": "In defect-free β″-In₂Se₃ under uniform drive, central Se motion initiates polarization rotation while the In lattice remains ordered.",
-      "engineering_relevance": "Separating polarization rotation from lattice damage could inform ferroelectric switching designs that preserve crystal integrity.",
-      "method": [
-        "Combine density functional theory with molecular dynamics using a machine-learning potential validated for β″-In₂Se₃.",
-        "Apply in-plane electric fields or interlayer sliding.",
-        "Compare unconstrained crystals with crystals whose central Se atoms are constrained."
-      ],
-      "evidence_signal": "Simulations show that constraining central Se eliminates sliding-period energy dissipation and increases the ⟨11̄20⟩ sliding barrier, while the In lattice remains ordered at and above polarization-rotation drives.",
-      "watch_item": "The conclusions concern defect-free crystals under uniform drive; defects and nonuniform experimental conditions could alter the onset of lattice damage.",
-      "hashtags": [
-        "#AIMaterialsScience",
-        "#Ferroelectrics",
-        "#In2Se3",
-        "#MachineLearningPotentials",
-        "#PolarizationSwitching"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-24-arxiv-lattice_preserving_polarization_rotation_in_in_2_se_3_under_electric_field_and_interlayer",
-      "paper_title": "Lattice-preserving polarization rotation in $β''$-In$_2$Se$_3$ under electric field and interlayer sliding",
-      "paper_date": "2026-12-24",
-      "paper_category": "Crystal and Structure",
-      "generated_at": "2026-12-25T17:29:26",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-23-arxiv-stacking_dependent_vibrations_and_strain_driven_band_gap_crossovers_in_janus_carbon_pnicti",
-    "arxiv_id": "2612.39795v1",
-    "date": "2026-12-23",
-    "title": "Stacking-dependent vibrations and strain-driven band-gap crossovers in Janus carbon pnictide monolayers",
-    "authors": "Hanchen Deng, Wanxing Lin",
-    "abstract": "Two-dimensional IV-V compounds have attracted considerable interest because their electronic properties are sensitive to both composition and atomic stacking. In Janus carbon pnictides, the two ends of each C-C bond face different pnictogens. Herein, we use first-principles calculations to compare two stackings of ten Janus carbon pnictides and their Si, Ge, Sn and Pb analogues. We also examine C$_2$NP and Pb$_2$SbBi by machine learning molecular dynamics (MLMD). In the highest optical mode of C$_2$NP at $Γ$, the two carbon atoms move in opposite directions, and the P-facing carbon carries more than twice the vibrational weight of the N-facing carbon. In the next lower mode, the atoms move in phase and the N-facing carbon dominates. The harmonic mode separation increases from 19.348 meV in $α$ to 25.223 meV in $β$. Self-consistent phonon calculations predict a 0.813 meV softening of the upper mode in $β$-C$_2$NP from 0 to 1000 K. In 300 K MLMD simulations, seven of eight $α$-C$_2$NP trajectories retain their initial neighbours within 2.30 angstroms over 20 ps. For P/As, P/Sb and As/Sb outer layers, the unstrained gap is larger in $α$ for carbon and in $β$ for silicon. Biaxial tension reverses the gap ordering at 4 to 5 percent strain in C$_2$PSb and 5 to 6 percent in Si$_2$PSb, with both stackings still gapped. This work not only links stacking to site-selective carbon vibrations and electronic gaps but also suggests how vibrational and tunnelling spectroscopy could distinguish the two stackings.",
-    "category": "Microstructure",
-    "source": "arXiv",
-    "published": "2026-12-23T19:00:02Z",
-    "updated": "2026-12-23T19:00:02Z",
-    "primary_category": "cond-mat.mtrl-sci",
-    "categories": [
-      "cond-mat.mtrl-sci"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.39795v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.39795v1"
-      }
-    ],
-    "score": 66,
-    "infographic": {
-      "key_insight": "Atomic stacking controls site-selective carbon vibrations and electronic gaps in Janus pnictide monolayers, with biaxial tension reversing gap ordering in selected compounds.",
-      "engineering_relevance": "Stacking and strain offer potential controls for electronic-gap tuning, while vibrational and tunnelling spectroscopy could distinguish the stackings.",
-      "method": [
-        "First-principles comparison of two stackings across ten Janus carbon pnictides and their Si, Ge, Sn and Pb analogues.",
-        "Self-consistent phonon calculations for temperature-dependent vibrations.",
-        "Machine-learning molecular dynamics for C₂NP and Pb₂SbBi."
-      ],
-      "evidence_signal": "The C₂NP optical-mode separation increases from 19.348 meV in α to 25.223 meV in β; gap ordering reverses at 4–5% tension in C₂PSb and 5–6% in Si₂PSb, with both stackings remaining gapped.",
-      "watch_item": "Predictions require experimental validation; neighbour retention in seven of eight 20 ps α-C₂NP trajectories at 300 K does not establish long-term stability.",
-      "hashtags": [
-        "#JanusMaterials",
-        "#ComputationalMaterials",
-        "#MachineLearningMD",
-        "#Phonons",
-        "#StrainEngineering"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-23-arxiv-stacking_dependent_vibrations_and_strain_driven_band_gap_crossovers_in_janus_carbon_pnicti",
-      "paper_title": "Stacking-dependent vibrations and strain-driven band-gap crossovers in Janus carbon pnictide monolayers",
-      "paper_date": "2026-12-23",
-      "paper_category": "Microstructure",
-      "generated_at": "2026-12-25T17:29:28",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-21-arxiv-agentic_nanoindentation",
-    "arxiv_id": "2612.35516v1",
-    "date": "2026-12-21",
-    "title": "Agentic Nanoindentation",
-    "authors": "Vivek Chawla, Prasad Iyer, Yang Ho, Ryan R. Wixom, Brad L. Boyce",
-    "abstract": "Large language model (LLM) agents now operate laboratory instruments, extending self-driving laboratories from closed-loop Bayesian optimization toward hypothesis-driven autonomous experimentation. We apply this capability to nanoindentation, where material hardness and modulus can be extracted by Oliver-Pharr analysis from every load-displacement curve, even when pile-up, thermal drift, indentation size effects, or spatial heterogeneity confound interpretation. We develop an agentic nanoindenter in which an LLM agent plans, executes, and analyzes campaigns on a Bruker TI 990 through the open-source Atlas harness. We evaluate four open-weight and proprietary LLMs on seven emulator-based benchmarks, including negative controls. Enabling reasoning increases correct answers for every model, primarily by changing the measurement strategy (35 of 44 gains). With reasoning, the open-weight GLM-5.2 answers 43 of 51 criteria correctly, against 38 for the proprietary GPT-5.2. Among the errors, GPT-5.2 most often accepts the user's suggested premise, Gemma-4-31B-it commits to the simplest interpretation, and Inkling-Small rarely commits to any. Most agents size their experimental plan based on default heuristics, leaving some trends undetected. A scripted uncertainty estimate reduces wrong claims in a thermal-drift benchmark at no added cost, whereas an LLM critic improves outcomes less and takes up to 2.7 times longer. In a real-world deployment on aluminum, the agent confirms the existence of a pile-up artifact by in situ imaging, applies a literature-based correction with its own code, and flags the inconsistencies that remain. With an expert in the loop, LLM-driven nanoindentation is practical today, and progress toward full autonomy can be measured with these benchmarks.",
-    "category": "Materials Discovery",
-    "source": "arXiv",
-    "published": "2026-12-21T18:59:20Z",
-    "updated": "2026-12-21T18:59:20Z",
-    "primary_category": "cond-mat.mtrl-sci",
-    "categories": [
-      "cond-mat.mtrl-sci"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.35516v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.35516v1"
-      }
-    ],
-    "score": 66,
-    "infographic": {
-      "key_insight": "Reasoning-enabled LLM agents improve nanoindentation interpretation mainly by changing measurement strategy, supporting practical use with expert oversight.",
-      "engineering_relevance": "Agent-controlled nanoindentation can help engineers investigate misleading hardness and modulus measurements through targeted experiments, imaging, and corrections.",
-      "method": [
-        "Plan, execute, and analyze Bruker TI 990 experiments through the open-source Atlas harness.",
-        "Evaluate four LLMs on seven emulator benchmarks, including negative controls.",
-        "Test uncertainty estimates and an LLM critic, then demonstrate imaging-guided pile-up correction on aluminum."
-      ],
-      "evidence_signal": "With reasoning enabled, GLM-5.2 met 43 of 51 criteria versus GPT-5.2’s 38; measurement-strategy changes accounted for 35 of 44 gains across models.",
-      "watch_item": "Default planning heuristics can miss trends, and unresolved inconsistencies in the aluminum demonstration reinforce the need for expert oversight.",
-      "hashtags": [
-        "#AgenticAI",
-        "#Nanoindentation",
-        "#MaterialsScience",
-        "#SelfDrivingLabs",
-        "#AutonomousExperimentation"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-21-arxiv-agentic_nanoindentation",
-      "paper_title": "Agentic Nanoindentation",
-      "paper_date": "2026-12-21",
-      "paper_category": "Materials Discovery",
-      "generated_at": "2026-12-25T17:29:29",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-21-arxiv-atomistic_origins_of_band_gap_evolution_in_gesn_alloys_from_many_body_calculations",
-    "arxiv_id": "2612.35400v1",
-    "date": "2026-12-21",
-    "title": "Atomistic Origins of Band-Gap Evolution in GeSn Alloys from Many-Body Calculations",
-    "authors": "Adway Gupta, Cody Milne, Arunima K. Singh",
-    "abstract": "Germanium-tin (GeSn) alloys have emerged as a compelling group IV material system for Si-compatible optoelectronic applications, owing to their tunable direct band gap and compatibility with existing complementary metal-oxide-semiconductor (CMOS) platforms. However, standard ground-state density functional theory (DFT) methods fail to correctly describe the electronic structure, necessitating the use of more computationally demanding approaches. Moreover, a rigorous determination of the electronic structure requires that the underlying atomic structures be accurately resolved at the outset, since errors in geometry and atomic configuration propagate directly into band structure predictions. In this work, we present a systematic first-principles investigation of the structural and electronic properties of GeSn alloys across the full composition range. The cluster expansion methodology was employed to generate approximately 200 symmetry-distinct GeSn structures from which 17 ground-state configurations were identified. Their electronic structures were computed using many-body perturbation theory, GW method, with careful benchmarking of pseudopotentials against the experimental band structures and lattice constants of elemental Ge and Sn. The optimized computational scheme correctly reproduces the indirect-to-direct band gap transition at low Sn concentrations and provides quantitative band gap values spanning the full composition range. Notably, our calculations offer a structural rationalization of the recently reported finite band gap observed in GeSn alloys at an elevated Sn fraction of 33%, attributing this behavior to the relative distribution of Ge and Sn atoms within the alloy. Our results provide atomistically resolved insight into the electronic structure of GeSn alloys and contribute towards closing the discrepancy between theoretical and experimental results.",
-    "category": "Crystal and Structure",
-    "source": "arXiv",
-    "published": "2026-12-21T18:17:15Z",
-    "updated": "2026-12-21T18:17:15Z",
-    "primary_category": "cond-mat.mtrl-sci",
-    "categories": [
-      "cond-mat.mtrl-sci",
-      "physics.comp-ph"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.35400v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.35400v1"
-      }
-    ],
-    "score": 66,
-    "infographic": {
-      "key_insight": "GeSn band-gap evolution depends on atomic arrangement as well as composition, helping explain a finite gap at 33% Sn.",
-      "engineering_relevance": "Atomistically informed band-gap predictions can guide GeSn alloy design for Si-compatible optoelectronics.",
-      "method": [
-        "Use cluster expansion to generate approximately 200 symmetry-distinct alloy structures and identify 17 ground-state configurations.",
-        "Benchmark pseudopotentials against experimental Ge and Sn band structures and lattice constants.",
-        "Compute alloy electronic structures using many-body GW calculations across the full composition range."
-      ],
-      "evidence_signal": "The optimized calculations reproduce the low-Sn indirect-to-direct band-gap transition and offer a structural explanation for the experimentally reported finite gap at 33% Sn.",
-      "watch_item": "Predictions require accurate atomic configurations and computationally demanding GW calculations; the abstract does not quantify sensitivity to finite-temperature disorder.",
-      "hashtags": [
-        "#GeSn",
-        "#ComputationalMaterials",
-        "#BandGapEngineering",
-        "#ManyBodyGW",
-        "#SiliconPhotonics"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-21-arxiv-atomistic_origins_of_band_gap_evolution_in_gesn_alloys_from_many_body_calculations",
-      "paper_title": "Atomistic Origins of Band-Gap Evolution in GeSn Alloys from Many-Body Calculations",
-      "paper_date": "2026-12-21",
-      "paper_category": "Crystal and Structure",
-      "generated_at": "2026-12-25T17:29:31",
+      "generated_at": "2026-12-26T16:46:16",
       "generator": "openai"
     }
   },
@@ -1045,15 +723,15 @@
     ],
     "score": 64,
     "infographic": {
-      "key_insight": "Fast ML is moving beyond real-time inference toward adaptive, closed-loop scientific instruments, with materials science among its expanding applications.",
-      "engineering_relevance": "Efficient algorithms, specialized hardware, and sensor-level intelligence could support responsive experimental control within strict real-time constraints.",
+      "key_insight": "Fast ML is expanding from real-time inference toward adaptive, closed-loop scientific instruments, with materials science among its growing application areas.",
+      "engineering_relevance": "Materials-science instruments could benefit from low-latency ML integrated with sensors and control systems to support real-time experimental decisions.",
       "method": [
-        "Synthesize 65 contributions to the 7th Fast Machine Learning for Science Conference.",
-        "Review algorithms, hardware, toolchains, sensor intelligence, and real-time deployment.",
-        "Propose shared community milestones for the next 5–10 years."
+        "Synthesize 65 conference contributions into a 5–10-year community roadmap.",
+        "Review efficient algorithms, hardware, toolchains, sensor intelligence, and real-time ML services.",
+        "Propose shared milestones for infrastructure, benchmarks, and emerging AI approaches."
       ],
-      "evidence_signal": "The abstract describes a community roadmap grounded in 65 conference contributions, not a materials-specific experimental evaluation or quantitative benchmark.",
-      "watch_item": "Reliable adaptive control remains an open challenge; the abstract does not establish materials-specific performance or deployment readiness.",
+      "evidence_signal": "The abstract reports demonstrated real-time ML capability and draws on 65 conference contributions, but provides no quantitative performance results or materials-specific evaluation.",
+      "watch_item": "Moving from fast inference to adaptive control requires validating end-to-end latency, reliability, and safe behavior under changing experimental conditions.",
       "hashtags": [
         "#FastML",
         "#MaterialsScience",
@@ -1067,7 +745,329 @@
       "paper_title": "Fast Machine Learning for Science: A Community Vision",
       "paper_date": "2026-12-22",
       "paper_category": "Crystal and Structure",
-      "generated_at": "2026-12-25T17:29:33",
+      "generated_at": "2026-12-26T16:46:18",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-24-arxiv-surface_doping_driven_electronic_modulation_and_charge_transfer_in_p3ht_biphenylene_hybrid",
+    "arxiv_id": "2612.40237v1",
+    "date": "2026-12-24",
+    "title": "Surface Doping Driven Electronic Modulation and Charge Transfer in P3HT/Biphenylene Hybrid Heterostructures",
+    "authors": "Ali Kumralbaş, Can Çoruh, Somayyeh Alidoust, V. Ongun Özçelik",
+    "abstract": "Hybrid heterostructures provide a promising approach to controlling charge transfer and tailoring the electronic properties of conjugated polymers for photovoltaic applications. In this work, density functional theory calculations are used to examine the effects of alkali-metal and halogen functionalization on poly(3-hexylthiophene) (P3HT) / carbon biphenylene network (CBPN) heterostructures. The results show that alkali metals donate electrons to P3HT, giving rise to n-type behavior, while halogens withdraw electrons and promote p-type character. Among the investigated elements, Li produces the strongest charge donation, whereas F exhibits the strongest adsorption among the halogens. Calculations with multiple functionalizing atoms reveal different responses to increasing coverage such that charge donation per Li atom decreases, while F maintains a nearly constant charge withdrawal of approximately 0.6 e per atom. A particularly important finding is that doping can significantly modify charge redistribution across the P3HT/CBPN interface. Li functionalization leads to a total charge donation of approximately 0.9 e, with about 0.3 e transferred to the CBPN layer per atom. This additional pathway for interfacial charge transfer is absent in the pristine heterostructure and could promote charge separation and transport across the interface, with potential benefits for photovoltaic performance. In contrast, F-induced charge withdrawal takes place almost entirely within the P3HT layer. Band structure and projected density of states calculations further reveal how functionalization modifies the electronic structure of these systems. Overall, the results highlight the role of atomic doping in controlling interfacial charge transfer and suggest a route for tailoring charge redistribution in polymer-based heterostructures for photovoltaic and optoelectronic applications.",
+    "category": "Crystal and Structure",
+    "source": "arXiv",
+    "published": "2026-12-24T03:26:56Z",
+    "updated": "2026-12-24T03:26:56Z",
+    "primary_category": "cond-mat.mtrl-sci",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "cond-mat.mes-hall"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.40237v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.40237v1"
+      }
+    ],
+    "score": 63,
+    "infographic": {
+      "key_insight": "Atomic functionalization tunes charge transfer in P3HT/CBPN heterostructures: Li promotes electron donation across the interface, while F withdraws charge mainly within P3HT.",
+      "engineering_relevance": "Selective surface doping could help tailor charge separation and transport in polymer-based photovoltaic and optoelectronic devices.",
+      "method": [
+        "Density functional theory calculations of alkali-metal- and halogen-functionalized P3HT/CBPN heterostructures.",
+        "Charge-transfer analysis across dopant coverages and the polymer–carbon interface.",
+        "Band-structure and projected density-of-states calculations."
+      ],
+      "evidence_signal": "Calculations report approximately 0.9 e donated per Li atom, including about 0.3 e transferred to CBPN, while F withdraws approximately 0.6 e per atom with little coverage dependence.",
+      "watch_item": "The abstract reports computational predictions, not experimental validation of dopant stability or photovoltaic performance.",
+      "hashtags": [
+        "#MaterialsScience",
+        "#DensityFunctionalTheory",
+        "#ChargeTransfer",
+        "#OrganicPhotovoltaics",
+        "#HybridHeterostructures"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-24-arxiv-surface_doping_driven_electronic_modulation_and_charge_transfer_in_p3ht_biphenylene_hybrid",
+      "paper_title": "Surface Doping Driven Electronic Modulation and Charge Transfer in P3HT/Biphenylene Hybrid Heterostructures",
+      "paper_date": "2026-12-24",
+      "paper_category": "Crystal and Structure",
+      "generated_at": "2026-12-26T16:46:19",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-22-arxiv-model_free_stability_rules_in_intermetallics_from_simple_geometrical_packing",
+    "arxiv_id": "2612.37287v1",
+    "date": "2026-12-22",
+    "title": "Model-Free Stability Rules in Intermetallics from Simple Geometrical Packing",
+    "authors": "Ye Wen, Daniel Schwalbe-Koda",
+    "abstract": "Data-driven searches have proposed millions of stable inorganic crystals, but rarely derive new physical principles to explain trends among proposed structures and properties. Here, we show that a single geometric descriptor, the hard-sphere packing factor, can efficiently propose stable intermetallic compounds without any training data. Across 8,715 binary and ternary d- and f-block intermetallics in the Materials Project, we show that compounds that contract relative to Zen's law tend to lie closer to the convex hull. Using this information, we create packing maps for 920 prototypes to design new structures, showing that about half of the densest candidates lie within 100 meV/atom of the hull. After filtering the candidates for novelty against four major databases and recomputing all convex hulls with density functional theory, we found 485 novel binary and ternary structures that lie below the hull of known phases in chemical systems that have been searched for decades, on par with recent generative models despite fitting no parameters. This work provides a cheap, physically interpretable baseline for judging generative and machine-learned discovery and a physical intuition to crystal structure stability.",
+    "category": "Materials Discovery",
+    "source": "arXiv",
+    "published": "2026-12-22T15:27:17Z",
+    "updated": "2026-12-22T15:27:17Z",
+    "primary_category": "cond-mat.mtrl-sci",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "physics.chem-ph"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.37287v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.37287v1"
+      }
+    ],
+    "score": 63,
+    "infographic": {
+      "key_insight": "A simple hard-sphere packing descriptor identifies promising stable intermetallic structures without training data or fitted parameters.",
+      "engineering_relevance": "Geometry-based screening offers a low-cost, interpretable baseline for prioritizing crystal candidates before expensive calculations and benchmarking AI discovery methods.",
+      "method": [
+        "Relate contraction relative to Zen’s law to convex-hull proximity in known intermetallics.",
+        "Build packing maps for 920 prototypes to propose dense candidate structures.",
+        "Check novelty against four databases and recompute convex hulls using density functional theory."
+      ],
+      "evidence_signal": "Analysis covered 8,715 binary and ternary d- and f-block intermetallics; about half of the densest candidates were within 100 meV/atom of the hull, and DFT evaluation identified 485 novel structures below the hull of known phases.",
+      "watch_item": "Computed stability relative to known phases does not establish experimental synthesizability, and applicability beyond the studied intermetallics remains unproven.",
+      "hashtags": [
+        "#MaterialsDiscovery",
+        "#Intermetallics",
+        "#CrystalPacking",
+        "#ComputationalMaterials",
+        "#PhysicsGuidedDiscovery"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-22-arxiv-model_free_stability_rules_in_intermetallics_from_simple_geometrical_packing",
+      "paper_title": "Model-Free Stability Rules in Intermetallics from Simple Geometrical Packing",
+      "paper_date": "2026-12-22",
+      "paper_category": "Materials Discovery",
+      "generated_at": "2026-12-26T16:46:21",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-24-arxiv-lattice_preserving_polarization_rotation_in_in_2_se_3_under_electric_field_and_interlayer",
+    "arxiv_id": "2612.41092v1",
+    "date": "2026-12-24",
+    "title": "Lattice-preserving polarization rotation in $β''$-In$_2$Se$_3$ under electric field and interlayer sliding",
+    "authors": "Rong-Hao Shi",
+    "abstract": "A direct current along the layers of ferroelectric $β''$-In$_2$Se$_3$ rotates its polarization, creates sliding faults and finally turns the crystal amorphous. Which part of the crystal yields first, and whether the lattice is damaged at that stage, remains unclear. We study this first step with density functional theory and with molecular dynamics based on a machine-learning potential validated for this phase. We apply an in-plane electric field or slide the layers past each other, and we compare the free crystal with one whose central Se atoms are held in place. The uniform polar state assigned to the experiment is a saddle point between two states with alternately tilted polarization. When these atoms are held, the energy dissipated in each sliding period disappears, and the barrier for sliding along $\\langle 11\\bar{2}0\\rangle$ rises. Under both drives, the central Se atoms move first and the polarization rotates, while the In lattice remains ordered at and above the drives that turn the polarization. Locking the central Se atoms to the neighboring In planes removes most of the work done by the field, and the lattice still remains ordered. In a defect-free crystal under uniform drive, polarization rotation in $β''$-In$_2$Se$_3$ therefore precedes damage to the lattice and leaves the lattice intact.",
+    "category": "Crystal and Structure",
+    "source": "arXiv",
+    "published": "2026-12-24T15:05:04Z",
+    "updated": "2026-12-24T15:05:04Z",
+    "primary_category": "cond-mat.mtrl-sci",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "cond-mat.mes-hall"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.41092v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.41092v1"
+      }
+    ],
+    "score": 62,
+    "infographic": {
+      "key_insight": "In defect-free β″-In₂Se₃, central Se atoms move first under electric fields or interlayer sliding, enabling polarization rotation while the In lattice remains ordered.",
+      "engineering_relevance": "The findings could guide layered ferroelectric device designs that seek polarization control without structural degradation.",
+      "method": [
+        "Density functional theory of polarization states and sliding energetics.",
+        "Molecular dynamics using a machine-learning potential validated for this phase.",
+        "Comparison of freely moving and central-Se-constrained crystals under electric fields and interlayer sliding."
+      ],
+      "evidence_signal": "The In lattice remained ordered at and above polarization-rotation drives, while fixing central Se eliminated sliding-cycle dissipation and increased the sliding barrier.",
+      "watch_item": "The conclusion concerns defect-free crystals under uniform drive; defect-mediated damage and later-stage amorphization remain unresolved.",
+      "hashtags": [
+        "#AIMaterials",
+        "#Ferroelectrics",
+        "#In2Se3",
+        "#MachineLearningPotentials",
+        "#CrystalDynamics"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-24-arxiv-lattice_preserving_polarization_rotation_in_in_2_se_3_under_electric_field_and_interlayer",
+      "paper_title": "Lattice-preserving polarization rotation in $β''$-In$_2$Se$_3$ under electric field and interlayer sliding",
+      "paper_date": "2026-12-24",
+      "paper_category": "Crystal and Structure",
+      "generated_at": "2026-12-26T16:46:26",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-23-arxiv-stacking_dependent_vibrations_and_strain_driven_band_gap_crossovers_in_janus_carbon_pnicti",
+    "arxiv_id": "2612.39795v1",
+    "date": "2026-12-23",
+    "title": "Stacking-dependent vibrations and strain-driven band-gap crossovers in Janus carbon pnictide monolayers",
+    "authors": "Hanchen Deng, Wanxing Lin",
+    "abstract": "Two-dimensional IV-V compounds have attracted considerable interest because their electronic properties are sensitive to both composition and atomic stacking. In Janus carbon pnictides, the two ends of each C-C bond face different pnictogens. Herein, we use first-principles calculations to compare two stackings of ten Janus carbon pnictides and their Si, Ge, Sn and Pb analogues. We also examine C$_2$NP and Pb$_2$SbBi by machine learning molecular dynamics (MLMD). In the highest optical mode of C$_2$NP at $Γ$, the two carbon atoms move in opposite directions, and the P-facing carbon carries more than twice the vibrational weight of the N-facing carbon. In the next lower mode, the atoms move in phase and the N-facing carbon dominates. The harmonic mode separation increases from 19.348 meV in $α$ to 25.223 meV in $β$. Self-consistent phonon calculations predict a 0.813 meV softening of the upper mode in $β$-C$_2$NP from 0 to 1000 K. In 300 K MLMD simulations, seven of eight $α$-C$_2$NP trajectories retain their initial neighbours within 2.30 angstroms over 20 ps. For P/As, P/Sb and As/Sb outer layers, the unstrained gap is larger in $α$ for carbon and in $β$ for silicon. Biaxial tension reverses the gap ordering at 4 to 5 percent strain in C$_2$PSb and 5 to 6 percent in Si$_2$PSb, with both stackings still gapped. This work not only links stacking to site-selective carbon vibrations and electronic gaps but also suggests how vibrational and tunnelling spectroscopy could distinguish the two stackings.",
+    "category": "Microstructure",
+    "source": "arXiv",
+    "published": "2026-12-23T19:00:02Z",
+    "updated": "2026-12-23T19:00:02Z",
+    "primary_category": "cond-mat.mtrl-sci",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.39795v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.39795v1"
+      }
+    ],
+    "score": 61,
+    "infographic": {
+      "key_insight": "Atomic stacking controls site-selective carbon vibrations and electronic gaps in Janus pnictide monolayers, while biaxial tension can reverse which stacking has the larger gap.",
+      "engineering_relevance": "Stacking and strain offer potential tuning knobs for electronic properties, with vibrational and tunnelling spectroscopy proposed to distinguish the structures.",
+      "method": [
+        "First-principles comparison of two stackings across ten Janus carbon pnictides and their Si, Ge, Sn and Pb analogues.",
+        "Harmonic and self-consistent phonon calculations to resolve vibrational modes and temperature effects.",
+        "Machine-learning molecular dynamics for C₂NP and Pb₂SbBi."
+      ],
+      "evidence_signal": "Predicted gap-order reversals occur at 4–5% biaxial tension in C₂PSb and 5–6% in Si₂PSb, with both stackings remaining gapped.",
+      "watch_item": "The findings are computational; 20 ps MLMD trajectories do not establish long-term stability or experimental feasibility under strain.",
+      "hashtags": [
+        "#AIMaterials",
+        "#JanusMonolayers",
+        "#StackingEngineering",
+        "#StrainEngineering",
+        "#Phonons"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-23-arxiv-stacking_dependent_vibrations_and_strain_driven_band_gap_crossovers_in_janus_carbon_pnicti",
+      "paper_title": "Stacking-dependent vibrations and strain-driven band-gap crossovers in Janus carbon pnictide monolayers",
+      "paper_date": "2026-12-23",
+      "paper_category": "Microstructure",
+      "generated_at": "2026-12-26T16:46:27",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-21-arxiv-agentic_nanoindentation",
+    "arxiv_id": "2612.35516v1",
+    "date": "2026-12-21",
+    "title": "Agentic Nanoindentation",
+    "authors": "Vivek Chawla, Prasad Iyer, Yang Ho, Ryan R. Wixom, Brad L. Boyce",
+    "abstract": "Large language model (LLM) agents now operate laboratory instruments, extending self-driving laboratories from closed-loop Bayesian optimization toward hypothesis-driven autonomous experimentation. We apply this capability to nanoindentation, where material hardness and modulus can be extracted by Oliver-Pharr analysis from every load-displacement curve, even when pile-up, thermal drift, indentation size effects, or spatial heterogeneity confound interpretation. We develop an agentic nanoindenter in which an LLM agent plans, executes, and analyzes campaigns on a Bruker TI 990 through the open-source Atlas harness. We evaluate four open-weight and proprietary LLMs on seven emulator-based benchmarks, including negative controls. Enabling reasoning increases correct answers for every model, primarily by changing the measurement strategy (35 of 44 gains). With reasoning, the open-weight GLM-5.2 answers 43 of 51 criteria correctly, against 38 for the proprietary GPT-5.2. Among the errors, GPT-5.2 most often accepts the user's suggested premise, Gemma-4-31B-it commits to the simplest interpretation, and Inkling-Small rarely commits to any. Most agents size their experimental plan based on default heuristics, leaving some trends undetected. A scripted uncertainty estimate reduces wrong claims in a thermal-drift benchmark at no added cost, whereas an LLM critic improves outcomes less and takes up to 2.7 times longer. In a real-world deployment on aluminum, the agent confirms the existence of a pile-up artifact by in situ imaging, applies a literature-based correction with its own code, and flags the inconsistencies that remain. With an expert in the loop, LLM-driven nanoindentation is practical today, and progress toward full autonomy can be measured with these benchmarks.",
+    "category": "Materials Discovery",
+    "source": "arXiv",
+    "published": "2026-12-21T18:59:20Z",
+    "updated": "2026-12-21T18:59:20Z",
+    "primary_category": "cond-mat.mtrl-sci",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.35516v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.35516v1"
+      }
+    ],
+    "score": 61,
+    "infographic": {
+      "key_insight": "Reasoning-enabled LLM agents can improve nanoindentation experiments mainly by choosing better measurement strategies, making expert-supervised autonomy practical today.",
+      "engineering_relevance": "Agentic nanoindentation can automate instrument operation and artifact-aware analysis to support materials characterization.",
+      "method": [
+        "Plan, execute, and analyze Bruker TI 990 experiments through the open-source Atlas harness.",
+        "Evaluate four LLMs on seven emulator-based benchmarks, including negative controls.",
+        "Validate aluminum pile-up with in situ imaging and apply a literature-based correction."
+      ],
+      "evidence_signal": "With reasoning enabled, GLM-5.2 met 43 of 51 criteria versus GPT-5.2's 38; changes in measurement strategy accounted for 35 of 44 gains across models.",
+      "watch_item": "Default experimental-planning heuristics can miss trends, and interpretation errors still require expert oversight.",
+      "hashtags": [
+        "#AgenticAI",
+        "#Nanoindentation",
+        "#MaterialsScience",
+        "#SelfDrivingLabs",
+        "#AutonomousExperimentation"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-21-arxiv-agentic_nanoindentation",
+      "paper_title": "Agentic Nanoindentation",
+      "paper_date": "2026-12-21",
+      "paper_category": "Materials Discovery",
+      "generated_at": "2026-12-26T16:46:29",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-21-arxiv-atomistic_origins_of_band_gap_evolution_in_gesn_alloys_from_many_body_calculations",
+    "arxiv_id": "2612.35400v1",
+    "date": "2026-12-21",
+    "title": "Atomistic Origins of Band-Gap Evolution in GeSn Alloys from Many-Body Calculations",
+    "authors": "Adway Gupta, Cody Milne, Arunima K. Singh",
+    "abstract": "Germanium-tin (GeSn) alloys have emerged as a compelling group IV material system for Si-compatible optoelectronic applications, owing to their tunable direct band gap and compatibility with existing complementary metal-oxide-semiconductor (CMOS) platforms. However, standard ground-state density functional theory (DFT) methods fail to correctly describe the electronic structure, necessitating the use of more computationally demanding approaches. Moreover, a rigorous determination of the electronic structure requires that the underlying atomic structures be accurately resolved at the outset, since errors in geometry and atomic configuration propagate directly into band structure predictions. In this work, we present a systematic first-principles investigation of the structural and electronic properties of GeSn alloys across the full composition range. The cluster expansion methodology was employed to generate approximately 200 symmetry-distinct GeSn structures from which 17 ground-state configurations were identified. Their electronic structures were computed using many-body perturbation theory, GW method, with careful benchmarking of pseudopotentials against the experimental band structures and lattice constants of elemental Ge and Sn. The optimized computational scheme correctly reproduces the indirect-to-direct band gap transition at low Sn concentrations and provides quantitative band gap values spanning the full composition range. Notably, our calculations offer a structural rationalization of the recently reported finite band gap observed in GeSn alloys at an elevated Sn fraction of 33%, attributing this behavior to the relative distribution of Ge and Sn atoms within the alloy. Our results provide atomistically resolved insight into the electronic structure of GeSn alloys and contribute towards closing the discrepancy between theoretical and experimental results.",
+    "category": "Crystal and Structure",
+    "source": "arXiv",
+    "published": "2026-12-21T18:17:15Z",
+    "updated": "2026-12-21T18:17:15Z",
+    "primary_category": "cond-mat.mtrl-sci",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "physics.comp-ph"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.35400v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.35400v1"
+      }
+    ],
+    "score": 61,
+    "infographic": {
+      "key_insight": "GeSn band-gap evolution depends on atomic arrangement as well as composition, with Ge/Sn distributions helping explain a finite gap at 33% Sn.",
+      "engineering_relevance": "Atomistically resolved band-gap predictions can guide GeSn alloy design for Si-compatible optoelectronics.",
+      "method": [
+        "Generate approximately 200 symmetry-distinct structures using cluster expansion.",
+        "Identify 17 ground-state configurations and compute electronic structures using many-body GW calculations.",
+        "Benchmark pseudopotentials against experimental band structures and lattice constants of elemental Ge and Sn."
+      ],
+      "evidence_signal": "The optimized calculations reproduce the low-Sn indirect-to-direct gap transition and report quantitative band gaps across the full composition range.",
+      "watch_item": "Predictions require accurately resolved atomic configurations and computationally demanding GW calculations.",
+      "hashtags": [
+        "#GeSn",
+        "#MaterialsScience",
+        "#ManyBodyGW",
+        "#BandGapEngineering",
+        "#Optoelectronics"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-21-arxiv-atomistic_origins_of_band_gap_evolution_in_gesn_alloys_from_many_body_calculations",
+      "paper_title": "Atomistic Origins of Band-Gap Evolution in GeSn Alloys from Many-Body Calculations",
+      "paper_date": "2026-12-21",
+      "paper_category": "Crystal and Structure",
+      "generated_at": "2026-12-26T16:46:30",
       "generator": "openai"
     }
   }
