@@ -1,6 +1,6 @@
 # AI materials science Progress Public Resources
 
-Generated: 2026-12-26
+Generated: 2026-12-27
 Public site: https://dutoaa.github.io/ai-in-material-science-progress/
 
 ## 1. Magnetic structure prediction with E(3)-equivariant graph neural networks
@@ -107,15 +107,7 @@ Public site: https://dutoaa.github.io/ai-in-material-science-progress/
 - PDF: https://arxiv.org/pdf/2612.38088v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-23-arxiv-phase_diagram_construction_using_universal_machine_learning_interatomic_potentials_infographic.json
 
-## 14. Fast Machine Learning for Science: A Community Vision
-
-- Date: 2026-12-22
-- Category: Crystal and Structure
-- arXiv: https://arxiv.org/abs/2612.37467v3
-- PDF: https://arxiv.org/pdf/2612.37467v3
-- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-22-arxiv-fast_machine_learning_for_science_a_community_vision_infographic.json
-
-## 15. Surface Doping Driven Electronic Modulation and Charge Transfer in P3HT/Biphenylene Hybrid Heterostructures
+## 14. Surface Doping Driven Electronic Modulation and Charge Transfer in P3HT/Biphenylene Hybrid Heterostructures
 
 - Date: 2026-12-24
 - Category: Crystal and Structure
@@ -123,7 +115,7 @@ Public site: https://dutoaa.github.io/ai-in-material-science-progress/
 - PDF: https://arxiv.org/pdf/2612.40237v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-24-arxiv-surface_doping_driven_electronic_modulation_and_charge_transfer_in_p3ht_biphenylene_hybrid_infographic.json
 
-## 16. Model-Free Stability Rules in Intermetallics from Simple Geometrical Packing
+## 15. Model-Free Stability Rules in Intermetallics from Simple Geometrical Packing
 
 - Date: 2026-12-22
 - Category: Materials Discovery
@@ -131,7 +123,7 @@ Public site: https://dutoaa.github.io/ai-in-material-science-progress/
 - PDF: https://arxiv.org/pdf/2612.37287v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-22-arxiv-model_free_stability_rules_in_intermetallics_from_simple_geometrical_packing_infographic.json
 
-## 17. Lattice-preserving polarization rotation in $β''$-In$_2$Se$_3$ under electric field and interlayer sliding
+## 16. Lattice-preserving polarization rotation in $β''$-In$_2$Se$_3$ under electric field and interlayer sliding
 
 - Date: 2026-12-24
 - Category: Crystal and Structure
@@ -139,7 +131,7 @@ Public site: https://dutoaa.github.io/ai-in-material-science-progress/
 - PDF: https://arxiv.org/pdf/2612.41092v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-24-arxiv-lattice_preserving_polarization_rotation_in_in_2_se_3_under_electric_field_and_interlayer_infographic.json
 
-## 18. Stacking-dependent vibrations and strain-driven band-gap crossovers in Janus carbon pnictide monolayers
+## 17. Stacking-dependent vibrations and strain-driven band-gap crossovers in Janus carbon pnictide monolayers
 
 - Date: 2026-12-23
 - Category: Microstructure
@@ -147,7 +139,7 @@ Public site: https://dutoaa.github.io/ai-in-material-science-progress/
 - PDF: https://arxiv.org/pdf/2612.39795v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-23-arxiv-stacking_dependent_vibrations_and_strain_driven_band_gap_crossovers_in_janus_carbon_pnicti_infographic.json
 
-## 19. Agentic Nanoindentation
+## 18. Agentic Nanoindentation
 
 - Date: 2026-12-21
 - Category: Materials Discovery
@@ -155,10 +147,18 @@ Public site: https://dutoaa.github.io/ai-in-material-science-progress/
 - PDF: https://arxiv.org/pdf/2612.35516v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-21-arxiv-agentic_nanoindentation_infographic.json
 
-## 20. Atomistic Origins of Band-Gap Evolution in GeSn Alloys from Many-Body Calculations
+## 19. Atomistic Origins of Band-Gap Evolution in GeSn Alloys from Many-Body Calculations
 
 - Date: 2026-12-21
 - Category: Crystal and Structure
 - arXiv: https://arxiv.org/abs/2612.35400v1
 - PDF: https://arxiv.org/pdf/2612.35400v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-21-arxiv-atomistic_origins_of_band_gap_evolution_in_gesn_alloys_from_many_body_calculations_infographic.json
+
+## 20. Fast Machine Learning for Science: A Community Vision
+
+- Date: 2026-12-22
+- Category: Crystal and Structure
+- arXiv: https://arxiv.org/abs/2612.37467v3
+- PDF: https://arxiv.org/pdf/2612.37467v3
+- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-22-arxiv-fast_machine_learning_for_science_a_community_vision_infographic.json
