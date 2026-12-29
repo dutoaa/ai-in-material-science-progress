@@ -1,9 +1,81 @@
 # AI materials science Progress Public Resources
 
-Generated: 2026-12-28
+Generated: 2026-12-29
 Public site: https://dutoaa.github.io/ai-in-material-science-progress/
 
-## 1. Magnetic structure prediction with E(3)-equivariant graph neural networks
+## 1. ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation
+
+- Date: 2026-12-28
+- Category: Crystal and Structure
+- arXiv: https://arxiv.org/abs/2612.44685v1
+- PDF: https://arxiv.org/pdf/2612.44685v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-28-arxiv-shiftmind_dual_system_reinforcement_learning_for_nmr_structure_elucidation_infographic.json
+
+## 2. Foundation-model knowledge distillation for high-throughput molecular dynamics across materials and interfaces
+
+- Date: 2026-12-28
+- Category: Materials Discovery
+- arXiv: https://arxiv.org/abs/2612.44716v1
+- PDF: https://arxiv.org/pdf/2612.44716v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-28-arxiv-foundation_model_knowledge_distillation_for_high_throughput_molecular_dynamics_across_mate_infographic.json
+
+## 3. Vibe-LCAO-DFT: Fast GPU hybrid DFT for metal-containing devices at thousand-atom scale, written by an AI agent
+
+- Date: 2026-12-28
+- Category: Microstructure
+- arXiv: https://arxiv.org/abs/2612.44744v1
+- PDF: https://arxiv.org/pdf/2612.44744v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-28-arxiv-vibe_lcao_dft_fast_gpu_hybrid_dft_for_metal_containing_devices_at_thousand_atom_scale_writ_infographic.json
+
+## 4. A Unified Multi-Material Structure-to-Property Framework: An Adaptive and Transferable Machine Learning Approach
+
+- Date: 2026-12-28
+- Category: Property Prediction
+- arXiv: https://arxiv.org/abs/2612.44679v1
+- PDF: https://arxiv.org/pdf/2612.44679v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-28-arxiv-a_unified_multi_material_structure_to_property_framework_an_adaptive_and_transferable_mach_infographic.json
+
+## 5. Escaping Exploitation by Enforcing Exploration in LLM Agents for Materials Discovery
+
+- Date: 2026-12-27
+- Category: Materials Discovery
+- arXiv: https://arxiv.org/abs/2612.43635v1
+- PDF: https://arxiv.org/pdf/2612.43635v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-27-arxiv-escaping_exploitation_by_enforcing_exploration_in_llm_agents_for_materials_discovery_infographic.json
+
+## 6. Flow-Driven Multi-Property Optimization with Preference-Conditioned Hypernetworks for Novel Crystal Material Discovery
+
+- Date: 2026-12-25
+- Category: Materials Discovery
+- arXiv: https://arxiv.org/abs/2612.41922v1
+- PDF: https://arxiv.org/pdf/2612.41922v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-25-arxiv-flow_driven_multi_property_optimization_with_preference_conditioned_hypernetworks_for_nove_infographic.json
+
+## 7. Parent grain reconstruction by energy minimisation
+
+- Date: 2026-12-27
+- Category: Microstructure
+- arXiv: https://arxiv.org/abs/2612.43864v1
+- PDF: https://arxiv.org/pdf/2612.43864v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-27-arxiv-parent_grain_reconstruction_by_energy_minimisation_infographic.json
+
+## 8. Finite-field molecular dynamics with machine-learning force fields: atomic-scale insights into the electric-field response of ferroelectrics and other dielectrics
+
+- Date: 2026-12-27
+- Category: Crystal and Structure
+- arXiv: https://arxiv.org/abs/2612.43172v1
+- PDF: https://arxiv.org/pdf/2612.43172v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-27-arxiv-finite_field_molecular_dynamics_with_machine_learning_force_fields_atomic_scale_insights_i_infographic.json
+
+## 9. QuantitativeFinance-Bench: Benchmarking AI Agents on Real-World Quantitative Finance Tasks
+
+- Date: 2026-12-28
+- Category: Crystal and Structure
+- arXiv: https://arxiv.org/abs/2612.44333v1
+- PDF: https://arxiv.org/pdf/2612.44333v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-28-arxiv-quantitativefinance_bench_benchmarking_ai_agents_on_real_world_quantitative_finance_tasks_infographic.json
+
+## 10. Magnetic structure prediction with E(3)-equivariant graph neural networks
 
 - Date: 2026-12-23
 - Category: Crystal and Structure
@@ -11,7 +83,47 @@ Public site: https://dutoaa.github.io/ai-in-material-science-progress/
 - PDF: https://arxiv.org/pdf/2612.38605v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-23-arxiv-magnetic_structure_prediction_with_e_3_equivariant_graph_neural_networks_infographic.json
 
-## 2. DAIMON: label-free transfer learning for interatomic potentials and electronic couplings across chemical spaces
+## 11. Energy-conditioned generation of Pt surface structures with a crystal diffusion model
+
+- Date: 2026-12-27
+- Category: Materials Discovery
+- arXiv: https://arxiv.org/abs/2612.43823v1
+- PDF: https://arxiv.org/pdf/2612.43823v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-27-arxiv-energy_conditioned_generation_of_pt_surface_structures_with_a_crystal_diffusion_model_infographic.json
+
+## 12. SALMONpy: A modular platform for light-matter simulations and AI-assisted research
+
+- Date: 2026-12-28
+- Category: Crystal and Structure
+- arXiv: https://arxiv.org/abs/2612.44449v1
+- PDF: https://arxiv.org/pdf/2612.44449v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-28-arxiv-salmonpy_a_modular_platform_for_light_matter_simulations_and_ai_assisted_research_infographic.json
+
+## 13. Crystal Topology as a Prior for Generative Materials Design
+
+- Date: 2026-12-27
+- Category: Materials Discovery
+- arXiv: https://arxiv.org/abs/2612.43229v1
+- PDF: https://arxiv.org/pdf/2612.43229v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-27-arxiv-crystal_topology_as_a_prior_for_generative_materials_design_infographic.json
+
+## 14. Inverse Identification of the Deborah Number in Non-Isothermal Rolie-Poly Melt Spinning Using Physics-informed neural networks
+
+- Date: 2026-12-28
+- Category: Polymers and Composites
+- arXiv: https://arxiv.org/abs/2612.45200v1
+- PDF: https://arxiv.org/pdf/2612.45200v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-28-arxiv-inverse_identification_of_the_deborah_number_in_non_isothermal_rolie_poly_melt_spinning_us_infographic.json
+
+## 15. Equilibrium conformations of ring-type polymers in dilute solutions
+
+- Date: 2026-12-28
+- Category: Polymers and Composites
+- arXiv: https://arxiv.org/abs/2612.44247v1
+- PDF: https://arxiv.org/pdf/2612.44247v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-28-arxiv-equilibrium_conformations_of_ring_type_polymers_in_dilute_solutions_infographic.json
+
+## 16. DAIMON: label-free transfer learning for interatomic potentials and electronic couplings across chemical spaces
 
 - Date: 2026-12-24
 - Category: Property Prediction
@@ -19,146 +131,34 @@ Public site: https://dutoaa.github.io/ai-in-material-science-progress/
 - PDF: https://arxiv.org/pdf/2612.41086v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-24-arxiv-daimon_label_free_transfer_learning_for_interatomic_potentials_and_electronic_couplings_ac_infographic.json
 
-## 3. Development of Ab-initio Bond-Order Force Field for Molecular Dynamics Simulations of Antimonene Polymorphs Using Reinforcement Learning
+## 17. Calibrated uncertainty for the discovery of superionic solid electrolytes: a regime-routed cascade on a multimodal pretrained model
 
-- Date: 2026-12-23
-- Category: Crystal and Structure
-- arXiv: https://arxiv.org/abs/2612.38284v1
-- PDF: https://arxiv.org/pdf/2612.38284v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-23-arxiv-development_of_ab_initio_bond_order_force_field_for_molecular_dynamics_simulations_of_anti_infographic.json
-
-## 4. Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations
-
-- Date: 2026-12-24
-- Category: Crystal and Structure
-- arXiv: https://arxiv.org/abs/2612.41232v1
-- PDF: https://arxiv.org/pdf/2612.41232v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-24-arxiv-discovery_of_novel_second_order_nonlinear_optical_materials_via_ensemble_graph_neural_netw_infographic.json
-
-## 5. Spectra-Expert: A Literature-Derived Structured FTIR Knowledge Base for Materials Science Built with Large Language Models
-
-- Date: 2026-12-24
-- Category: Crystal and Structure
-- arXiv: https://arxiv.org/abs/2612.41290v1
-- PDF: https://arxiv.org/pdf/2612.41290v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-24-arxiv-spectra_expert_a_literature_derived_structured_ftir_knowledge_base_for_materials_science_b_infographic.json
-
-## 6. Diversity-Aware Genetic Sampling with Machine Learned Interatomic Potential Aided Generative Low-Energy Structure Search of Chemically Disordered Alloy
-
-- Date: 2026-12-24
-- Category: Crystal and Structure
-- arXiv: https://arxiv.org/abs/2612.40392v1
-- PDF: https://arxiv.org/pdf/2612.40392v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-24-arxiv-diversity_aware_genetic_sampling_with_machine_learned_interatomic_potential_aided_generati_infographic.json
-
-## 7. Revisiting special quasirandom structures and small sets of ordered structures
-
-- Date: 2026-12-22
-- Category: Crystal and Structure
-- arXiv: https://arxiv.org/abs/2612.37977v1
-- PDF: https://arxiv.org/pdf/2612.37977v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-22-arxiv-revisiting_special_quasirandom_structures_and_small_sets_of_ordered_structures_infographic.json
-
-## 8. DiffraCSP: Asynchronous Dual-Stream Flows for Crystal Generation and Diffraction Inversion
-
-- Date: 2026-12-24
-- Category: Crystal and Structure
-- arXiv: https://arxiv.org/abs/2612.41067v1
-- PDF: https://arxiv.org/pdf/2612.41067v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-24-arxiv-diffracsp_asynchronous_dual_stream_flows_for_crystal_generation_and_diffraction_inversion_infographic.json
-
-## 9. How Can Existing Lab Instruments Become Self-Driving? A First Look at KVM-Based Computer-Use Agents
-
-- Date: 2026-12-24
+- Date: 2026-12-28
 - Category: Materials Discovery
-- arXiv: https://arxiv.org/abs/2612.40874v1
-- PDF: https://arxiv.org/pdf/2612.40874v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-24-arxiv-how_can_existing_lab_instruments_become_self_driving_a_first_look_at_kvm_based_computer_us_infographic.json
+- arXiv: https://arxiv.org/abs/2612.44665v1
+- PDF: https://arxiv.org/pdf/2612.44665v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-28-arxiv-calibrated_uncertainty_for_the_discovery_of_superionic_solid_electrolytes_a_regime_routed_infographic.json
 
-## 10. When does the density functional matter for the microstructure? Si diffusion in Al from first principles, propagated through a phase-field model of Si precipitation
+## 18. I2DM: A Monte Carlo framework for ion irradiation on two-dimensional materials
 
-- Date: 2026-12-23
+- Date: 2026-12-28
+- Category: Crystal and Structure
+- arXiv: https://arxiv.org/abs/2612.44573v1
+- PDF: https://arxiv.org/pdf/2612.44573v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-28-arxiv-i2dm_a_monte_carlo_framework_for_ion_irradiation_on_two_dimensional_materials_infographic.json
+
+## 19. Giant Piezo-Shear in Layered Ferroelectric In2Se3 and driven electronic instabilities
+
+- Date: 2026-12-28
 - Category: Microstructure
-- arXiv: https://arxiv.org/abs/2612.39074v1
-- PDF: https://arxiv.org/pdf/2612.39074v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-23-arxiv-when_does_the_density_functional_matter_for_the_microstructure_si_diffusion_in_al_from_fir_infographic.json
+- arXiv: https://arxiv.org/abs/2612.44433v1
+- PDF: https://arxiv.org/pdf/2612.44433v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-28-arxiv-giant_piezo_shear_in_layered_ferroelectric_in2se3_and_driven_electronic_instabilities_infographic.json
 
-## 11. CatPaw: an agentic system for computational catalysis through graph engineering
+## 20. Inverse scaling of shear band width with yield stress in metallic glass composites
 
-- Date: 2026-12-22
-- Category: Materials Discovery
-- arXiv: https://arxiv.org/abs/2612.37106v1
-- PDF: https://arxiv.org/pdf/2612.37106v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-22-arxiv-catpaw_an_agentic_system_for_computational_catalysis_through_graph_engineering_infographic.json
-
-## 12. Phase Diagram Construction Using Universal Machine Learning Interatomic Potentials
-
-- Date: 2026-12-23
+- Date: 2026-12-28
 - Category: Microstructure
-- arXiv: https://arxiv.org/abs/2612.38088v1
-- PDF: https://arxiv.org/pdf/2612.38088v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-23-arxiv-phase_diagram_construction_using_universal_machine_learning_interatomic_potentials_infographic.json
-
-## 13. Surface Doping Driven Electronic Modulation and Charge Transfer in P3HT/Biphenylene Hybrid Heterostructures
-
-- Date: 2026-12-24
-- Category: Crystal and Structure
-- arXiv: https://arxiv.org/abs/2612.40237v1
-- PDF: https://arxiv.org/pdf/2612.40237v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-24-arxiv-surface_doping_driven_electronic_modulation_and_charge_transfer_in_p3ht_biphenylene_hybrid_infographic.json
-
-## 14. Model-Free Stability Rules in Intermetallics from Simple Geometrical Packing
-
-- Date: 2026-12-22
-- Category: Materials Discovery
-- arXiv: https://arxiv.org/abs/2612.37287v1
-- PDF: https://arxiv.org/pdf/2612.37287v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-22-arxiv-model_free_stability_rules_in_intermetallics_from_simple_geometrical_packing_infographic.json
-
-## 15. Lattice-preserving polarization rotation in $β''$-In$_2$Se$_3$ under electric field and interlayer sliding
-
-- Date: 2026-12-24
-- Category: Crystal and Structure
-- arXiv: https://arxiv.org/abs/2612.41092v1
-- PDF: https://arxiv.org/pdf/2612.41092v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-24-arxiv-lattice_preserving_polarization_rotation_in_in_2_se_3_under_electric_field_and_interlayer_infographic.json
-
-## 16. Design of microstructure families with targeted homogenized properties from few-shot low-rank adaptation of pretrained foundation models
-
-- Date: 2026-12-23
-- Category: Microstructure
-- arXiv: https://arxiv.org/abs/2612.39738v1
-- PDF: https://arxiv.org/pdf/2612.39738v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-23-arxiv-design_of_microstructure_families_with_targeted_homogenized_properties_from_few_shot_low_r_infographic.json
-
-## 17. Fast Machine Learning for Science: A Community Vision
-
-- Date: 2026-12-22
-- Category: Crystal and Structure
-- arXiv: https://arxiv.org/abs/2612.37467v3
-- PDF: https://arxiv.org/pdf/2612.37467v3
-- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-22-arxiv-fast_machine_learning_for_science_a_community_vision_infographic.json
-
-## 18. From Structural Stabilization to Phase Transformation: the Role of Antiphase Boundaries in gamma-Ga2O3
-
-- Date: 2026-12-23
-- Category: Crystal and Structure
-- arXiv: https://arxiv.org/abs/2612.38883v1
-- PDF: https://arxiv.org/pdf/2612.38883v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-23-arxiv-from_structural_stabilization_to_phase_transformation_the_role_of_antiphase_boundaries_in_infographic.json
-
-## 19. Oxygen and hydrogen interactions at native vacancy complexes in TiN and CrN: a first-principles study
-
-- Date: 2026-12-23
-- Category: AI materials science
-- arXiv: https://arxiv.org/abs/2612.38074v1
-- PDF: https://arxiv.org/pdf/2612.38074v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-23-arxiv-oxygen_and_hydrogen_interactions_at_native_vacancy_complexes_in_tin_and_crn_a_first_princi_infographic.json
-
-## 20. invheat: An Open-Source Python Package for Direct and Inverse Problems in Classical and Fractional Heat Equations
-
-- Date: 2026-12-24
-- Category: Polymers and Composites
-- arXiv: https://arxiv.org/abs/2612.41076v1
-- PDF: https://arxiv.org/pdf/2612.41076v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-24-arxiv-invheat_an_open_source_python_package_for_direct_and_inverse_problems_in_classical_and_fra_infographic.json
+- arXiv: https://arxiv.org/abs/2612.43738v1
+- PDF: https://arxiv.org/pdf/2612.43738v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-material-science-progress/infographics/2026-12-28-arxiv-inverse_scaling_of_shear_band_width_with_yield_stress_in_metallic_glass_composites_infographic.json
