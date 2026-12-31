@@ -1,0 +1,1074 @@
+[
+  {
+    "id": "2026-12-29-arxiv-how_training_labels_and_physical_descriptors_shape_predictions_of_superconducting_transiti",
+    "arxiv_id": "2612.47067v1",
+    "date": "2026-12-29",
+    "title": "How Training Labels and Physical Descriptors Shape Predictions of Superconducting Transition Temperatures",
+    "authors": "Akilan Ramasamy, Leonardo Matone, Jorge Vega Bazantes, Huibo Cao, Daniel B. Straus, Aron Culotta",
+    "abstract": "Predicting the superconducting transition temperature Tc with machine learning is a central topic in condensed-matter physics and materials science. Two limitations are the reliability of experimental training labels and how materials are represented. We audit a widely used SuperCon-derived dataset, where Tc = 0 can mean either that no transition was observed down to the experimental limit or that no Tc was reported. We resolve 3,236 of 3,966 such entries. In cross-validation grouped by chemical system on the same 7,935 verified compounds, label curation lowers mean squared logarithmic error by about a third across three feature sets and five models, including three graph neural networks. We also develop 51 physics-informed magnetic, electronic, and structural (PIMES) features encoding carrier doping relative to the undoped parent, active-site geometry, magnetic impurities, local magnetism, and the density of states at the Fermi level. We estimate the latter from available Materials Project data for the parent without new first-principles calculations. With curated labels, composition plus PIMES gives the lowest error among the three XGBoost representations at every training size tested. Adding PIMES lowers mean test error by 1.4-8.5% across two tree ensembles and three graph neural networks, including pretrained models. These results demonstrate the importance of reliable experimental labels and compact physics-informed descriptors for predicting Tc",
+    "category": "Property Prediction",
+    "source": "arXiv",
+    "published": "2026-12-29T18:00:14Z",
+    "updated": "2026-12-29T18:00:14Z",
+    "primary_category": "cond-mat.supr-con",
+    "categories": [
+      "cond-mat.supr-con",
+      "cond-mat.mtrl-sci"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.47067v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.47067v1"
+      }
+    ],
+    "score": 80,
+    "infographic": {
+      "key_insight": "Reliable experimental labels and compact physics-informed descriptors improve machine-learning predictions of superconducting transition temperatures.",
+      "engineering_relevance": "Materials-screening pipelines can improve predictive accuracy by auditing ambiguous zero-temperature labels and adding physically meaningful descriptors.",
+      "method": [
+        "Audit SuperCon-derived entries to distinguish unobserved transitions from unreported transition temperatures.",
+        "Construct 51 physics-informed magnetic, electronic, and structural (PIMES) features, using available parent-material data without new first-principles calculations.",
+        "Compare feature sets and models using cross-validation grouped by chemical system."
+      ],
+      "evidence_signal": "The audit resolved 3,236 of 3,966 ambiguous entries; evaluation on the same 7,935 verified compounds found roughly one-third lower mean squared logarithmic error after label curation, while adding PIMES lowered mean test error by 1.4–8.5% across five models.",
+      "watch_item": "Parent-material identification and available Materials Project data may limit descriptor coverage or fidelity for candidate compounds.",
+      "hashtags": [
+        "#MaterialsInformatics",
+        "#Superconductivity",
+        "#PhysicsInformedML",
+        "#DataCuration",
+        "#PropertyPrediction"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-29-arxiv-how_training_labels_and_physical_descriptors_shape_predictions_of_superconducting_transiti",
+      "paper_title": "How Training Labels and Physical Descriptors Shape Predictions of Superconducting Transition Temperatures",
+      "paper_date": "2026-12-29",
+      "paper_category": "Property Prediction",
+      "generated_at": "2026-12-30T18:15:57",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-29-arxiv-fast_algebraic_uniform_design_and_data_driven_inverse_response_double_sampling_for_tetrape",
+    "arxiv_id": "2612.45901v1",
+    "date": "2026-12-29",
+    "title": "Fast Algebraic Uniform Design and Data-Driven Inverse-Response Double Sampling for Tetrapeptide and Pentapeptide Property Prediction",
+    "authors": "Haojin Zhou, Jiaqi Wang",
+    "abstract": "Motivation: Peptides hold broad promise in drug discovery and materials science, yet predicting their physicochemical properties across vast sequence libraries remains a grand challenge. Viewing all peptides collectively as a physicochemical space embedded in a topological geometric space, we aim to comprehend its global structure and best utilize otherwise isolated observations. Building on Uniform Experimental Design (UD)-embedded machine learning (Yan et al., 2025; Zhu et al., 2026), we audit and refine the one-shot UD pipeline (UD-AI-Peptide), identifying three scaling bottlenecks: input-space UD under-represents rare response tails (e.g., AP > 2.3 at 0.45% of pentapeptides); GenUD scales as O(n^2 s) and can emit duplicate sequences (up to 766 at n=16,000); and the reference Transformer has implementation issues that limit tail extrapolation. Results: (i) Sub-50 ms, duplicate-free constructors (Fast-Algebraic-OA, Fast-GGLP-CF, Fast-O(1)-DD-CE) yield lower DD than GenUD at s=4, n=16,000, and construct exact Strength-3 OA(n, 5, 20, 3) designs at s = 5 in <26 ms. (ii) We prove asymptotic weighted-MSE optimality of a D1-inclusive warped-quantile double-sampling design, which matches one-shot GenUD-3000 on tetrapeptide AP with 33% fewer simulations, cuts pI-cliff RMSE by 61-73%, and on 3.2 million pentapeptides lowers tail RMSE by 30.6% (n=3,200) and 41.4% (n=4,800). (iii) Power-law learning curves show that 0.99% of tetrapeptides (n=1,590) and 0.094% of pentapeptides (n=3,021) suffice for AP MSE <= 0.0049 and 0.0040, respectively. (iv) Full-universe clustering reveals an exploration-prediction duality: one-shot UD recovers cluster shares (ARI=0.960-0.972), whereas double sampling enriches extreme clusters (1.4-2.25).",
+    "category": "Property Prediction",
+    "source": "arXiv",
+    "published": "2026-12-29T04:16:43Z",
+    "updated": "2026-12-29T04:16:43Z",
+    "primary_category": "cs.LG",
+    "categories": [
+      "cs.LG",
+      "q-bio.QM",
+      "stat.AP",
+      "stat.ME"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.45901v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.45901v1"
+      }
+    ],
+    "score": 80,
+    "infographic": {
+      "key_insight": "Fast algebraic uniform designs combined with response-aware double sampling improve peptide property prediction, especially for rare extremes, while reducing simulation needs.",
+      "engineering_relevance": "The approach could make computational screening of peptide drug and materials candidates more efficient without exhaustively simulating millions of sequences.",
+      "method": [
+        "Construct duplicate-free uniform designs using fast algebraic methods.",
+        "Apply D1-inclusive warped-quantile double sampling to target underrepresented response regions.",
+        "Evaluate property prediction, learning curves, and full-library cluster coverage."
+      ],
+      "evidence_signal": "Across 3.2 million pentapeptides, double sampling reduced tail RMSE by 30.6% at n=3,200 and 41.4% at n=4,800; tetrapeptide AP prediction matched the one-shot baseline with 33% fewer simulations.",
+      "watch_item": "Response-targeted sampling enriches extreme clusters rather than preserving population proportions, so sampling strategy should match screening versus global-exploration goals.",
+      "hashtags": [
+        "#AIForScience",
+        "#PeptideDesign",
+        "#MaterialsInformatics",
+        "#UniformDesign",
+        "#PropertyPrediction"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-29-arxiv-fast_algebraic_uniform_design_and_data_driven_inverse_response_double_sampling_for_tetrape",
+      "paper_title": "Fast Algebraic Uniform Design and Data-Driven Inverse-Response Double Sampling for Tetrapeptide and Pentapeptide Property Prediction",
+      "paper_date": "2026-12-29",
+      "paper_category": "Property Prediction",
+      "generated_at": "2026-12-30T18:15:59",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-28-arxiv-shiftmind_dual_system_reinforcement_learning_for_nmr_structure_elucidation",
+    "arxiv_id": "2612.44685v1",
+    "date": "2026-12-28",
+    "title": "ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation",
+    "authors": "Jiarun Liu, Yutang Ge, Xueqing Chen, Changhao Nai, Boxiao Wang, Zhaoran Feng",
+    "abstract": "A decade of research on molecular, protein and crystal structure prediction has yielded specialist models and, more recently, LLM agents, but how best to combine them in a unified training framework remains open. We introduce dual-system reinforcement learning (RL) and use it to train ShiftMind, an agent that infers molecular structures from nuclear magnetic resonance (NMR) spectra. A frozen specialist (System 1) proposes candidates, which a reasoning language model (System 2) verifies and revises using chemical knowledge acquired during pretraining. A dual reward credits correct identifications and gives a bonus for recovering the answer when every call to System 1 ranks another molecule first. From 400613 molecular records we construct 23808 bilingual question pairs, grouped by available evidence to define a curriculum for mixed RL. Alignment RL then teaches the agent to request missing evidence and explain its ranking. We also study world modeling and on-policy distillation. ShiftMind-176B combines a looped Transformer with recursive self-improvement at inference time. Built on Flash Next with 6B active backbone parameters per token, it leads both benchmarks with Top-1 accuracies of 91.41% on Spectune-524 and 90.20% on FairNMR-500 with formula (90.82% overall). On Spectune-524, its Top-1 accuracy exceeds the specialist's top-20 coverage by 4.01 percentage points. These results suggest that agents can help chemists recover overlooked structures, raising the question of whether similar gains are possible beyond NMR.",
+    "category": "Crystal and Structure",
+    "source": "arXiv",
+    "published": "2026-12-28T11:33:29Z",
+    "updated": "2026-12-28T11:33:29Z",
+    "primary_category": "cs.LG",
+    "categories": [
+      "cs.LG"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.44685v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.44685v1"
+      }
+    ],
+    "score": 79,
+    "infographic": {
+      "key_insight": "ShiftMind combines a frozen molecular specialist with an RL-trained reasoning model to identify structures from NMR spectra, including answers the specialist overlooks.",
+      "engineering_relevance": "The approach could support chemical characterization by revising candidate structures, requesting missing evidence, and explaining rankings.",
+      "method": [
+        "System 1 proposes candidates; System 2 verifies and revises them using chemical knowledge.",
+        "Dual-reward RL rewards correct identification and adds a bonus when every specialist call ranks another molecule first.",
+        "Curriculum-based mixed RL and alignment RL teach evidence requests and ranking explanations."
+      ],
+      "evidence_signal": "From 400,613 molecular records, the authors built 23,808 bilingual question pairs; ShiftMind-176B reports 91.41% Top-1 accuracy on Spectune-524 and 90.20% on FairNMR-500 with formula, exceeding specialist top-20 coverage on Spectune-524 by 4.01 percentage points.",
+      "watch_item": "The abstract does not establish generalization to noisy experimental spectra or report the inference cost of recursive self-improvement.",
+      "hashtags": [
+        "#NMR",
+        "#StructureElucidation",
+        "#ReinforcementLearning",
+        "#AIForChemistry",
+        "#ScientificAI"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-28-arxiv-shiftmind_dual_system_reinforcement_learning_for_nmr_structure_elucidation",
+      "paper_title": "ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation",
+      "paper_date": "2026-12-28",
+      "paper_category": "Crystal and Structure",
+      "generated_at": "2026-12-30T18:16:01",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-29-arxiv-accurate_and_efficient_finite_temperature_molecular_dynamics_across_materials_with_a_unive",
+    "arxiv_id": "2612.46237v1",
+    "date": "2026-12-29",
+    "title": "Accurate and efficient finite-temperature molecular dynamics across materials with a universal interatomic potential",
+    "authors": "Jing Wu, Yinan Wang, Xiaoyang Wang, Jiawei Huang, Shi Liu, Tiancheng Li",
+    "abstract": "Finite-temperature molecular dynamics requires accurate interatomic potentials and extensive sampling. Here we introduce DPA4-OpenMD, a universal machine-learning interatomic potential for such simulations. Its open training dataset, OpenMD, spans 83 elements and combines chemically diverse crystals from databases and structure searches with configurations selected from molecular dynamics trajectories of these crystals at 50--4000~K and 0--10~GPa. Although OpenMD contains only 3.1 million configurations labeled using density functional theory, 97\\% fewer than in the OMat24 training set, DPA4-OpenMD generally matches or outperforms its OMat24-trained counterpart and other universal potentials in tests of defect energetics, solid--solid phase transitions, melting points and lattice thermal conductivity. In a single-GPU benchmark, it achieves 4.3--19.5 times the estimated saturated throughput of MACE-OMat, PET-MAD and MatterSim and accommodates at least twice as many atoms. We use DPA4-OpenMD to screen scandium nitride alloys for low lattice thermal conductivity, identifying tantalum as the most effective of five proposed dopants. The fine-tuned model predicts lithium self-diffusion coefficients directly from room-temperature simulations of solid electrolytes, revealing microscopic migration pathways. The accuracy and computational efficiency of DPA4-OpenMD make it practical to predict how material properties vary with composition, temperature and pressure across diverse materials, and to identify the atomic processes that drive those changes.",
+    "category": "Crystal and Structure",
+    "source": "arXiv",
+    "published": "2026-12-29T08:59:42Z",
+    "updated": "2026-12-29T08:59:42Z",
+    "primary_category": "cond-mat.mtrl-sci",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.46237v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.46237v1"
+      }
+    ],
+    "score": 76,
+    "infographic": {
+      "key_insight": "DPA4-OpenMD combines broad finite-temperature accuracy with high computational throughput in a universal machine-learning interatomic potential.",
+      "engineering_relevance": "The model enables efficient simulations of temperature-, pressure- and composition-dependent properties for alloy screening, thermal management and solid electrolytes.",
+      "method": [
+        "Train on OpenMD: 3.1 million DFT-labeled configurations spanning 83 elements.",
+        "Combine diverse crystal structures with molecular dynamics configurations sampled at 50–4000 K and 0–10 GPa.",
+        "Evaluate materials properties, screen scandium nitride dopants and fine-tune for lithium diffusion."
+      ],
+      "evidence_signal": "With 97% fewer training configurations than OMat24, the model generally matches or exceeds comparison potentials on tested properties and achieves 4.3–19.5× their estimated saturated throughput in a single-GPU benchmark.",
+      "watch_item": "Validate accuracy for each target chemistry and operating regime; the reported room-temperature lithium diffusion results required fine-tuning.",
+      "hashtags": [
+        "#AIMaterials",
+        "#MolecularDynamics",
+        "#MachineLearningPotentials",
+        "#MaterialsEngineering",
+        "#ComputationalScience"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-29-arxiv-accurate_and_efficient_finite_temperature_molecular_dynamics_across_materials_with_a_unive",
+      "paper_title": "Accurate and efficient finite-temperature molecular dynamics across materials with a universal interatomic potential",
+      "paper_date": "2026-12-29",
+      "paper_category": "Crystal and Structure",
+      "generated_at": "2026-12-30T18:16:04",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-29-arxiv-wireless_ai_for_science_toward_a_new_paradigm_for_wireless_research",
+    "arxiv_id": "2612.46209v1",
+    "date": "2026-12-29",
+    "title": "Wireless AI for Science: Toward a New Paradigm for Wireless Research",
+    "authors": "Jie Xu, Zixiang Ren, Yuan Guo, Rui Zhang",
+    "abstract": "Artificial intelligence (AI) for science (AI4Science) has recently achieved great success in mathematics, physics, chemistry, biology, and materials science, in which large language model (LLM) agents have been progressively exploited for tasks ranging from literature search and hypothesis formulation to autonomous experimentation. These advances bring new opportunities for wireless research and motivate a new paradigm termed Wireless AI4Science, which comprises two complementary directions. The first direction is Science of Wireless Systems, in which wireless systems are the subject of scientific inquiry and LLM agents are exploited to propose hypotheses, prove theorems, and design and execute experiments in areas such as channel modeling, information theory, signal processing, and hardware design. The second direction is Science through Wireless Systems, in which wireless systems serve as instruments of scientific discovery and LLM agents exploit the distributed sensing and edge computing capabilities of wireless networks to conduct experiments in the physical world. This article introduces the basics of Wireless AI4Science and the roles of LLM agents, discusses the above two directions with representative examples, and points out open challenges for future research.",
+    "category": "Materials Discovery",
+    "source": "arXiv",
+    "published": "2026-12-29T08:42:54Z",
+    "updated": "2026-12-29T08:42:54Z",
+    "primary_category": "eess.SP",
+    "categories": [
+      "eess.SP"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.46209v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.46209v1"
+      }
+    ],
+    "score": 76,
+    "infographic": {
+      "key_insight": "Wireless AI4Science proposes using LLM agents both to investigate wireless systems and to turn wireless networks into instruments for scientific discovery.",
+      "engineering_relevance": "The framework could support wireless engineering research and distributed physical-world experimentation, rather than specifically targeting materials discovery.",
+      "method": [
+        "Use LLM agents to propose hypotheses, prove theorems, and design experiments on wireless systems.",
+        "Combine distributed wireless sensing and edge computing to conduct scientific experiments.",
+        "Explore representative applications and identify open research challenges."
+      ],
+      "evidence_signal": "The abstract describes a conceptual framework and representative examples, but reports no datasets, quantitative benchmarks, or experimental results.",
+      "watch_item": "Autonomous experimentation requires reliable validation of agent-generated hypotheses and experimental actions.",
+      "hashtags": [
+        "#WirelessAI4Science",
+        "#LLMAgents",
+        "#WirelessResearch",
+        "#DistributedSensing",
+        "#EdgeComputing"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-29-arxiv-wireless_ai_for_science_toward_a_new_paradigm_for_wireless_research",
+      "paper_title": "Wireless AI for Science: Toward a New Paradigm for Wireless Research",
+      "paper_date": "2026-12-29",
+      "paper_category": "Materials Discovery",
+      "generated_at": "2026-12-30T18:16:07",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-28-arxiv-foundation_model_knowledge_distillation_for_high_throughput_molecular_dynamics_across_mate",
+    "arxiv_id": "2612.44716v1",
+    "date": "2026-12-28",
+    "title": "Foundation-model knowledge distillation for high-throughput molecular dynamics across materials and interfaces",
+    "authors": "Feiyu Zhou, Wei Qiu, Zihan Yan, Zhiqiang Zhao, Wenwu Jiang, Denan Li",
+    "abstract": "High-throughput materials discovery has largely focused on static properties, as screening dynamical properties requires accurate interatomic potentials and extensive molecular dynamics simulations. Here we present foundation-model knowledge distillation (FMKD), which trains compact, task-specific potentials on predictions from pretrained atomistic foundation models without additional density functional theory calculations. The distilled potentials achieve peak molecular dynamics throughputs two to five orders of magnitude higher than those of the benchmarked foundation models while capturing plastic deformation, thermal transport, ionic diffusion and chemical reactions. Comparisons across teachers reveal that even high-fidelity distillation can preserve systematic biases in water diffusivity and phase transition temperatures. Using FMKD, we screen 45 metal-diamond interfaces through nonequilibrium simulations and identify a thermal conductance scaling relation combining bulk vibrational properties with interfacial shear stiffness. Thus, FMKD extends high-throughput materials discovery to properties governed by collective atomic dynamics at finite temperatures and under nonequilibrium conditions.",
+    "category": "Materials Discovery",
+    "source": "arXiv",
+    "published": "2026-12-28T11:56:42Z",
+    "updated": "2026-12-28T11:56:42Z",
+    "primary_category": "cond-mat.mtrl-sci",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "physics.comp-ph"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.44716v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.44716v1"
+      }
+    ],
+    "score": 75,
+    "infographic": {
+      "key_insight": "Foundation-model knowledge distillation turns pretrained atomistic models into compact, task-specific potentials for high-throughput molecular dynamics without additional DFT calculations.",
+      "engineering_relevance": "Faster simulations enable screening of thermal transport, ionic diffusion, plastic deformation and chemical reactions across materials and interfaces.",
+      "method": [
+        "Generate training targets from pretrained atomistic foundation models.",
+        "Distill teacher predictions into compact, task-specific interatomic potentials.",
+        "Use distilled potentials for finite-temperature and nonequilibrium molecular dynamics."
+      ],
+      "evidence_signal": "The abstract reports peak molecular dynamics throughputs 100–100,000× higher than benchmarked foundation models and screening of 45 metal–diamond interfaces, identifying a thermal conductance scaling relation.",
+      "watch_item": "High-fidelity distillation can preserve teacher biases, including errors in water diffusivity and phase transition temperatures.",
+      "hashtags": [
+        "#MaterialsDiscovery",
+        "#KnowledgeDistillation",
+        "#MolecularDynamics",
+        "#AIforScience",
+        "#ThermalTransport"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-28-arxiv-foundation_model_knowledge_distillation_for_high_throughput_molecular_dynamics_across_mate",
+      "paper_title": "Foundation-model knowledge distillation for high-throughput molecular dynamics across materials and interfaces",
+      "paper_date": "2026-12-28",
+      "paper_category": "Materials Discovery",
+      "generated_at": "2026-12-30T18:16:10",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-29-arxiv-universal_coarse_grained_models_with_equivariant_tensor_embeddings",
+    "arxiv_id": "2612.46201v1",
+    "date": "2026-12-29",
+    "title": "Universal coarse-grained models with equivariant tensor embeddings",
+    "authors": "Jingwoong Chae, Gihyeon Jeon, Sungwoo Kang",
+    "abstract": "{Graph neural networks that represent atoms as nodes can accurately describe soft matter systems, but their computational cost often imposes a trade-off between predictive accuracy and system size. Here we present EquiCG, an equivariant coarse-grained architecture for molecular systems. Each rigid or semi-rigid group of atoms, such as a molecule, a building block or a polymer fragment, is represented as a single grain. An atomistic graph neural network encodes the internal structure of each grain, and the resulting atomic features are pooled into tensor-valued grain embeddings. Message passing is then performed between grains using these tensor embeddings. We evaluate EquiCG across three tasks, including property prediction for molecular crystals, interatomic potential development for molecular liquids, polymers and amorphous and crystalline organic materials, and diffusion-model-based structure generation for metal--organic frameworks. Across all these tasks, EquiCG matches or outperforms state-of-the-art models with about 10--50 times fewer parameters.",
+    "category": "Crystal and Structure",
+    "source": "arXiv",
+    "published": "2026-12-29T08:35:23Z",
+    "updated": "2026-12-29T08:35:23Z",
+    "primary_category": "cond-mat.soft",
+    "categories": [
+      "cond-mat.soft"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.46201v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.46201v1"
+      }
+    ],
+    "score": 72,
+    "infographic": {
+      "key_insight": "EquiCG combines atom-level structural encoding with equivariant tensor embeddings to model molecular systems at the grain level.",
+      "engineering_relevance": "Representing molecular building blocks as grains offers a compact architecture for materials property prediction, potential development, and structure generation.",
+      "method": [
+        "Represent each rigid or semi-rigid atomic group as one grain.",
+        "Encode internal atomic structure with a graph neural network and pool features into tensor-valued grain embeddings.",
+        "Perform equivariant message passing between grains."
+      ],
+      "evidence_signal": "Across molecular-crystal property prediction, potentials for diverse molecular materials, and diffusion-based metal–organic framework generation, EquiCG matches or outperforms state-of-the-art models with about 10–50× fewer parameters.",
+      "watch_item": "Grain selection and the rigid or semi-rigid approximation require validation for flexible systems; fewer parameters alone do not establish runtime savings.",
+      "hashtags": [
+        "#AIMaterials",
+        "#CoarseGraining",
+        "#EquivariantLearning",
+        "#GraphNeuralNetworks",
+        "#MolecularModeling"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-29-arxiv-universal_coarse_grained_models_with_equivariant_tensor_embeddings",
+      "paper_title": "Universal coarse-grained models with equivariant tensor embeddings",
+      "paper_date": "2026-12-29",
+      "paper_category": "Crystal and Structure",
+      "generated_at": "2026-12-30T18:16:12",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-29-arxiv-methanol_to_dihydrogen_conversion_catalyzed_by_ru_2_2_bipyridine_dft_insights_into_the_ste",
+    "arxiv_id": "2612.46387v1",
+    "date": "2026-12-29",
+    "title": "Methanol to dihydrogen conversion catalyzed by [Ru(2,2'-bipyridine)]: DFT insights into the stereoelectronic flexibility of the substrate-bound complex",
+    "authors": "Jyotsna Rapolu, Roopshree Banchode, Shampa Raghunathan",
+    "abstract": "The catalytic conversion of methanol for clean hydrogen release is a promising route toward sustainable energy generation, although availability of catalysts based on tunable bidentate molecular frameworks is limited. Herein, we presented a pyridine-ligated ruthenium-based catalyst that was minimalist and facilitated the complete conversion of methanol to carbon dioxide and three equivalents of molecular hydrogen. Density functional theory was employed to identify and analyze intermediates and corresponding transition states, pointing to a metal-ligand cooperative mechanism. Furthermore, natural bond orbital analysis demonstrated that the planar-to-nonplanar distortion of the cis-bipyridyl-Ru framework upon substrate binding was originated from underlying stereoelectronic donor-acceptor interactions that activated the catalyst-substrate complex relative to the bare catalyst. This activation was further corroborated by intrinsic bond orbital analysis, which captured the continuous orbital reorganization and localized electron flow along the reaction coordinate. The activated Ru(0)-bipyridine catalyst was shown to generate molecular hydrogen directly as well as through water-mediation. H2 release from the intermediate Ru-dihydride complex was energetically demanding as it was located at the lowest-energy minimum on the reaction profile. This theoretical work showed that low-valent ruthenium center with a modular bipyridyl framework can deliver catalytic activity on par with structurally complex pincer systems, highlighting their potential as effective catalysts for hydrogen production.",
+    "category": "Energy Materials",
+    "source": "arXiv",
+    "published": "2026-12-29T11:04:55Z",
+    "updated": "2026-12-29T11:04:55Z",
+    "primary_category": "physics.chem-ph",
+    "categories": [
+      "physics.chem-ph"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.46387v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.46387v1"
+      }
+    ],
+    "score": 70,
+    "infographic": {
+      "key_insight": "DFT predicts that a minimalist Ru–bipyridine catalyst can convert methanol to CO₂ and three equivalents of H₂ through metal–ligand cooperation and substrate-induced structural flexibility.",
+      "engineering_relevance": "A modular bidentate ligand framework could offer a simpler molecular design for hydrogen production than structurally complex pincer catalysts.",
+      "method": [
+        "DFT mapping of intermediates and transition states",
+        "Natural bond orbital analysis of substrate-induced distortion",
+        "Intrinsic bond orbital tracking of electron reorganization"
+      ],
+      "evidence_signal": "Computed reaction profiles and orbital analyses support substrate-induced activation and both direct and water-mediated H₂ formation, while identifying demanding H₂ release from a low-energy Ru-dihydride intermediate.",
+      "watch_item": "The abstract reports theoretical findings rather than experimental validation; difficult H₂ release could constrain catalytic turnover.",
+      "hashtags": [
+        "#HydrogenProduction",
+        "#MethanolConversion",
+        "#RutheniumCatalysis",
+        "#DFT",
+        "#EnergyMaterials"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-29-arxiv-methanol_to_dihydrogen_conversion_catalyzed_by_ru_2_2_bipyridine_dft_insights_into_the_ste",
+      "paper_title": "Methanol to dihydrogen conversion catalyzed by [Ru(2,2'-bipyridine)]: DFT insights into the stereoelectronic flexibility of the substrate-bound complex",
+      "paper_date": "2026-12-29",
+      "paper_category": "Energy Materials",
+      "generated_at": "2026-12-30T18:16:15",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-29-arxiv-composition_statistics_convex_hull_stability_and_orbital_descriptors_for_binary_alloy_phas",
+    "arxiv_id": "2612.46080v1",
+    "date": "2026-12-29",
+    "title": "Composition statistics, convex-hull stability and orbital descriptors for binary-alloy phase behaviour: a 970-system CALPHAD-labelled benchmark",
+    "authors": "Md Faiz Akhtar, Nilesh P. Gurao, Somnath Bhowmick",
+    "abstract": "We label 970 binary systems over 69 elements with one or more of four phase-behaviour classes (isomorphous, partial, immiscible, intermetallic), extracted algorithmically from pycalphad equilibrium calculations of published CALPHAD assessments, and cross-link them to a three-source DFT database of 127,487 entries for 2,628 binaries. Under leave-one-element-out validation a 132-feature composition representation (MAGPIE) reaches macro-F1 0.790, and per-system convex-hull stability adds +0.040 (dyadic 95% CI [+0.009, +0.075]), a gain that survives missingness controls, is smaller measured against composition plus a count of experimentally reported structures (+0.009, [-0.017, +0.035], 930 systems), and is reproduced, though not always resolved, with hull features from any single database. A nine-descriptor set (COMPASS-9) built from vacuum-aligned free-atom PBE eigenvalues, Harrison tight-binding couplings with tabulated radii, size, electronegativity and periodic-group distance reaches 0.692, not resolved from a three-feature Miedema model (-0.009, dyadic [-0.067, +0.052]), and 0.098 below MAGPIE. Its orbital-energy and coupling block is jointly load-bearing on its own (-0.085) but has no resolved contribution once the hull is present (-0.015), and COMPASS adds nothing to MAGPIE plus hull (-0.004). In both representations the largest attribution falls on the periodic-group axis of the Pettifor picture (in COMPASS-9 size leads only for the partial class); within COMPASS-9 the electronegativity difference adds nothing once the group distance is present. The labels, inputs, descriptors, folds and code are available from the authors, with predictions and conformal sets for the 1315 unassessed binaries of the 68 elements with DFT data.",
+    "category": "Crystal and Structure",
+    "source": "arXiv",
+    "published": "2026-12-29T07:04:36Z",
+    "updated": "2026-12-29T07:04:36Z",
+    "primary_category": "cond-mat.mtrl-sci",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.46080v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.46080v1"
+      }
+    ],
+    "score": 68,
+    "infographic": {
+      "key_insight": "Composition statistics predict binary-alloy phase behaviour well, while DFT convex-hull stability adds predictive value and compact orbital descriptors offer no resolved benefit beyond composition plus hull features.",
+      "engineering_relevance": "These models could help prioritize unassessed alloy systems for phase-diagram studies, with composition features providing a strong baseline before adding DFT data.",
+      "method": [
+        "Algorithmically label CALPHAD equilibria with four potentially overlapping phase-behaviour classes.",
+        "Compare MAGPIE composition features, convex-hull stability and compact COMPASS-9 descriptors.",
+        "Evaluate generalization with leave-one-element-out validation and dyadic confidence intervals."
+      ],
+      "evidence_signal": "Across 970 labelled binaries spanning 69 elements, MAGPIE achieves macro-F1 0.790; adding hull stability improves it by 0.040 (95% CI: +0.009 to +0.075).",
+      "watch_item": "The hull-feature gain shrinks to an unresolved +0.009 when the baseline also includes experimentally reported structure counts, highlighting sensitivity to available structural knowledge.",
+      "hashtags": [
+        "#MaterialsInformatics",
+        "#AlloyDesign",
+        "#PhaseDiagrams",
+        "#CALPHAD",
+        "#MachineLearning"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-29-arxiv-composition_statistics_convex_hull_stability_and_orbital_descriptors_for_binary_alloy_phas",
+      "paper_title": "Composition statistics, convex-hull stability and orbital descriptors for binary-alloy phase behaviour: a 970-system CALPHAD-labelled benchmark",
+      "paper_date": "2026-12-29",
+      "paper_category": "Crystal and Structure",
+      "generated_at": "2026-12-30T18:16:18",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-28-arxiv-exploding_and_jumping_ceramics_from_the_perspective_of_wave_propagation",
+    "arxiv_id": "2612.45577v1",
+    "date": "2026-12-28",
+    "title": "Exploding and jumping ceramics from the perspective of wave propagation",
+    "authors": "Ankit Kumar, Justin Jetter, Eckhard Quandt, Richard D. James",
+    "abstract": "Thermally induced phase transformations in crystalline materials can trigger dynamic instabilities, including sudden macroscopic jumps, structural fractures, or explosive failure. These events represent a coupled intersection of phase transformation kinetics, nonlinear elastodynamic wave propagation, and fracture mechanics. In this study, we develop a one-dimensional wave propagation framework to investigate the intricate dynamics governing these coupled processes. Our primary focus is on recent observations of dramatic jumping and exploding in zirconia-based ceramic alloys during slow cooling through the martensitic phase transformation. By formulating and solving the corresponding Riemann problem, we analyze the critical roles of hysteresis and phase boundary kinetics in governing these dynamic phenomena. The insights gained from our analytical model suggest that, with appropriate experimental validation, this model has the potential to predict key characteristics such as the fracture initiation point and, in cases when the specimen suddenly jumps, the magnitude of the jump. This predictive framework is crucial for designing and optimizing experimental setups that harness abrupt actuation characteristics. These advancements offer a theoretical foundation for utilizing shape memory ceramic alloys in novel, high-speed applications such as one-time micro-actuation and rapid sensing, where controlled dynamic fracture is a desirable mechanism.",
+    "category": "Crystal and Structure",
+    "source": "arXiv",
+    "published": "2026-12-28T21:27:47Z",
+    "updated": "2026-12-28T21:27:47Z",
+    "primary_category": "cond-mat.mtrl-sci",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.45577v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.45577v1"
+      }
+    ],
+    "score": 68,
+    "infographic": {
+      "key_insight": "A one-dimensional wave model links sudden jumping and explosive fracture in transforming zirconia-based ceramics to hysteresis and phase-boundary kinetics.",
+      "engineering_relevance": "Understanding these dynamics could guide ceramic designs for one-time micro-actuation and rapid sensing that exploit abrupt motion or controlled fracture.",
+      "method": [
+        "Develop a one-dimensional framework for transformation-driven wave propagation.",
+        "Formulate and solve the associated Riemann problem.",
+        "Analyze how hysteresis and phase-boundary kinetics govern dynamic instabilities."
+      ],
+      "evidence_signal": "The abstract reports analytical modeling motivated by experimental observations, but provides no quantitative validation or prediction-error metrics.",
+      "watch_item": "Predictions of fracture initiation and jump magnitude require experimental validation before practical use.",
+      "hashtags": [
+        "#MaterialsScience",
+        "#ShapeMemoryCeramics",
+        "#PhaseTransformations",
+        "#WavePropagation",
+        "#ComputationalMechanics"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-28-arxiv-exploding_and_jumping_ceramics_from_the_perspective_of_wave_propagation",
+      "paper_title": "Exploding and jumping ceramics from the perspective of wave propagation",
+      "paper_date": "2026-12-28",
+      "paper_category": "Crystal and Structure",
+      "generated_at": "2026-12-30T18:16:20",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-29-arxiv-high_performance_3d_monte_carlo_reaction_diffusion_simulation_of_oligomeric_radicals_in_mu",
+    "arxiv_id": "2612.47145v1",
+    "date": "2026-12-29",
+    "title": "High-Performance 3D Monte Carlo Reaction-Diffusion Simulation of Oligomeric Radicals in Multi-Layer Concentric Polymer Latex Particles",
+    "authors": "Jia Lin Hau",
+    "abstract": "In multi-stage seeded emulsion polymerization, the morphology of composite polymer latex particles--from core-shell structures to occluded domains--is often governed by reaction-diffusion kinetics rather than equilibrium thermodynamics. Predicting how deeply newly entered oligomeric radicals penetrate across heterogeneous rubbery and glassy shells requires resolving sharp multi-order-of-magnitude diffusivity cliffs without discrete random-walk tunneling across thin barriers. We present the mathematical formulation, numerical algorithms, and software architecture of ParticleSimEngine (v2), a 3D Monte Carlo reaction-diffusion simulator for arbitrary $L$-layer concentric latex particles. The model couples a four-regime free-volume monomer diffusivity correlation, chain-length-dependent oligomer scaling ($D_{\\mathrm{rad}} = D_{\\mathrm{mon}}\\,z^{-(0.5+1.75 w_p)}$), Arrhenius propagation with per-layer local hazard integration or global schedules, and optional Fox-equation monomer plasticization ($T_{g,\\mathrm{mon}} = -106.0\\,^\\circ\\mathrm{C}$). Each Brownian step is decomposed via exact analytical ray-sphere intersections across all shell boundaries with mid-step velocity rescaling ($\\mathbf{v}' = \\sqrt{D_{\\mathrm{new}}/D_{\\mathrm{old}}}\\,\\mathbf{v}$) and exact chord-to-origin distance minimization. Implemented as an allocation-free, multi-threaded Julia kernel with a zero-dependency web UI and browser JavaScript fallback, the solver achieves a 21--22x speedup on 16 threads over V8 JavaScript (43.1 ms for $10^6$ radical-steps). We verify Einstein-Smoluchowski RMS speeds ($<0.6\\%$ error across an 870x barrier), Julia-JS statistical equivalence ($D_{\\mathrm{KS}} = 0.0088 < 0.0192$), a $Δw_p \\approx 0.06$ Fox plasticization shift in barrier trapping, and a discrete-chord bias in minimum penetration depth ($r_{\\min}$) versus rapid convergence of final radii and dwell times.",
+    "category": "Polymers and Composites",
+    "source": "arXiv",
+    "published": "2026-12-29T18:43:05Z",
+    "updated": "2026-12-29T18:43:05Z",
+    "primary_category": "cs.CE",
+    "categories": [
+      "cs.CE"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.47145v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.47145v1"
+      }
+    ],
+    "score": 67,
+    "infographic": {
+      "key_insight": "ParticleSimEngine models radical penetration through multilayer polymer latex particles while explicitly resolving sharp diffusivity changes at shell boundaries.",
+      "engineering_relevance": "The simulator can help investigate how reaction–diffusion kinetics influence core–shell and occluded particle morphologies in seeded emulsion polymerization.",
+      "method": [
+        "3D Monte Carlo transport couples free-volume diffusivity, chain-length scaling, and propagation kinetics.",
+        "Analytical ray–sphere intersections split steps at shell boundaries and rescale motion for local diffusivity.",
+        "Multithreaded Julia kernels support optional Fox-equation plasticization and a browser JavaScript fallback."
+      ],
+      "evidence_signal": "The abstract reports 21–22× acceleration over V8 JavaScript on 16 threads, under 0.6% RMS transport error across an 870× diffusivity barrier, and Julia–JavaScript statistical agreement.",
+      "watch_item": "Minimum penetration depth retains discrete-chord bias, so this metric requires timestep-convergence checks even when final radii and dwell times converge rapidly.",
+      "hashtags": [
+        "#PolymerLatex",
+        "#ReactionDiffusion",
+        "#MonteCarlo",
+        "#MaterialsSimulation",
+        "#HighPerformanceComputing"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-29-arxiv-high_performance_3d_monte_carlo_reaction_diffusion_simulation_of_oligomeric_radicals_in_mu",
+      "paper_title": "High-Performance 3D Monte Carlo Reaction-Diffusion Simulation of Oligomeric Radicals in Multi-Layer Concentric Polymer Latex Particles",
+      "paper_date": "2026-12-29",
+      "paper_category": "Polymers and Composites",
+      "generated_at": "2026-12-30T18:16:22",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-28-arxiv-vibe_lcao_dft_fast_gpu_hybrid_dft_for_metal_containing_devices_at_thousand_atom_scale_writ",
+    "arxiv_id": "2612.44744v1",
+    "date": "2026-12-28",
+    "title": "Vibe-LCAO-DFT: Fast GPU hybrid DFT for metal-containing devices at thousand-atom scale, written by an AI agent",
+    "authors": "Atsushi Takigawa, Akihide Hayashi, Iori Kurata",
+    "abstract": "Predicting metal-containing interfaces, such as high-$k$/metal-gate (HKMG) stacks, accurately requires HSE06 calculations at the scale of $\\sim 10^3$ atoms. For this, the density matrix must be obtained at a lower cost than diagonalization (which grows as the cube of the number of atoms) by a method that also works for metals, and the HSE06 exchange matrix must be built with linear scaling. Using an agent based on a large language model, and without any human reading the code, we developed Vibe-LCAO-DFT, a density-functional-theory code based on a linear combination of atomic orbitals (LCAO), which satisfies these three conditions, from scratch in C++ and CUDA in about five weeks. It combines existing, well-established methods: the exchange matrix is obtained as the solution of local Poisson equations for each pair of orbitals, the density matrix is obtained by the pole expansion and selected inversion (PEXSI) method, and the calculation runs on GPUs. As one verification of the agent-generated code, the mean absolute percentage error of the HSE06 band gaps of 22 bulk semiconductors and insulators with respect to experiment is 17.1%, comparable to 14.7% for ABACUS. We also independently constructed an Si|SiO$_2$|HfO$_2$|TiN stack with the same number of atoms (748) but a different atomic arrangement from the HKMG stack of a previous study; the HSE06 calculation converged in 3.99 h on a single V100 GPU (the previous study reports 9 h, estimated to be on CPUs). A cell of 2,992 atoms, extended $2 \\times 2$ in the plane, met the stopping criteria set for the density residual and the exchange update in 25 iterations and 74.0 min on eight H200 GPUs, which brings HSE06 calculations of metal-containing interfaces within a few hours.",
+    "category": "Microstructure",
+    "source": "arXiv",
+    "published": "2026-12-28T12:20:50Z",
+    "updated": "2026-12-28T12:20:50Z",
+    "primary_category": "cond-mat.mtrl-sci",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "cs.LG",
+      "physics.comp-ph"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.44744v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.44744v1"
+      }
+    ],
+    "score": 67,
+    "infographic": {
+      "key_insight": "An AI-agent-developed GPU DFT code enables HSE06 calculations for metal-containing interfaces at thousand-atom scale using established computational methods.",
+      "engineering_relevance": "The approach could make accurate electronic-structure modeling of high-k/metal-gate device stacks feasible within hours.",
+      "method": [
+        "Built from scratch in C++ and CUDA in about five weeks using an LLM-based agent.",
+        "Uses pole expansion and selected inversion (PEXSI) to obtain density matrices without diagonalization, including for metals.",
+        "Combines local Poisson equations for linear-scaling exchange-matrix construction with GPU execution."
+      ],
+      "evidence_signal": "Reported results include 17.1% mean absolute percentage error for 22 HSE06 band gaps versus experiment, a converged 748-atom stack in 3.99 h on one V100, and a 2,992-atom stack meeting density-residual and exchange-update stopping criteria in 74.0 min on eight H200 GPUs.",
+      "watch_item": "Runtime comparisons are not controlled benchmarks: the prior 748-atom study used a different atomic arrangement and reportedly took 9 h on hardware estimated to be CPUs.",
+      "hashtags": [
+        "#AIFORScience",
+        "#DensityFunctionalTheory",
+        "#GPUComputing",
+        "#MaterialsModeling",
+        "#SemiconductorDevices"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-28-arxiv-vibe_lcao_dft_fast_gpu_hybrid_dft_for_metal_containing_devices_at_thousand_atom_scale_writ",
+      "paper_title": "Vibe-LCAO-DFT: Fast GPU hybrid DFT for metal-containing devices at thousand-atom scale, written by an AI agent",
+      "paper_date": "2026-12-28",
+      "paper_category": "Microstructure",
+      "generated_at": "2026-12-30T18:16:24",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-28-arxiv-a_unified_multi_material_structure_to_property_framework_an_adaptive_and_transferable_mach",
+    "arxiv_id": "2612.44679v1",
+    "date": "2026-12-28",
+    "title": "A Unified Multi-Material Structure-to-Property Framework: An Adaptive and Transferable Machine Learning Approach",
+    "authors": "James Bowbrick Smith, Mark J. Whiting, Tanmoy Chatterjee, Kosala Bandara, Martin Weismann, Hamid Attar",
+    "abstract": "Topology optimisation of micro-architected materials often requires repeated computational homogenisation, making large-scale design exploration computationally expensive. Although machine-learning surrogates have shown promise for accelerating property prediction, most remain restricted to narrow material domains and require retraining when applied to new material systems. Here, we present a unified machine-learning framework for predicting the elastic properties of physically realisable two-phase micro-architectures spanning eight engineering material classes. A database of 87,473 unique micro-architectures was combined with computational homogenisation across a broad materials design space defined by Young's modulus and Poisson's ratio. A Convolutional Neural Network was developed to learn the relationship between topology, constituent material properties, and homogenised elastic response within a single global model. Three generalisation strategies were investigated: localised material-class models, a global grid model covering the full materials space, and an accelerated model incorporating adaptive sampling, progressive learning, and early stopping. The accelerated model achieved a minimum evaluation accuracy of $R^2 = 0.940$ with an average accuracy of $R^2 = 0.988$ while reducing the training data requirements to only 15 GB. Additional studies showed that the accelerated model was able to predict the performance of unseen topologies and materials. These results demonstrate that broad cross-class generalisation, topology-level generalisation, and high computational efficiency, a 99.5% reduction in evaluation time relative to computational homogenisation, are simultaneously attainable, providing a route towards transferable structure-to-property mapping for multiscale topology optimisation and materials design.",
+    "category": "Property Prediction",
+    "source": "arXiv",
+    "published": "2026-12-28T11:28:00Z",
+    "updated": "2026-12-28T11:28:00Z",
+    "primary_category": "cond-mat.mtrl-sci",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.44679v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.44679v1"
+      }
+    ],
+    "score": 67,
+    "infographic": {
+      "key_insight": "A unified CNN predicts homogenised elastic properties across eight engineering material classes, with accelerated training supporting transfer to unseen topologies and materials.",
+      "engineering_relevance": "The framework could accelerate multiscale topology optimisation and materials design by reducing property-evaluation time by 99.5% relative to computational homogenisation.",
+      "method": [
+        "Combine micro-architecture topology and constituent Young’s modulus and Poisson’s ratio as CNN inputs.",
+        "Compare local material-class models with a global model spanning the materials design space.",
+        "Accelerate training using adaptive sampling, progressive learning and early stopping."
+      ],
+      "evidence_signal": "Using a database of 87,473 unique micro-architectures, the accelerated model achieved average R² = 0.988 and minimum R² = 0.940 with training data requirements of 15 GB.",
+      "watch_item": "Transfer beyond the studied two-phase architectures and material-property ranges requires further validation.",
+      "hashtags": [
+        "#AIForMaterials",
+        "#ComputationalMechanics",
+        "#TopologyOptimisation",
+        "#SurrogateModelling",
+        "#MaterialsDesign"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-28-arxiv-a_unified_multi_material_structure_to_property_framework_an_adaptive_and_transferable_mach",
+      "paper_title": "A Unified Multi-Material Structure-to-Property Framework: An Adaptive and Transferable Machine Learning Approach",
+      "paper_date": "2026-12-28",
+      "paper_category": "Property Prediction",
+      "generated_at": "2026-12-30T18:16:26",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-29-arxiv-thermally_robust_and_fragile_surface_states_in_the_magnetic_weyl_semimetal_co3sn2s2",
+    "arxiv_id": "2612.46342v1",
+    "date": "2026-12-29",
+    "title": "Thermally robust and fragile surface states in the magnetic Weyl semimetal Co3Sn2S2",
+    "authors": "Himanshu Lohani",
+    "abstract": "By using angle resolved photoelectron spectroscopy (ARPES), we investigate surface electronic structure of magnetic Weyl semimetal Co3Sn2S2 focusing around the K points, where surface states related to Fermi arcs are predicted by density functional theory (DFT) calculations. The Fermi arc picture is sensitive to the different terminations (S, Sn and Co). The surface states connectivity between the Weyl points is not very clear in the S terminated face contrary to the Sn and Co terminations, where the Fermi arcs are quite apparent exhibiting connectivity between the Weyl points located intra and inter Brillouin zones respectively. We identify three surface states (SS1, SS2 and SS3) in our ARPES data showing resemblance with the DFT predicted surface states of S, Sn and Co terminations. The SS2 is more robust in comparison to the SS3 against the changes developed by the thermal cycle and doping. This different behaviour possibly related to the different surface potential between the Sn and Co terminated surfaces. These results provide direct experimental insight about the variation of the surface state scenario among the three terminations as suggested by the DFT calculations, which could have implications on the Fermi arc stability occurred at the different surface terminations.",
+    "category": "Crystal and Structure",
+    "source": "arXiv",
+    "published": "2026-12-29T10:21:12Z",
+    "updated": "2026-12-29T10:21:12Z",
+    "primary_category": "cond-mat.mtrl-sci",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "cond-mat.str-el"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.46342v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.46342v1"
+      }
+    ],
+    "score": 66,
+    "infographic": {
+      "key_insight": "ARPES identifies three surface states in Co3Sn2S2 resembling predictions for S, Sn, and Co terminations, with SS2 more robust than SS3 under thermal cycling and doping.",
+      "engineering_relevance": "Surface termination may offer a route to controlling surface-state stability in magnetic Weyl semimetals.",
+      "method": [
+        "Probe electronic states near K points using ARPES.",
+        "Compare observed states with termination-dependent DFT predictions.",
+        "Assess surface-state responses to thermal cycling and doping."
+      ],
+      "evidence_signal": "The abstract reports three experimentally observed surface states and greater resilience of SS2 than SS3, but provides no quantitative robustness metrics.",
+      "watch_item": "Termination assignments rely on resemblance to DFT predictions, and the proposed surface-potential explanation remains tentative.",
+      "hashtags": [
+        "#WeylSemimetal",
+        "#SurfaceStates",
+        "#ARPES",
+        "#FermiArcs",
+        "#QuantumMaterials"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-29-arxiv-thermally_robust_and_fragile_surface_states_in_the_magnetic_weyl_semimetal_co3sn2s2",
+      "paper_title": "Thermally robust and fragile surface states in the magnetic Weyl semimetal Co3Sn2S2",
+      "paper_date": "2026-12-29",
+      "paper_category": "Crystal and Structure",
+      "generated_at": "2026-12-30T18:16:29",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-27-arxiv-escaping_exploitation_by_enforcing_exploration_in_llm_agents_for_materials_discovery",
+    "arxiv_id": "2612.43635v1",
+    "date": "2026-12-27",
+    "title": "Escaping Exploitation by Enforcing Exploration in LLM Agents for Materials Discovery",
+    "authors": "Shuichiro Ozawa, Izumi Takahara, Teruyasu Mizoguchi",
+    "abstract": "Large language model (LLM) agents propose candidates in scientific discovery, learning from the history of their proposals and evaluations. However, LLMs tend to under-explore: proposals stay close to past candidates, and prompts encouraging exploration have reportedly left exploration metrics unchanged. Here, we test how explicit instructions to explore or exploit shape candidate proposals in a solid-electrolyte search starting from Li$_{10}$GeP$_2$S$_{12}$ (LGPS). Across three frontier models, the agent left to itself stayed near LGPS, as when told to exploit, and rarely proposed candidates predicted to underperform LGPS. Told to explore, it moved to other structural types, producing 9 of the 11 large gains in the best diffusion coefficient, 8 from candidates predicted to underperform the previous best. Alternating instructions let exploitation refine what exploration found: among candidates structurally distant from LGPS, the share meeting solid-electrolyte criteria and outperforming LGPS rose from 4-18% under Explore alone to 34-43% under Alternate.",
+    "category": "Materials Discovery",
+    "source": "arXiv",
+    "published": "2026-12-27T14:27:22Z",
+    "updated": "2026-12-27T14:27:22Z",
+    "primary_category": "cs.LG",
+    "categories": [
+      "cs.LG",
+      "cond-mat.mtrl-sci"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.43635v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.43635v1"
+      }
+    ],
+    "score": 64,
+    "infographic": {
+      "key_insight": "Explicit exploration instructions helped LLM agents escape familiar material candidates, while alternating exploration and exploitation improved the yield of promising, structurally distinct solid electrolytes.",
+      "engineering_relevance": "Materials-discovery workflows may benefit from deliberately switching between broad exploration and local refinement rather than relying on an agent’s default search behavior.",
+      "method": [
+        "Start a solid-electrolyte search from Li₁₀GeP₂S₁₂ (LGPS).",
+        "Compare default, Explore, Exploit, and Alternate instructions across three frontier LLMs.",
+        "Evaluate structural distance, diffusion performance, and solid-electrolyte criteria."
+      ],
+      "evidence_signal": "Explore produced 9 of 11 large gains in best diffusion coefficient; among candidates structurally distant from LGPS, 34–43% under Alternate met solid-electrolyte criteria and outperformed LGPS, versus 4–18% under Explore alone.",
+      "watch_item": "The abstract reports one LGPS-centered search setting and does not establish experimental validation or generalization to other materials families.",
+      "hashtags": [
+        "#MaterialsDiscovery",
+        "#LLMAgents",
+        "#SolidElectrolytes",
+        "#ExplorationExploitation",
+        "#AIForScience"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-27-arxiv-escaping_exploitation_by_enforcing_exploration_in_llm_agents_for_materials_discovery",
+      "paper_title": "Escaping Exploitation by Enforcing Exploration in LLM Agents for Materials Discovery",
+      "paper_date": "2026-12-27",
+      "paper_category": "Materials Discovery",
+      "generated_at": "2026-12-30T18:16:30",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-25-arxiv-flow_driven_multi_property_optimization_with_preference_conditioned_hypernetworks_for_nove",
+    "arxiv_id": "2612.41922v1",
+    "date": "2026-12-25",
+    "title": "Flow-Driven Multi-Property Optimization with Preference-Conditioned Hypernetworks for Novel Crystal Material Discovery",
+    "authors": "Zhenzhong Wang, Lu Qiu, Jon Garibaldi, Min Jiang",
+    "abstract": "Crystalline materials underpin technological advances in numerous fields, yet discovering candidates that simultaneously satisfy multiple desired properties remains challenging. Deep generative models can learn from massive material data, but they are typically trained for a single property objective or a fixed weighted combination of objectives. As a result, they struggle to balance multiple property trade-offs. Multi-objective optimization algorithms, in contrast, promote diversity along the Pareto front, but they lack physics-informed or data-driven priors, leading to low search efficiency and structurally invalid candidates. To mitigate this gap, we propose a learning-enhanced multi-objective optimization framework for crystal material discovery, in which a flow-based generative model is devised as an offspring-generation operator that is injected with data and physical priors. Specifically, a preference-conditioned hypernetwork is developed to map property preference vectors to flow-model weights, enabling a single model to adapt to diverse property trade-offs without training separate models for each preference. In addition, we incorporate physical priors (crystallographic symmetry) into the search strategy to enforce symmetry constraints, thereby enhancing structural validity. Extensive experiments on multi-property optimization, structural and compositional constraints, and supply-chain risk minimization demonstrate that our framework generates crystal structures with high validity and novelty while maintaining controllability under physical constraints and multiple property targets.",
+    "category": "Materials Discovery",
+    "source": "arXiv",
+    "published": "2026-12-25T08:14:25Z",
+    "updated": "2026-12-25T08:14:25Z",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI",
+      "cs.LG"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.41922v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.41922v1"
+      }
+    ],
+    "score": 64,
+    "infographic": {
+      "key_insight": "A preference-conditioned hypernetwork adapts a flow-based crystal generator to multiple property trade-offs within a single multi-objective optimization framework.",
+      "engineering_relevance": "The framework could help engineers explore novel crystals that balance performance targets, structural constraints, and supply-chain risk.",
+      "method": [
+        "Use a flow-based generative model as an offspring-generation operator in multi-objective search.",
+        "Map property preference vectors to flow-model weights with a hypernetwork.",
+        "Incorporate crystallographic symmetry priors to improve structural validity."
+      ],
+      "evidence_signal": "The abstract reports experiments on multi-property optimization, structural and compositional constraints, and supply-chain risk, with high validity and novelty but no quantitative results provided.",
+      "watch_item": "Generated candidates still require independent physical validation; structural validity alone does not establish stability or synthesizability.",
+      "hashtags": [
+        "#MaterialsDiscovery",
+        "#CrystalDesign",
+        "#MultiObjectiveOptimization",
+        "#Hypernetworks",
+        "#GenerativeAI"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-25-arxiv-flow_driven_multi_property_optimization_with_preference_conditioned_hypernetworks_for_nove",
+      "paper_title": "Flow-Driven Multi-Property Optimization with Preference-Conditioned Hypernetworks for Novel Crystal Material Discovery",
+      "paper_date": "2026-12-25",
+      "paper_category": "Materials Discovery",
+      "generated_at": "2026-12-30T18:16:33",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-29-arxiv-automated_first_principles_phase_diagram_calculations",
+    "arxiv_id": "2612.46859v1",
+    "date": "2026-12-29",
+    "title": "Automated first-principles phase diagram calculations",
+    "authors": "Qi-Jun Hong",
+    "abstract": "The liquid has long been the bottleneck of computed phase diagrams. Here one trajectory-based method, MDS (molecular dynamics entropy), gives the entropy of liquids and solids alike from molecular dynamics with a universal machine-learning potential (uMLIP), run by the SLUSCHI-UP service. From these data an automated pipeline builds CALPHAD databases for 21 metals and their 210 binary systems, without experimental data in the Gibbs energies. Melting points differ from experiment by 111K on average. The binaries are built in stages, each scored against 148 assessed diagrams. Solution terms from the uMLIP reduce the terminal-solubility error from 42.4 to 10.9 at.% and the phase-fraction distance from 0.73 to 0.50, and alloy molecular dynamics of liquids, compounds and solid solutions in 67 systems lowers it further. Every choice is a stated rule, every equilibrium is verified against all phases, and fits to published data are reported separately.",
+    "category": "Microstructure",
+    "source": "arXiv",
+    "published": "2026-12-29T16:04:51Z",
+    "updated": "2026-12-29T16:04:51Z",
+    "primary_category": "cond-mat.mtrl-sci",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "physics.comp-ph"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.46859v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.46859v1"
+      }
+    ],
+    "score": 63,
+    "infographic": {
+      "key_insight": "A molecular-dynamics entropy method enables automated, first-principles phase diagrams for metals and alloys without experimental data in the Gibbs energies.",
+      "engineering_relevance": "Automated CALPHAD database generation could accelerate alloy screening and phase-equilibrium predictions for materials design.",
+      "method": [
+        "Compute liquid and solid entropies from molecular dynamics using a universal machine-learning potential via SLUSCHI-UP.",
+        "Build CALPHAD databases with explicit rules and verify each equilibrium against all included phases.",
+        "Refine binary models with solution terms and alloy molecular dynamics."
+      ],
+      "evidence_signal": "The pipeline covers 21 metals and 210 binaries, with a mean melting-point deviation of 111 K; evaluation against 148 assessed diagrams shows solution terms reduce terminal-solubility error from 42.4 to 10.9 at.% and phase-fraction distance from 0.73 to 0.50.",
+      "watch_item": "Residual prediction errors warrant validation for engineering use, and additional alloy molecular dynamics covers only 67 of the 210 binary systems.",
+      "hashtags": [
+        "#AIMaterials",
+        "#PhaseDiagrams",
+        "#CALPHAD",
+        "#MolecularDynamics",
+        "#AlloyDesign"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-29-arxiv-automated_first_principles_phase_diagram_calculations",
+      "paper_title": "Automated first-principles phase diagram calculations",
+      "paper_date": "2026-12-29",
+      "paper_category": "Microstructure",
+      "generated_at": "2026-12-30T18:16:35",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-28-arxiv-inversion_of_characterization_data_for_mixtures_and_disordered_materials",
+    "arxiv_id": "2612.45522v1",
+    "date": "2026-12-28",
+    "title": "Inversion of Characterization Data for Mixtures and Disordered Materials",
+    "authors": "Yannah J. U. Melle, Xiangrui Li, Jiawei Guo, Kumar Sundaram, Jazmyn Lu, Everett Grethel",
+    "abstract": "Recovering atomic-scale models from diffraction, scattering, or spectroscopy data is an ill-posed inverse problem that becomes increasingly degenerate as materials become more disordered. At the same time, advances in self-driving laboratories and computational materials design require computational models capable of handling increasingly complex, real-world datasets with little to no human supervision. Here, we review how computational methods have been developed to tackle this inversion in an increasingly automated fashion. First, we frame the problem as the inference of a posterior over structures, in which the likelihood relates candidate structures to the measurement and the prior selects among structures indistinguishable by a particular measurement. Then, we survey methods from classical crystallographic solution and refinement to generative models conditioned on characterization data, specifically across mixtures and disordered materials, where learned priors carry a growing share of the inversion. Finally, we discuss the limitations of each method, the gap between simulated and experimental data, the theoretical limits imposed by degenerate observables, and the benchmarks needed to evaluate inversion methods. Addressing these challenges may extend automation toward materials whose properties are governed by disorder and processing history rather than by a single idealized structure.",
+    "category": "Crystal and Structure",
+    "source": "arXiv",
+    "published": "2026-12-28T20:27:46Z",
+    "updated": "2026-12-28T20:27:46Z",
+    "primary_category": "cond-mat.mtrl-sci",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "physics.chem-ph"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.45522v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.45522v1"
+      }
+    ],
+    "score": 63,
+    "infographic": {
+      "key_insight": "Recovering structures from characterization data is increasingly ambiguous for mixtures and disordered materials, making structural priors central to automated inference.",
+      "engineering_relevance": "Reliable inversion methods could help self-driving laboratories and computational design handle complex materials with less human supervision.",
+      "method": [
+        "Frame inversion as a posterior over structures combining measurement likelihoods and structural priors.",
+        "Review classical crystallographic solution and refinement alongside characterization-conditioned generative models.",
+        "Examine degeneracy, experimental-data gaps, and benchmarking needs."
+      ],
+      "evidence_signal": "The abstract describes a methodological review and evaluation challenges, without reporting new datasets or quantitative performance results.",
+      "watch_item": "Degenerate measurements can support multiple structures, so learned priors may select plausible models without uniquely establishing the material's structure.",
+      "hashtags": [
+        "#MaterialsInformatics",
+        "#InverseProblems",
+        "#DisorderedMaterials",
+        "#GenerativeAI",
+        "#SelfDrivingLabs"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-28-arxiv-inversion_of_characterization_data_for_mixtures_and_disordered_materials",
+      "paper_title": "Inversion of Characterization Data for Mixtures and Disordered Materials",
+      "paper_date": "2026-12-28",
+      "paper_category": "Crystal and Structure",
+      "generated_at": "2026-12-30T18:16:37",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-27-arxiv-parent_grain_reconstruction_by_energy_minimisation",
+    "arxiv_id": "2612.43864v1",
+    "date": "2026-12-27",
+    "title": "Parent grain reconstruction by energy minimisation",
+    "authors": "Ralf Hielscher",
+    "abstract": "We formulate parent grain reconstruction from electron backscatter diffraction (EBSD) maps as an optimisation problem. We propose two energy functionals that measure how well a parent microstructure explains the measured child map and how plausible it is in itself. The neighbour energy chooses among the parent orientations that each child grain admits. It favours agreement along shared boundaries and lets the orientation turn gradually. The region energy fits one orientation per region and balances the misfit of its child grains against the length of its boundary. Where parents contain annealing twins, it first finds each grain together with its twins and then separates them. Both energies favour twin boundaries along the trace of the twin plane, and an optional last step refines them pixel by pixel. We test both on 249 maps with a known reference. In 25 of them, from heating-stage experiments on bainitic and martensitic steels, the austenite had been mapped on the same area before it transformed. Another 24 are public maps of six bainitic or martensitic steels, cobalt and a titanium alloy, recorded after the transformation. There we hid the retained parent phase as the reference. The other 200 simulate laths that grow in twinned austenite grains. On average, both energies recover the measured and the simulated parent orientations more accurately than the variant graph method, an established approach that clusters candidate parent orientations. The neighbour energy is also ahead of this method on every material with a hidden parent phase. It takes only seconds on maps with tens of thousands of child grains and is our recommended starting point. The pixel step improves both reconstructions further where the parent grains are twinned.",
+    "category": "Microstructure",
+    "source": "arXiv",
+    "published": "2026-12-27T18:39:54Z",
+    "updated": "2026-12-27T18:39:54Z",
+    "primary_category": "cond-mat.mtrl-sci",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.43864v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.43864v1"
+      }
+    ],
+    "score": 63,
+    "infographic": {
+      "key_insight": "Energy minimisation reconstructs parent grain orientations from EBSD child maps more accurately on average than the established variant graph method.",
+      "engineering_relevance": "The recommended neighbour-energy approach takes seconds on maps with tens of thousands of child grains, supporting efficient reconstruction of pre-transformation microstructures.",
+      "method": [
+        "Neighbour energy selects candidate parent orientations, favouring agreement across shared boundaries while allowing gradual orientation changes.",
+        "Region energy fits one parent orientation per region, balancing child-grain misfit against boundary length.",
+        "Both energies favour twin-plane-aligned boundaries; optional pixel-level refinement improves twinned reconstructions."
+      ],
+      "evidence_signal": "Evaluation covered 249 reference-backed maps: 25 heating-stage maps, 24 public maps with retained parent phase hidden for validation, and 200 simulated maps.",
+      "watch_item": "Most evaluation maps were simulated; accuracy should be checked on representative experimental microstructures before deployment.",
+      "hashtags": [
+        "#MaterialsScience",
+        "#Microstructure",
+        "#EBSD",
+        "#GrainReconstruction",
+        "#EnergyMinimisation"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-27-arxiv-parent_grain_reconstruction_by_energy_minimisation",
+      "paper_title": "Parent grain reconstruction by energy minimisation",
+      "paper_date": "2026-12-27",
+      "paper_category": "Microstructure",
+      "generated_at": "2026-12-30T18:16:39",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-27-arxiv-finite_field_molecular_dynamics_with_machine_learning_force_fields_atomic_scale_insights_i",
+    "arxiv_id": "2612.43172v1",
+    "date": "2026-12-27",
+    "title": "Finite-field molecular dynamics with machine-learning force fields: atomic-scale insights into the electric-field response of ferroelectrics and other dielectrics",
+    "authors": "Ryotaro Sahashi, Po-Yen Chen, Teruyasu Mizoguchi",
+    "abstract": "The electrical response of ferroelectrics and other dielectrics reflects how atoms move collectively under an applied field. Understanding this motion is essential to explaining why materials respond differently and how their properties can be controlled. This review summarizes recent advances in finite-field molecular dynamics using machine-learning force fields. The method connects macroscopic polarization changes with the evolution of local structures across the spatial and temporal scales of collective motion. Focusing on ferroelectrics with distinct crystal structures, we show how atomic trajectories reveal where polarization reversal begins, how it propagates, and which local motions contribute to the dielectric response. Comparing trajectories across structures and conditions helps identify the structural features that control these responses. Finally, we consider how this approach, when integrated with atomically resolved experiments and materials informatics, can address a broader range of phenomena and help guide the development of designed materials with desired properties.",
+    "category": "Crystal and Structure",
+    "source": "arXiv",
+    "published": "2026-12-27T03:34:36Z",
+    "updated": "2026-12-27T03:34:36Z",
+    "primary_category": "cond-mat.mtrl-sci",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.43172v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.43172v1"
+      }
+    ],
+    "score": 63,
+    "infographic": {
+      "key_insight": "Finite-field molecular dynamics with machine-learning force fields links collective atomic motion to polarization switching and dielectric response.",
+      "engineering_relevance": "Identifying structural features that govern electric-field response could guide the design of ferroelectrics and other dielectrics with targeted properties.",
+      "method": [
+        "Review finite-field molecular dynamics using machine-learning force fields.",
+        "Track atomic trajectories alongside macroscopic polarization changes.",
+        "Compare local motions across crystal structures and conditions."
+      ],
+      "evidence_signal": "The abstract describes trajectory-based comparisons of ferroelectrics with distinct crystal structures but reports no quantitative benchmarks or accuracy metrics.",
+      "watch_item": "Predictive reliability requires validating machine-learning force fields for the applied fields and structural changes being studied.",
+      "hashtags": [
+        "#AIMaterials",
+        "#MachineLearningForceFields",
+        "#MolecularDynamics",
+        "#Ferroelectrics",
+        "#Dielectrics"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-27-arxiv-finite_field_molecular_dynamics_with_machine_learning_force_fields_atomic_scale_insights_i",
+      "paper_title": "Finite-field molecular dynamics with machine-learning force fields: atomic-scale insights into the electric-field response of ferroelectrics and other dielectrics",
+      "paper_date": "2026-12-27",
+      "paper_category": "Crystal and Structure",
+      "generated_at": "2026-12-30T18:16:41",
+      "generator": "openai"
+    }
+  }
+]
