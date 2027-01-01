@@ -1,19 +1,19 @@
 {
-  "key_insight": "CatPass combines generative transition-state modeling with online atomic forces to predict catalyst activation barriers rapidly while retaining 3D saddle-point physics.",
-  "engineering_relevance": "Fast, site-aware barrier estimates could help engineers prioritize heterogeneous catalysts for costly kinetic calculations and experimental testing.",
+  "key_insight": "CatPass combines generative transition-state modeling with online atomic forces to predict catalyst activation barriers rapidly while retaining explicit 3D saddle-point geometry.",
+  "engineering_relevance": "The framework could accelerate heterogeneous catalyst screening by comparing competing active sites and exposed facets rather than relying on structure-free barrier predictions.",
   "method": [
-    "Train on CatPass-239k: 239,000 CI-NEB pathways across 3,296 intermetallic facets and 55 elements.",
-    "Run two flow-matching passes through one shared O(3)-equivariant backbone, querying a frozen interatomic potential between passes.",
-    "Apply single-step refinement to improve activation-barrier accuracy."
+    "Train on CatPass-239k: 239,000 periodic CI-NEB pathways spanning 3,296 intermetallic facets and 55 elements.",
+    "Run two flow-matching passes through a shared 13.26M-parameter O(3)-equivariant backbone, querying a frozen interatomic potential between passes.",
+    "Apply single-step refinement to reduce validation median barrier error to 0.050 eV."
   ],
-  "evidence_signal": "The abstract reports 0.070 eV out-of-distribution median barrier error, 609-fold screening speedup over historical CI-NEB production, and 90.2% recovery of lowest-barrier catalysts at a 20% screening budget across 64 panels.",
-  "watch_item": "Deployment should validate the frozen interatomic potential on target chemistries; external DFT pathways showed a higher reported zero-shot error of 0.125 eV.",
+  "evidence_signal": "The abstract reports 0.070 eV four-domain out-of-distribution median error, 609-fold screening speedup over historical CI-NEB production, and 90.2% recovery of lowest-barrier catalysts at a 20% screening budget across 64 panels.",
+  "watch_item": "Reliability outside the training chemistry depends on the frozen interatomic potential; external DFT-pathway error rises to a reported 0.125 eV.",
   "hashtags": [
     "#AIMaterials",
     "#CatalystDiscovery",
     "#FlowMatching",
     "#TransitionStates",
-    "#ComputationalKinetics"
+    "#ComputationalChemistry"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery",
   "paper_date": "2026-12-30",
   "paper_category": "Materials Discovery",
-  "generated_at": "2026-12-31T18:23:06",
+  "generated_at": "2027-01-01T18:43:23",
   "generator": "openai"
 }
