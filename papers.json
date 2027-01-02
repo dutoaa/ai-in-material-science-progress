@@ -24,23 +24,23 @@
         "url": "https://arxiv.org/pdf/2612.50460v1"
       }
     ],
-    "score": 92,
+    "score": 87,
     "infographic": {
-      "key_insight": "Reliable AI-driven materials discovery requires extrapolation, calibrated uncertainty, and physical knowledge—not just high accuracy on random data splits.",
-      "engineering_relevance": "Materials-screening workflows should test performance on unfamiliar materials and consider experimental synthesizability before prioritizing candidates.",
+      "key_insight": "Reliable materials discovery requires moving beyond strong random-split scores toward extrapolation, calibrated uncertainty, and experimental synthesizability.",
+      "engineering_relevance": "Materials screening workflows should prioritize realistic evaluation and physically informed predictions before committing resources to synthesis.",
       "method": [
-        "Synthesize nearly 40 prior reviews spanning handcrafted descriptors to equivariant networks and foundation models.",
-        "Compare representations, learning paradigms, property applications, and benchmarking practices.",
-        "Examine physically meaningful intermediate targets as alternatives to direct property regression."
+        "Survey representations from handcrafted descriptors to equivariant networks and foundation models.",
+        "Synthesize learning strategies, property applications, and benchmarking practices across nearly 40 prior reviews.",
+        "Examine physical intermediate targets, heterogeneous data, and uncertainty under distribution shift."
       ],
-      "evidence_signal": "The survey reports that random splits on redundant databases often overestimate generalization and that benchmark design can substantially change model rankings.",
-      "watch_item": "This is a survey rather than a new model validation; practical benefits require property-specific testing under realistic distribution shifts.",
+      "evidence_signal": "The survey reports that random splits on redundant databases can overestimate performance on unexplored materials and that benchmark design can change model rankings; it also releases 600 verified resources and a dataset compilation.",
+      "watch_item": "High benchmark accuracy alone does not establish reliable predictions for unfamiliar or experimentally synthesizable materials.",
       "hashtags": [
         "#MaterialsInformatics",
         "#MachineLearning",
         "#MaterialsDiscovery",
         "#UncertaintyQuantification",
-        "#ScientificAI"
+        "#ScientificBenchmarking"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -48,7 +48,7 @@
       "paper_title": "Machine Learning for Materials Property Prediction: A Critical Survey",
       "paper_date": "2026-12-31",
       "paper_category": "Materials Discovery",
-      "generated_at": "2027-01-01T18:43:20",
+      "generated_at": "2027-01-02T17:14:59",
       "generator": "openai"
     }
   },
@@ -80,23 +80,23 @@
         "url": "https://arxiv.org/pdf/2612.50677v1"
       }
     ],
-    "score": 83,
+    "score": 78,
     "infographic": {
-      "key_insight": "Multiobjective feedback consistently outperforms scalarized feedback for LLM-driven Pareto optimization, with score vectors the most reliable representation.",
-      "engineering_relevance": "Preserving objective-level feedback can help autonomous materials-design agents explore engineering trade-offs rather than collapse them into a single score.",
+      "key_insight": "Preserving multiobjective feedback helps LLM agents explore Pareto trade-offs better than scalarized scores, with score vectors the most consistent choice.",
+      "engineering_relevance": "Agentic Pareto search could help materials engineers identify competing design objectives and compare candidate solutions within limited evaluation budgets.",
       "method": [
         "Use an iterative LLM generator–evaluator workflow to explore Pareto frontiers.",
-        "Compare scalar scores, objective vectors, LLM-written text, and vectors plus text.",
-        "Evaluate eight-objective BCC/B2 superalloy design and four- to six-objective molecular design."
+        "Compare scalar scores, objective-score vectors, textual feedback, and vectors combined with text.",
+        "Test BCC/B2 superalloy design with 8 objectives and PMO-based molecular design with 4–6 objectives."
       ],
-      "evidence_signal": "Under a 1,000-oracle-call budget, LLM agents achieved higher hypervolume than NSGA-II, NSGA-III, and KGB-DMOEA in every alloy experiment and 23 of 24 molecular experiments.",
-      "watch_item": "The best feedback format depends on the task and LLM backbone; benchmark performance does not establish experimental material viability.",
+      "evidence_signal": "Under a 1,000-oracle-call budget, multiobjective feedback beat scalarized feedback in every setting; LLM agents exceeded evolutionary-baseline hypervolume in all alloy experiments and 23 of 24 molecular experiments.",
+      "watch_item": "The best feedback format depends on the LLM backbone and task; benchmark hypervolume gains do not establish experimental validation of proposed materials.",
       "hashtags": [
         "#MaterialsDiscovery",
-        "#ParetoOptimization",
         "#AgenticAI",
+        "#ParetoOptimization",
         "#MultiobjectiveOptimization",
-        "#AutonomousScience"
+        "#MolecularDesign"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -104,7 +104,7 @@
       "paper_title": "Pareto Optimization with Agents: A Comparison of Reward Representations in Two Materials Design Tasks",
       "paper_date": "2026-12-31",
       "paper_category": "Materials Discovery",
-      "generated_at": "2027-01-01T18:43:21",
+      "generated_at": "2027-01-02T17:15:00",
       "generator": "openai"
     }
   },
@@ -134,17 +134,17 @@
         "url": "https://arxiv.org/pdf/2612.48191v1"
       }
     ],
-    "score": 83,
+    "score": 78,
     "infographic": {
-      "key_insight": "CatPass combines generative transition-state modeling with online atomic forces to predict catalyst activation barriers rapidly while retaining explicit 3D saddle-point geometry.",
-      "engineering_relevance": "The framework could accelerate heterogeneous catalyst screening by comparing competing active sites and exposed facets rather than relying on structure-free barrier predictions.",
+      "key_insight": "CatPass combines generative transition-state modeling with online atomic forces to predict catalyst activation barriers rapidly while retaining 3D reaction-pathway physics.",
+      "engineering_relevance": "Fast, site-aware barrier screening could help prioritize heterogeneous catalysts for costly DFT calculations and experimental testing.",
       "method": [
-        "Train on CatPass-239k: 239,000 periodic CI-NEB pathways spanning 3,296 intermetallic facets and 55 elements.",
-        "Run two flow-matching passes through a shared 13.26M-parameter O(3)-equivariant backbone, querying a frozen interatomic potential between passes.",
-        "Apply single-step refinement to reduce validation median barrier error to 0.050 eV."
+        "Train on 239,000 periodic CI-NEB pathways covering 3,296 intermetallic facets and 55 elements.",
+        "Run two flow-matching passes through a shared O(3)-equivariant transformer, querying a frozen interatomic potential between passes.",
+        "Apply single-step refinement and compare competing adsorption sites to rank catalysts."
       ],
-      "evidence_signal": "The abstract reports 0.070 eV four-domain out-of-distribution median error, 609-fold screening speedup over historical CI-NEB production, and 90.2% recovery of lowest-barrier catalysts at a 20% screening budget across 64 panels.",
-      "watch_item": "Reliability outside the training chemistry depends on the frozen interatomic potential; external DFT-pathway error rises to a reported 0.125 eV.",
+      "evidence_signal": "The abstract reports 0.070 eV median barrier error across four out-of-distribution domains, 0.125 eV zero-shot error on external DFT pathways, and 90.2% recovery of lowest-barrier catalysts at a 20% screening budget.",
+      "watch_item": "Reliability on new chemistries depends on the frozen interatomic potential and training coverage; the reported 609-fold speedup is relative to historical CI-NEB production.",
       "hashtags": [
         "#AIMaterials",
         "#CatalystDiscovery",
@@ -158,221 +158,7 @@
       "paper_title": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery",
       "paper_date": "2026-12-30",
       "paper_category": "Materials Discovery",
-      "generated_at": "2027-01-01T18:43:23",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-31-arxiv-a_generative_algorithm_for_atomically_heterogeneous_materials",
-    "arxiv_id": "2612.51200v1",
-    "date": "2026-12-31",
-    "title": "A generative algorithm for atomically heterogeneous materials",
-    "authors": "Kamil Iwanowski, Michele Simoncelli",
-    "abstract": "Technologies ranging from quantum information processing to thermal insulation rely on functional materials that are heterogeneous at the atomic or nanometric scale. Quantitatively simulating their structures is a long-standing challenge because the timescales accessible to molecular dynamics are orders of magnitude shorter than experimental relaxation times, while generative diffusion models require extensive training and offer limited direct control over synthesis and growth conditions. Here, we introduce a generative algorithm for constructing atomic structures consistent with prescribed targets or experimental constraints. We prove that, at fixed atom number, composition, cell and temperature, the distribution of local atomic environment (LAE) descriptors uniquely determines the equilibrium ensemble, provided the LAE energies are functions of these descriptors. We build on this theorem to evolve the distribution of atomic configurations toward the maximum-entropy ensemble consistent with prescribed LAE descriptor and site-energy distributions, without requiring a pretrained generative model. To demonstrate our approach, we generate atomic structures of alumina layers with density gradients that are relevant for quantum information science and predict the structure of liquid carbon between 4500 and 8000 K from a single simulation at 6000 K. Overall, our approach paves the way for achieving greater control in the design of atomically inhomogeneous materials.",
-    "category": "Materials Discovery",
-    "source": "arXiv",
-    "published": "2026-12-31T18:59:57Z",
-    "updated": "2026-12-31T18:59:57Z",
-    "primary_category": "cond-mat.mtrl-sci",
-    "categories": [
-      "cond-mat.mtrl-sci",
-      "cond-mat.dis-nn"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.51200v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.51200v1"
-      }
-    ],
-    "score": 77,
-    "infographic": {
-      "key_insight": "A generative algorithm constructs atomically heterogeneous materials consistent with prescribed local-environment and site-energy distributions, without a pretrained generative model.",
-      "engineering_relevance": "The approach could give engineers greater control over atomic-scale heterogeneity when designing materials for quantum technologies and thermal management.",
-      "method": [
-        "Prove that local atomic environment descriptor distributions uniquely determine the equilibrium ensemble under fixed conditions, provided local energies depend on those descriptors.",
-        "Evolve atomic configurations toward a maximum-entropy ensemble constrained by target descriptor and site-energy distributions."
-      ],
-      "evidence_signal": "Demonstrations include alumina layers with density gradients and liquid-carbon structure predictions from 4500–8000 K using a single simulation at 6000 K.",
-      "watch_item": "The theoretical guarantee depends on descriptors that determine local energies; the abstract does not quantify accuracy, computational cost, or broader material transferability.",
-      "hashtags": [
-        "#MaterialsDiscovery",
-        "#GenerativeAlgorithms",
-        "#AtomisticSimulation",
-        "#HeterogeneousMaterials",
-        "#ComputationalMaterials"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-31-arxiv-a_generative_algorithm_for_atomically_heterogeneous_materials",
-      "paper_title": "A generative algorithm for atomically heterogeneous materials",
-      "paper_date": "2026-12-31",
-      "paper_category": "Materials Discovery",
-      "generated_at": "2027-01-01T18:43:25",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-31-arxiv-the_materials_scientist_agent_reinforcement_learning_for_crystal_discovery",
-    "arxiv_id": "2612.50434v1",
-    "date": "2026-12-31",
-    "title": "The Materials Scientist Agent: Reinforcement Learning for Crystal Discovery",
-    "authors": "Alfonso Amayuelas, Andy Xu, Shuyi Jia, Stephen D. Wilson, William Yang Wang",
-    "abstract": "Discovering new inorganic crystals can be seen as a search problem, where the evaluation reveals if a candidate is stable, but not how to improve it. For this purpose, we develop an LLM-based agent and train a 4B model to do targeted materials search. We give the model computational tools, have it propose candidates in a Wyckoff representation, check their novelty, and evaluate their stability and properties over multiple turns. To stop the agent from resubmitting one good material, we score a group of attempts together and split credit between repeated structures. We evaluate on in-domain compositions from MP-20, out-of-domain from WBM, and band-gap targets, judging every structure with held-out MLIPs. Reinforcement learning nearly doubles the rate of stable, unique, and novel (S.U.N.) structures over supervised fine-tuning, on known and unknown compositions, and the resulting 4B agent outperforms GLM-5.3 Flash and nearly matches Gemini 3.1 Pro, the teacher model. For band-gap targets, it finds up to $7\\times$ more S.U.N. wide-gap materials than a state-of-the-art language model for crystal generation. With Gemini 4 Argon as the teacher, the same model surpasses Gemini 3.1 Pro on composition-conditioned tasks. We also show how the agent can be used to search for lead-free perovskites for solar cells.",
-    "category": "Crystal and Structure",
-    "source": "arXiv",
-    "published": "2026-12-31T13:05:57Z",
-    "updated": "2026-12-31T13:05:57Z",
-    "primary_category": "cs.LG",
-    "categories": [
-      "cs.LG",
-      "cs.AI"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.50434v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.50434v1"
-      }
-    ],
-    "score": 77,
-    "infographic": {
-      "key_insight": "Reinforcement learning turns a 4B language model into a crystal-search agent that nearly doubles stable, unique, and novel discoveries versus supervised fine-tuning.",
-      "engineering_relevance": "Tool-guided crystal search could help prioritize candidate materials for targeted electronic properties, including lead-free perovskites for solar cells.",
-      "method": [
-        "Propose crystals in a Wyckoff representation and iteratively check novelty, stability, and properties with computational tools.",
-        "Train with reinforcement learning using group-level scoring that splits credit among repeated structures.",
-        "Condition searches on compositions or band-gap targets."
-      ],
-      "evidence_signal": "Held-out machine-learning interatomic potentials evaluate MP-20 in-domain and WBM out-of-domain compositions; band-gap searches yield up to 7× more stable, unique, and novel wide-gap materials than a state-of-the-art crystal-generation language model.",
-      "watch_item": "Computational stability and property screening do not establish experimental synthesizability or device performance.",
-      "hashtags": [
-        "#AIForMaterials",
-        "#CrystalDiscovery",
-        "#ReinforcementLearning",
-        "#MaterialsScience",
-        "#AgenticAI"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-31-arxiv-the_materials_scientist_agent_reinforcement_learning_for_crystal_discovery",
-      "paper_title": "The Materials Scientist Agent: Reinforcement Learning for Crystal Discovery",
-      "paper_date": "2026-12-31",
-      "paper_category": "Crystal and Structure",
-      "generated_at": "2027-01-01T18:43:27",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-31-arxiv-direct_generation_of_stable_catalyst_surfaces_from_target_reaction_energetics",
-    "arxiv_id": "2612.50338v1",
-    "date": "2026-12-31",
-    "title": "Direct generation of stable catalyst surfaces from target reaction energetics",
-    "authors": "Junho Yang, Sihyun Joo, Jaejung Park, Bumsoo Park, Seungchul Lee, Yeon Sik Jung",
-    "abstract": "Computational catalyst discovery still relies on screening predefined structures. Generative models could accelerate this search by designing catalyst surfaces from target reaction energetics. For multistep reactions, however, a central challenge is to generate surfaces that simultaneously match target free energies for all intermediates while ensuring bulk and surface stability. Here we introduce SCALAR, combining a conditional latent diffusion model trained on 2.36 million surfaces with reinforcement learning to jointly optimize stability and reaction energetics. SCALAR was applied to four electrochemical reactions, including oxygen evolution and reduction. For these two reactions, 61.8% and 90.2% of generated surfaces were stable with lower predicted overpotentials than commercial RuO$_2$ and Pt, respectively. Stable surfaces predicted to overcome the 0.37 V scaling limit were up to 200 times as frequent as in training data. SCALAR thus directly generates stable catalyst candidates from target reaction energetics, offering an efficient alternative to screening for practical catalyst discovery.",
-    "category": "Materials Discovery",
-    "source": "arXiv",
-    "published": "2026-12-31T12:09:39Z",
-    "updated": "2026-12-31T12:09:39Z",
-    "primary_category": "cond-mat.mtrl-sci",
-    "categories": [
-      "cond-mat.mtrl-sci",
-      "cs.LG"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.50338v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.50338v1"
-      }
-    ],
-    "score": 75,
-    "infographic": {
-      "key_insight": "SCALAR generates stable catalyst surface candidates directly from target reaction energetics, jointly optimizing multiple intermediates rather than screening predefined structures.",
-      "engineering_relevance": "This approach could accelerate electrocatalyst discovery by prioritizing candidates with both favorable predicted performance and stability.",
-      "method": [
-        "Train a conditional latent diffusion model on 2.36 million surfaces.",
-        "Use reinforcement learning to jointly optimize stability and reaction energetics.",
-        "Generate and evaluate candidates for four electrochemical reactions."
-      ],
-      "evidence_signal": "For oxygen evolution and reduction, respectively, 61.8% and 90.2% of generated surfaces were stable with lower predicted overpotentials than RuO₂ and Pt; stable candidates predicted to surpass the 0.37 V scaling limit were up to 200 times as frequent as in training data.",
-      "watch_item": "The abstract reports computational predictions; experimental validation of activity and operational stability remains essential.",
-      "hashtags": [
-        "#AIMaterials",
-        "#CatalystDiscovery",
-        "#GenerativeAI",
-        "#Electrocatalysis",
-        "#MaterialsScience"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-31-arxiv-direct_generation_of_stable_catalyst_surfaces_from_target_reaction_energetics",
-      "paper_title": "Direct generation of stable catalyst surfaces from target reaction energetics",
-      "paper_date": "2026-12-31",
-      "paper_category": "Materials Discovery",
-      "generated_at": "2027-01-01T18:43:29",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-30-arxiv-maglm_a_domain_adapted_large_language_model_framework_for_magnetic_property_prediction_and",
-    "arxiv_id": "2612.47541v1",
-    "date": "2026-12-30",
-    "title": "MagLM: A Domain-Adapted Large Language Model Framework for Magnetic-Property Prediction and Inverse Design",
-    "authors": "Aditya Chopra, Nikolai Silkin, Ajay Kumar, Yaroslav Mudryk, Anis Biswas, Prashant Singh",
-    "abstract": "Predictive design of magnetic materials requires models that connect composition and crystal structure to magnetic performance while accounting for the variability of experimental data. We present MagLM, a domain-adapted framework built on an open-weight large language model, for magnetic-property prediction and inverse design. Four open-weight LLM configurations were evaluated on 22,597 observation-property records, with test partitions grouped by composition and measurement source. On test records yielding valid predictions from both models, multitask fine-tuning reduced mean absolute error (MAE) by 63.6-95.4% relative to the pretrained model. MAEs were 83.15 K for Curie temperature ($R^2 = 0.729$), 22.13 A m$^2$/kg for mass-specific saturation magnetization ($R^2 = 0.584$), and 47.75 kJ/m$^3$ for maximum energy product ($R^2 = 0.570$). Structural conditioning produced no statistically resolved improvement over composition-only specialists, whereas multitask learning lowered the maximum-energy-product MAE by 20 kJ/m$^3$ relative to the structure-enriched specialist (95% CI: 4.45-35.78 kJ/m$^3$). For synthesized Er$_{2-x}$Yb$_x$In ($x = 0, 0.5, 1.0$), predicted Curie temperatures were 54, 18, and 1.7 K, compared with measured values of 47, 16, and 4 K, reproducing the suppression of magnetic ordering with Yb substitution. In inverse design targeting a Curie temperature of 600 K, all evaluated formulas were valid, and 139 of 140 draws satisfied the requested crystal system. MagLM thus provides a framework for quantitative property inference and constrained candidate generation, although phase stability and target-property attainment of generated candidates require independent validation.",
-    "category": "Crystal and Structure",
-    "source": "arXiv",
-    "published": "2026-12-30T01:10:11Z",
-    "updated": "2026-12-30T01:10:11Z",
-    "primary_category": "cond-mat.mtrl-sci",
-    "categories": [
-      "cond-mat.mtrl-sci"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.47541v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.47541v1"
-      }
-    ],
-    "score": 75,
-    "infographic": {
-      "key_insight": "MagLM adapts open-weight language models to predict magnetic properties and generate composition candidates under crystal-system constraints.",
-      "engineering_relevance": "The framework could support magnetic-material screening and candidate generation before synthesis and experimental testing.",
-      "method": [
-        "Evaluate four open-weight LLM configurations on composition and magnetic-property records.",
-        "Compare multitask fine-tuning with composition-only and structure-enriched specialists.",
-        "Generate inverse-design candidates targeting a Curie temperature of 600 K."
-      ],
-      "evidence_signal": "Across 22,597 records with test partitions grouped by composition and measurement source, multitask fine-tuning reduced MAE by 63.6–95.4% versus the pretrained model on mutually valid predictions; Curie-temperature MAE was 83.15 K.",
-      "watch_item": "Valid formulas and crystal-system compliance do not establish phase stability or achievement of the requested magnetic properties; independent validation remains necessary.",
-      "hashtags": [
-        "#MaterialsInformatics",
-        "#MagneticMaterials",
-        "#LargeLanguageModels",
-        "#InverseDesign",
-        "#ComputationalMaterials"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-30-arxiv-maglm_a_domain_adapted_large_language_model_framework_for_magnetic_property_prediction_and",
-      "paper_title": "MagLM: A Domain-Adapted Large Language Model Framework for Magnetic-Property Prediction and Inverse Design",
-      "paper_date": "2026-12-30",
-      "paper_category": "Crystal and Structure",
-      "generated_at": "2027-01-01T18:43:30",
+      "generated_at": "2027-01-02T17:15:02",
       "generator": "openai"
     }
   },
@@ -404,21 +190,21 @@
     ],
     "score": 73,
     "infographic": {
-      "key_insight": "A generative language-model workflow identified 13 previously unrepresented Ce–Co–Fe–Cu compositions with promising DFT-tested magnetic moments and near-hull energies.",
-      "engineering_relevance": "Combining structure generation with inexpensive screening can prioritize cerium-based magnetic candidates for costly DFT calculations and experimental synthesis.",
+      "key_insight": "A generative language-model pipeline identified 13 previously unrepresented Ce–Co–Fe–Cu compositions with promising DFT-tested stability and magnetic moments, including eight proposed for synthesis.",
+      "engineering_relevance": "Combining structure generation with inexpensive screening can prioritize cerium-based magnetic candidates while limiting costly DFT calculations.",
       "method": [
-        "Generate compositions, then use CIF-LLaMA, a fine-tuned Llama 3, to write crystal structures from cell compositions.",
+        "Generate compositions and use CIF-LLaMA, a fine-tuned Llama 3, to predict crystal structures from cell composition.",
         "Apply a universal interatomic potential and magnetism screen to narrow 167,823 valid structures to 371 DFT candidates.",
-        "Assess DFT magnetic moments and convex-hull proximity to prioritize candidates."
+        "Evaluate energies, magnetic moments, and proximity to the convex hull using DFT."
       ],
-      "evidence_signal": "For the 371 DFT candidates, potential energies agreed with DFT to 0.011 eV/atom on average and 90% reached the DFT magnetic moment of ferromagnetic CeFe₂; 13 consistently generated compositions absent from training corpora also lay within 0.04 eV/atom of the convex hull.",
-      "watch_item": "Five shortlisted compositions fall within an experimentally realized solid solution, but the other eight have no known phase and require synthesis to establish realizability.",
+      "evidence_signal": "For 371 candidates, potential and DFT energies differed by 0.011 eV/atom on average; 90% reached the DFT magnetic moment of ferromagnetic CeFe₂, and 13 consistently generated compositions absent from training corpora were within 0.04 eV/atom of the convex hull while meeting that moment benchmark.",
+      "watch_item": "The eight candidates without known phases still require synthesis and experimental magnetic characterization; DFT screening alone does not establish practical magnet performance.",
       "hashtags": [
         "#AIMaterials",
         "#GenerativeAI",
+        "#MaterialsDiscovery",
         "#MagneticMaterials",
-        "#DFT",
-        "#CrystalStructure"
+        "#DFT"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -426,114 +212,222 @@
       "paper_title": "A generative language-model route from compositions to DFT-tested magnetic candidates in the Ce-Co-Fe-Cu system",
       "paper_date": "2026-12-30",
       "paper_category": "Crystal and Structure",
-      "generated_at": "2027-01-01T18:43:33",
+      "generated_at": "2027-01-02T17:15:05",
       "generator": "openai"
     }
   },
   {
-    "id": "2026-12-31-arxiv-verifiable_autonomous_experimentation_across_virtual_and_physical_laboratories",
-    "arxiv_id": "2612.50691v1",
+    "id": "2026-12-31-arxiv-a_generative_algorithm_for_atomically_heterogeneous_materials",
+    "arxiv_id": "2612.51200v1",
     "date": "2026-12-31",
-    "title": "Verifiable autonomous experimentation across virtual and physical laboratories",
-    "authors": "Weiyi Lin, Kewei Sun, Zenan Meng, Qingteng Chen, Ding Pan, Jiaxin Li",
-    "abstract": "Scientific agents can design experiments in simulation, but their decisions must also be tested against measurements from physical instruments. We present Agent-Driven Lab (ADL), a platform that gives agents a common interface to simulated and physical instruments. Agents can refine protocols in simulation and execute them in the laboratory without changing their code or prompts. We evaluated six models on 60 tasks spanning biology, chemistry, materials science and physics. The models generally performed well on predefined workflows but struggled with iterative exploration guided by experimental feedback. None scored above zero on any of five long-horizon, cross-device tasks. In a separate study, we trained Qwen3.8-27B with reinforcement learning on 64 simulated single-instrument tasks using rewards derived from raw instrument readings and action logs. Its mean score on 16 held-out simulation tasks increased by 35.9%, with gains on 7 of 11 tasks involving instrument categories absent from training. We also tested Qwen4-Max in two physical laboratory workflows. The agent completed nanopore sequencing library loading and operated the sequencing software in both simulation and the laboratory. In a single-sample protein assay, the agent earned full marks in simulation but failed its first physical run. After we recalibrated the simulator using laboratory measurements and expert annotations, the agent revised its protocol in simulation and measured the sample's protein concentration in a second physical run. Human assistance during execution was limited to plate transfers and on-site checks. These results illustrate how physical measurements can reveal gaps in simulation and guide subsequent evaluation of scientific agents.",
-    "category": "Microstructure",
+    "title": "A generative algorithm for atomically heterogeneous materials",
+    "authors": "Kamil Iwanowski, Michele Simoncelli",
+    "abstract": "Technologies ranging from quantum information processing to thermal insulation rely on functional materials that are heterogeneous at the atomic or nanometric scale. Quantitatively simulating their structures is a long-standing challenge because the timescales accessible to molecular dynamics are orders of magnitude shorter than experimental relaxation times, while generative diffusion models require extensive training and offer limited direct control over synthesis and growth conditions. Here, we introduce a generative algorithm for constructing atomic structures consistent with prescribed targets or experimental constraints. We prove that, at fixed atom number, composition, cell and temperature, the distribution of local atomic environment (LAE) descriptors uniquely determines the equilibrium ensemble, provided the LAE energies are functions of these descriptors. We build on this theorem to evolve the distribution of atomic configurations toward the maximum-entropy ensemble consistent with prescribed LAE descriptor and site-energy distributions, without requiring a pretrained generative model. To demonstrate our approach, we generate atomic structures of alumina layers with density gradients that are relevant for quantum information science and predict the structure of liquid carbon between 4500 and 8000 K from a single simulation at 6000 K. Overall, our approach paves the way for achieving greater control in the design of atomically inhomogeneous materials.",
+    "category": "Materials Discovery",
     "source": "arXiv",
-    "published": "2026-12-31T15:23:52Z",
-    "updated": "2026-12-31T15:23:52Z",
-    "primary_category": "cs.AI",
+    "published": "2026-12-31T18:59:57Z",
+    "updated": "2026-12-31T18:59:57Z",
+    "primary_category": "cond-mat.mtrl-sci",
     "categories": [
+      "cond-mat.mtrl-sci",
+      "cond-mat.dis-nn"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.51200v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.51200v1"
+      }
+    ],
+    "score": 72,
+    "infographic": {
+      "key_insight": "A generative algorithm constructs atomically heterogeneous materials by matching prescribed local atomic environment and site-energy distributions, without a pretrained generative model.",
+      "engineering_relevance": "The approach could improve control over atomic-scale inhomogeneity in materials for quantum information technologies and thermal insulation.",
+      "method": [
+        "Prove that local-environment descriptor distributions uniquely determine the equilibrium ensemble under stated conditions.",
+        "Evolve atomic configurations toward a maximum-entropy ensemble consistent with target descriptor and site-energy distributions.",
+        "Use prescribed targets or experimental constraints to guide structure generation."
+      ],
+      "evidence_signal": "Demonstrations include alumina layers with density gradients and liquid-carbon structure predictions from 4500–8000 K using a single simulation at 6000 K.",
+      "watch_item": "The theorem assumes local atomic energies are functions of the chosen descriptors; the abstract provides no quantitative accuracy or computational-cost benchmarks.",
+      "hashtags": [
+        "#MaterialsDiscovery",
+        "#GenerativeAlgorithms",
+        "#AtomisticSimulation",
+        "#HeterogeneousMaterials",
+        "#ComputationalMaterials"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-31-arxiv-a_generative_algorithm_for_atomically_heterogeneous_materials",
+      "paper_title": "A generative algorithm for atomically heterogeneous materials",
+      "paper_date": "2026-12-31",
+      "paper_category": "Materials Discovery",
+      "generated_at": "2027-01-02T17:15:07",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-31-arxiv-the_materials_scientist_agent_reinforcement_learning_for_crystal_discovery",
+    "arxiv_id": "2612.50434v1",
+    "date": "2026-12-31",
+    "title": "The Materials Scientist Agent: Reinforcement Learning for Crystal Discovery",
+    "authors": "Alfonso Amayuelas, Andy Xu, Shuyi Jia, Stephen D. Wilson, William Yang Wang",
+    "abstract": "Discovering new inorganic crystals can be seen as a search problem, where the evaluation reveals if a candidate is stable, but not how to improve it. For this purpose, we develop an LLM-based agent and train a 4B model to do targeted materials search. We give the model computational tools, have it propose candidates in a Wyckoff representation, check their novelty, and evaluate their stability and properties over multiple turns. To stop the agent from resubmitting one good material, we score a group of attempts together and split credit between repeated structures. We evaluate on in-domain compositions from MP-20, out-of-domain from WBM, and band-gap targets, judging every structure with held-out MLIPs. Reinforcement learning nearly doubles the rate of stable, unique, and novel (S.U.N.) structures over supervised fine-tuning, on known and unknown compositions, and the resulting 4B agent outperforms GLM-5.3 Flash and nearly matches Gemini 3.1 Pro, the teacher model. For band-gap targets, it finds up to $7\\times$ more S.U.N. wide-gap materials than a state-of-the-art language model for crystal generation. With Gemini 4 Argon as the teacher, the same model surpasses Gemini 3.1 Pro on composition-conditioned tasks. We also show how the agent can be used to search for lead-free perovskites for solar cells.",
+    "category": "Crystal and Structure",
+    "source": "arXiv",
+    "published": "2026-12-31T13:05:57Z",
+    "updated": "2026-12-31T13:05:57Z",
+    "primary_category": "cs.LG",
+    "categories": [
+      "cs.LG",
       "cs.AI"
     ],
     "links": [
       {
         "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.50691v1"
+        "url": "https://arxiv.org/abs/2612.50434v1"
       },
       {
         "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.50691v1"
+        "url": "https://arxiv.org/pdf/2612.50434v1"
       }
     ],
     "score": 72,
     "infographic": {
-      "key_insight": "Agent-Driven Lab gives AI agents a shared interface to simulated and physical instruments, allowing laboratory feedback to guide simulator recalibration and protocol revision.",
-      "engineering_relevance": "For materials laboratories, this approach could support simulation-first protocol development while retaining physical measurements as the test of experimental reliability.",
+      "key_insight": "A reinforcement-trained 4B materials agent nearly doubles stable, unique, and novel crystal discovery versus supervised fine-tuning.",
+      "engineering_relevance": "Tool-guided crystal search could accelerate candidate screening for targeted electronic properties and applications such as lead-free perovskite solar cells.",
       "method": [
-        "Use the same agent code and prompts across simulated and physical instruments.",
-        "Train Qwen3.8-27B on 64 simulated tasks with rewards from instrument readings and action logs.",
-        "Test physical workflows and recalibrate the simulator using laboratory measurements and expert annotations."
+        "Propose crystals in a Wyckoff representation and iteratively evaluate novelty, stability, and properties with computational tools.",
+        "Train with reinforcement learning using group-level scoring that splits credit across repeated structures.",
+        "Condition searches on compositions or band-gap targets."
       ],
-      "evidence_signal": "Across six models and 60 tasks, none scored above zero on five long-horizon, cross-device tasks; separately, reinforcement learning increased mean scores on 16 held-out simulation tasks by 35.9%.",
-      "watch_item": "Physical validation covered only two workflows; the protein assay required simulator recalibration after an initial laboratory failure, and execution still involved limited human assistance.",
+      "evidence_signal": "Evaluation on MP-20 compositions, out-of-domain WBM compositions, and band-gap targets used held-out machine-learning interatomic potentials; the agent found up to 7× more S.U.N. wide-gap materials than a state-of-the-art crystal-generation language model.",
+      "watch_item": "Computational screening does not establish experimental synthesizability or device performance.",
       "hashtags": [
-        "#AutonomousLabs",
-        "#ScientificAI",
-        "#MaterialsScience",
-        "#SimToReal",
-        "#ExperimentalValidation"
+        "#AIForScience",
+        "#MaterialsDiscovery",
+        "#ReinforcementLearning",
+        "#CrystalDiscovery",
+        "#MaterialsEngineering"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
-      "paper_id": "2026-12-31-arxiv-verifiable_autonomous_experimentation_across_virtual_and_physical_laboratories",
-      "paper_title": "Verifiable autonomous experimentation across virtual and physical laboratories",
+      "paper_id": "2026-12-31-arxiv-the_materials_scientist_agent_reinforcement_learning_for_crystal_discovery",
+      "paper_title": "The Materials Scientist Agent: Reinforcement Learning for Crystal Discovery",
       "paper_date": "2026-12-31",
-      "paper_category": "Microstructure",
-      "generated_at": "2027-01-01T18:43:34",
+      "paper_category": "Crystal and Structure",
+      "generated_at": "2027-01-02T17:15:08",
       "generator": "openai"
     }
   },
   {
-    "id": "2026-12-29-arxiv-benchmarks_skills_and_workflows_agentic_ai_for_materials_simulations",
-    "arxiv_id": "2612.47202v1",
-    "date": "2026-12-29",
-    "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
-    "authors": "Guoyuan Liu, Aleksandr Poliukhin, Junfeng Qiao, Nicola Marzari",
-    "abstract": "Artificial intelligence (AI) agents can now autonomously perform tasks of varying complexity, from advanced software engineering tasks to frontier mathematical problems. We assess the capabilities needed in computational condensed-matter physics and materials science, with the goal of predicting material properties from first principles and ultimately launching autonomous materials discovery campaigns. We underscore the need for dedicated benchmarks that test agents' limits in both routine and advanced simulations and introduce one that measures how accurately and efficiently agents calculate electronic band structures and phonon frequencies. To help agents choose simulation parameters and coordinate multiple steps without additional reinforcement learning, we provide domain-specific skills and executable recipes from a conventional workflow engine. We find that agents can already estimate many properties with high accuracy, whereas the efficiency of these calculations still requires improvement for application in frontier materials simulations.",
+    "id": "2026-12-31-arxiv-direct_generation_of_stable_catalyst_surfaces_from_target_reaction_energetics",
+    "arxiv_id": "2612.50338v1",
+    "date": "2026-12-31",
+    "title": "Direct generation of stable catalyst surfaces from target reaction energetics",
+    "authors": "Junho Yang, Sihyun Joo, Jaejung Park, Bumsoo Park, Seungchul Lee, Yeon Sik Jung",
+    "abstract": "Computational catalyst discovery still relies on screening predefined structures. Generative models could accelerate this search by designing catalyst surfaces from target reaction energetics. For multistep reactions, however, a central challenge is to generate surfaces that simultaneously match target free energies for all intermediates while ensuring bulk and surface stability. Here we introduce SCALAR, combining a conditional latent diffusion model trained on 2.36 million surfaces with reinforcement learning to jointly optimize stability and reaction energetics. SCALAR was applied to four electrochemical reactions, including oxygen evolution and reduction. For these two reactions, 61.8% and 90.2% of generated surfaces were stable with lower predicted overpotentials than commercial RuO$_2$ and Pt, respectively. Stable surfaces predicted to overcome the 0.37 V scaling limit were up to 200 times as frequent as in training data. SCALAR thus directly generates stable catalyst candidates from target reaction energetics, offering an efficient alternative to screening for practical catalyst discovery.",
     "category": "Materials Discovery",
     "source": "arXiv",
-    "published": "2026-12-29T12:28:29Z",
-    "updated": "2026-12-29T12:28:29Z",
-    "primary_category": "cs.AI",
+    "published": "2026-12-31T12:09:39Z",
+    "updated": "2026-12-31T12:09:39Z",
+    "primary_category": "cond-mat.mtrl-sci",
     "categories": [
-      "cs.AI",
+      "cond-mat.mtrl-sci",
+      "cs.LG"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.50338v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.50338v1"
+      }
+    ],
+    "score": 70,
+    "infographic": {
+      "key_insight": "SCALAR generates stable catalyst surface candidates conditioned on target reaction energetics, offering an alternative to screening predefined structures.",
+      "engineering_relevance": "Jointly optimizing stability and multistep reaction energetics could accelerate the discovery of practical electrochemical catalysts.",
+      "method": [
+        "Train a conditional latent diffusion model on 2.36 million surfaces.",
+        "Use reinforcement learning to jointly optimize stability and reaction energetics.",
+        "Evaluate generated candidates across four electrochemical reactions."
+      ],
+      "evidence_signal": "For oxygen evolution and reduction, respectively, 61.8% and 90.2% of generated surfaces were stable with lower predicted overpotentials than RuO₂ and Pt; stable candidates predicted to beat the 0.37 V scaling limit appeared up to 200 times as frequently as in training data.",
+      "watch_item": "Predicted stability and overpotential require experimental validation, including whether generated surfaces can be synthesized and remain stable under operating conditions.",
+      "hashtags": [
+        "#AIMaterials",
+        "#CatalystDiscovery",
+        "#GenerativeAI",
+        "#Electrocatalysis",
+        "#MaterialsEngineering"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-31-arxiv-direct_generation_of_stable_catalyst_surfaces_from_target_reaction_energetics",
+      "paper_title": "Direct generation of stable catalyst surfaces from target reaction energetics",
+      "paper_date": "2026-12-31",
+      "paper_category": "Materials Discovery",
+      "generated_at": "2027-01-02T17:15:10",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-30-arxiv-maglm_a_domain_adapted_large_language_model_framework_for_magnetic_property_prediction_and",
+    "arxiv_id": "2612.47541v1",
+    "date": "2026-12-30",
+    "title": "MagLM: A Domain-Adapted Large Language Model Framework for Magnetic-Property Prediction and Inverse Design",
+    "authors": "Aditya Chopra, Nikolai Silkin, Ajay Kumar, Yaroslav Mudryk, Anis Biswas, Prashant Singh",
+    "abstract": "Predictive design of magnetic materials requires models that connect composition and crystal structure to magnetic performance while accounting for the variability of experimental data. We present MagLM, a domain-adapted framework built on an open-weight large language model, for magnetic-property prediction and inverse design. Four open-weight LLM configurations were evaluated on 22,597 observation-property records, with test partitions grouped by composition and measurement source. On test records yielding valid predictions from both models, multitask fine-tuning reduced mean absolute error (MAE) by 63.6-95.4% relative to the pretrained model. MAEs were 83.15 K for Curie temperature ($R^2 = 0.729$), 22.13 A m$^2$/kg for mass-specific saturation magnetization ($R^2 = 0.584$), and 47.75 kJ/m$^3$ for maximum energy product ($R^2 = 0.570$). Structural conditioning produced no statistically resolved improvement over composition-only specialists, whereas multitask learning lowered the maximum-energy-product MAE by 20 kJ/m$^3$ relative to the structure-enriched specialist (95% CI: 4.45-35.78 kJ/m$^3$). For synthesized Er$_{2-x}$Yb$_x$In ($x = 0, 0.5, 1.0$), predicted Curie temperatures were 54, 18, and 1.7 K, compared with measured values of 47, 16, and 4 K, reproducing the suppression of magnetic ordering with Yb substitution. In inverse design targeting a Curie temperature of 600 K, all evaluated formulas were valid, and 139 of 140 draws satisfied the requested crystal system. MagLM thus provides a framework for quantitative property inference and constrained candidate generation, although phase stability and target-property attainment of generated candidates require independent validation.",
+    "category": "Crystal and Structure",
+    "source": "arXiv",
+    "published": "2026-12-30T01:10:11Z",
+    "updated": "2026-12-30T01:10:11Z",
+    "primary_category": "cond-mat.mtrl-sci",
+    "categories": [
       "cond-mat.mtrl-sci"
     ],
     "links": [
       {
         "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.47202v1"
+        "url": "https://arxiv.org/abs/2612.47541v1"
       },
       {
         "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.47202v1"
+        "url": "https://arxiv.org/pdf/2612.47541v1"
       }
     ],
-    "score": 72,
+    "score": 70,
     "infographic": {
-      "key_insight": "AI agents can estimate many materials properties accurately, but computational efficiency remains a barrier to autonomous materials discovery.",
-      "engineering_relevance": "Domain-specific skills and executable workflow recipes help agents select simulation parameters and coordinate first-principles calculations without additional reinforcement learning.",
+      "key_insight": "Multitask fine-tuning reduced magnetic-property prediction MAE by 63.6–95.4% versus the pretrained LLM on test records where both produced valid predictions.",
+      "engineering_relevance": "MagLM can support magnetic-material screening and generate candidate compositions under crystal-system and target-property constraints.",
       "method": [
-        "Benchmark agents on electronic band structures and phonon frequencies.",
-        "Evaluate calculation accuracy and efficiency.",
-        "Provide domain-specific skills and executable recipes from a conventional workflow engine."
+        "Evaluate four open-weight LLM configurations.",
+        "Compare composition-only, structure-enriched, and multitask fine-tuning.",
+        "Test inverse design targeting a Curie temperature of 600 K."
       ],
-      "evidence_signal": "The abstract reports high accuracy for many property estimates but provides no numerical results or benchmark dataset details.",
-      "watch_item": "Efficiency requires further improvement before agents can support frontier materials simulations.",
+      "evidence_signal": "Using 22,597 observation–property records with composition- and source-grouped test partitions, multitask prediction achieved MAEs of 83.15 K for Curie temperature, 22.13 A·m²/kg for saturation magnetization, and 47.75 kJ/m³ for maximum energy product.",
+      "watch_item": "Generated candidates require independent validation of phase stability and target-property attainment; valid formulas and crystal-system compliance do not establish either.",
       "hashtags": [
-        "#AgenticAI",
-        "#MaterialsDiscovery",
-        "#FirstPrinciples",
-        "#ComputationalMaterials",
-        "#ScientificWorkflows"
+        "#MaterialsInformatics",
+        "#MagneticMaterials",
+        "#LargeLanguageModels",
+        "#InverseDesign",
+        "#AIForScience"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
-      "paper_id": "2026-12-29-arxiv-benchmarks_skills_and_workflows_agentic_ai_for_materials_simulations",
-      "paper_title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
-      "paper_date": "2026-12-29",
-      "paper_category": "Materials Discovery",
-      "generated_at": "2027-01-01T18:43:36",
+      "paper_id": "2026-12-30-arxiv-maglm_a_domain_adapted_large_language_model_framework_for_magnetic_property_prediction_and",
+      "paper_title": "MagLM: A Domain-Adapted Large Language Model Framework for Magnetic-Property Prediction and Inverse Design",
+      "paper_date": "2026-12-30",
+      "paper_category": "Crystal and Structure",
+      "generated_at": "2027-01-02T17:15:13",
       "generator": "openai"
     }
   },
@@ -565,15 +459,15 @@
     ],
     "score": 70,
     "infographic": {
-      "key_insight": "Reliable superconducting transition-temperature labels and compact physics-informed descriptors improve machine-learning predictions of Tc.",
-      "engineering_relevance": "Prioritize experimental-label audits and physically meaningful features when building predictive tools for superconducting materials.",
+      "key_insight": "Reliable transition-temperature labels and compact physics-informed descriptors improve machine-learning predictions of superconducting Tc.",
+      "engineering_relevance": "Materials-screening pipelines can improve predictive accuracy by auditing ambiguous labels and adding physical descriptors derived from existing data.",
       "method": [
-        "Audit ambiguous Tc = 0 entries in a SuperCon-derived dataset.",
-        "Develop 51 magnetic, electronic, and structural descriptors, estimating parent-material electronic properties from existing Materials Project data.",
-        "Compare feature representations across tree ensembles and graph neural networks using chemical-system-grouped cross-validation."
+        "Audit ambiguous Tc = 0 entries, resolving 3,236 of 3,966 records.",
+        "Develop 51 physics-informed magnetic, electronic, and structural (PIMES) features, using available Materials Project parent data without new first-principles calculations.",
+        "Compare feature representations and five models using cross-validation grouped by chemical system."
       ],
-      "evidence_signal": "The audit resolved 3,236 of 3,966 ambiguous entries; on the same 7,935 verified compounds, curation reduced mean squared logarithmic error by about one-third, while adding physics-informed descriptors lowered mean test error by 1.4–8.5% across five models.",
-      "watch_item": "Some ambiguous labels remain unresolved, and parent-material electronic estimates may not fully represent doped compounds.",
+      "evidence_signal": "On the same 7,935 verified compounds, label curation reduced mean squared logarithmic error by about one-third; adding PIMES reduced mean test error by 1.4–8.5% across five models.",
+      "watch_item": "Parent-based estimates may not capture doped-material electronic structure, and some ambiguous zero-temperature labels remain unresolved.",
       "hashtags": [
         "#AIMaterials",
         "#Superconductivity",
@@ -587,7 +481,167 @@
       "paper_title": "How Training Labels and Physical Descriptors Shape Predictions of Superconducting Transition Temperatures",
       "paper_date": "2026-12-29",
       "paper_category": "Property Prediction",
-      "generated_at": "2027-01-01T18:43:38",
+      "generated_at": "2027-01-02T17:15:15",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-31-arxiv-verifiable_autonomous_experimentation_across_virtual_and_physical_laboratories",
+    "arxiv_id": "2612.50691v1",
+    "date": "2026-12-31",
+    "title": "Verifiable autonomous experimentation across virtual and physical laboratories",
+    "authors": "Weiyi Lin, Kewei Sun, Zenan Meng, Qingteng Chen, Ding Pan, Jiaxin Li",
+    "abstract": "Scientific agents can design experiments in simulation, but their decisions must also be tested against measurements from physical instruments. We present Agent-Driven Lab (ADL), a platform that gives agents a common interface to simulated and physical instruments. Agents can refine protocols in simulation and execute them in the laboratory without changing their code or prompts. We evaluated six models on 60 tasks spanning biology, chemistry, materials science and physics. The models generally performed well on predefined workflows but struggled with iterative exploration guided by experimental feedback. None scored above zero on any of five long-horizon, cross-device tasks. In a separate study, we trained Qwen3.8-27B with reinforcement learning on 64 simulated single-instrument tasks using rewards derived from raw instrument readings and action logs. Its mean score on 16 held-out simulation tasks increased by 35.9%, with gains on 7 of 11 tasks involving instrument categories absent from training. We also tested Qwen4-Max in two physical laboratory workflows. The agent completed nanopore sequencing library loading and operated the sequencing software in both simulation and the laboratory. In a single-sample protein assay, the agent earned full marks in simulation but failed its first physical run. After we recalibrated the simulator using laboratory measurements and expert annotations, the agent revised its protocol in simulation and measured the sample's protein concentration in a second physical run. Human assistance during execution was limited to plate transfers and on-site checks. These results illustrate how physical measurements can reveal gaps in simulation and guide subsequent evaluation of scientific agents.",
+    "category": "Microstructure",
+    "source": "arXiv",
+    "published": "2026-12-31T15:23:52Z",
+    "updated": "2026-12-31T15:23:52Z",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.50691v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.50691v1"
+      }
+    ],
+    "score": 67,
+    "infographic": {
+      "key_insight": "Agent-Driven Lab gives AI agents a shared interface to simulated and physical instruments, allowing laboratory measurements to expose simulation gaps and guide protocol refinement.",
+      "engineering_relevance": "For materials and microstructure laboratories, this approach could support reusable automation workflows, but reliable deployment requires physical validation and simulator calibration.",
+      "method": [
+        "Use the same agent code and prompts across simulated and physical instruments.",
+        "Train Qwen3.8-27B on 64 simulated single-instrument tasks using rewards from instrument readings and action logs.",
+        "Test physical workflows and recalibrate simulation using laboratory measurements and expert annotations."
+      ],
+      "evidence_signal": "Six models were evaluated on 60 multidisciplinary tasks; reinforcement learning improved mean held-out simulation scores by 35.9%, but no model scored above zero on any of five long-horizon, cross-device tasks.",
+      "watch_item": "Physical testing covered only two workflows, and the protein assay required simulator recalibration after an initial failure; broader materials-laboratory reliability remains unestablished.",
+      "hashtags": [
+        "#AutonomousLabs",
+        "#MaterialsScience",
+        "#ScientificAgents",
+        "#SimToReal",
+        "#LabAutomation"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-31-arxiv-verifiable_autonomous_experimentation_across_virtual_and_physical_laboratories",
+      "paper_title": "Verifiable autonomous experimentation across virtual and physical laboratories",
+      "paper_date": "2026-12-31",
+      "paper_category": "Microstructure",
+      "generated_at": "2027-01-02T17:15:17",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-29-arxiv-benchmarks_skills_and_workflows_agentic_ai_for_materials_simulations",
+    "arxiv_id": "2612.47202v1",
+    "date": "2026-12-29",
+    "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+    "authors": "Guoyuan Liu, Aleksandr Poliukhin, Junfeng Qiao, Nicola Marzari",
+    "abstract": "Artificial intelligence (AI) agents can now autonomously perform tasks of varying complexity, from advanced software engineering tasks to frontier mathematical problems. We assess the capabilities needed in computational condensed-matter physics and materials science, with the goal of predicting material properties from first principles and ultimately launching autonomous materials discovery campaigns. We underscore the need for dedicated benchmarks that test agents' limits in both routine and advanced simulations and introduce one that measures how accurately and efficiently agents calculate electronic band structures and phonon frequencies. To help agents choose simulation parameters and coordinate multiple steps without additional reinforcement learning, we provide domain-specific skills and executable recipes from a conventional workflow engine. We find that agents can already estimate many properties with high accuracy, whereas the efficiency of these calculations still requires improvement for application in frontier materials simulations.",
+    "category": "Materials Discovery",
+    "source": "arXiv",
+    "published": "2026-12-29T12:28:29Z",
+    "updated": "2026-12-29T12:28:29Z",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI",
+      "cond-mat.mtrl-sci"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.47202v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.47202v1"
+      }
+    ],
+    "score": 67,
+    "infographic": {
+      "key_insight": "AI agents can already estimate many materials properties accurately, but simulation efficiency remains a key bottleneck.",
+      "engineering_relevance": "Domain-specific skills and executable workflows help agents automate first-principles simulations without additional reinforcement learning.",
+      "method": [
+        "Benchmark accuracy and efficiency for electronic band structures and phonon frequencies.",
+        "Provide domain-specific skills for selecting simulation parameters.",
+        "Supply executable recipes from a conventional workflow engine to coordinate multistep calculations."
+      ],
+      "evidence_signal": "The abstract reports high accuracy for many property estimates but provides no quantitative scores or efficiency measurements.",
+      "watch_item": "Computational efficiency needs improvement before agents can support demanding frontier materials simulations.",
+      "hashtags": [
+        "#AgenticAI",
+        "#MaterialsDiscovery",
+        "#FirstPrinciples",
+        "#ScientificWorkflows",
+        "#AIBenchmarks"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-29-arxiv-benchmarks_skills_and_workflows_agentic_ai_for_materials_simulations",
+      "paper_title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+      "paper_date": "2026-12-29",
+      "paper_category": "Materials Discovery",
+      "generated_at": "2027-01-02T17:15:19",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-31-arxiv-prayoga_an_open_reproducible_web_platform_from_density_functional_theory_and_phonons_to_be",
+    "arxiv_id": "2612.51106v1",
+    "date": "2026-12-31",
+    "title": "PRAYOGA: an open, reproducible web platform from density functional theory and phonons to Berry-phase and transport properties",
+    "authors": "Sundeep Kapila, Bhaskaran Muralidharan",
+    "abstract": "PRAYOGA is an open-source web platform that takes a material from a density functional theory (DFT) calculation to its phonons and to Berry-phase and transport properties, a chain of codes whose separate inputs, conventions and failure modes make results hard to reproduce and to teach. It runs on a shared server or on the user's own hardware: Quantum ESPRESSO band structures, relaxations and phonons (by density functional perturbation theory or by finite displacements with phonopy), tight-binding models from Slater-Koster fits or Wannier90, and Berry curvature, Chern numbers, anomalous and spin Hall conductivities and Boltzmann transport on interchangeable engines (native, WannierBerri, postw90). Three plain recipe files record every input, so a result can be rerun and checked against stored values. Engines agree to 0.4% or better on the same model; the two phonon methods agree to within 2 cm^-1 once the supercell contains the path's points, and both match experiment for Si and MgO, as DFPT does for Ni and for most modes of Fe. The cross-checks show where method choices change an answer. Classes, assignments and illustrative projects support teaching.",
+    "category": "Crystal and Structure",
+    "source": "arXiv",
+    "published": "2026-12-31T18:37:06Z",
+    "updated": "2026-12-31T18:37:06Z",
+    "primary_category": "cond-mat.mtrl-sci",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.51106v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.51106v1"
+      }
+    ],
+    "score": 65,
+    "infographic": {
+      "key_insight": "PRAYOGA connects DFT, phonons, tight-binding models, and Berry-phase and transport calculations in an open, reproducible web platform.",
+      "engineering_relevance": "Shared-server or local deployment and three plain recipe files help researchers rerun calculations, compare engines, and teach materials simulation workflows.",
+      "method": [
+        "Run Quantum ESPRESSO electronic-structure calculations and phonons using DFPT or phonopy finite displacements.",
+        "Build tight-binding models through Slater–Koster fits or Wannier90.",
+        "Compute Berry-phase and transport properties using native, WannierBerri, or postw90 engines."
+      ],
+      "evidence_signal": "Engines agree within 0.4% on the same model; phonon methods agree within 2 cm⁻¹ when the supercell accommodates the sampled path points, with experimental comparisons for Si, MgO, Ni, and Fe.",
+      "watch_item": "Agreement depends on method and supercell choices; experimental validation does not establish uniform accuracy across all materials or phonon modes.",
+      "hashtags": [
+        "#ComputationalMaterials",
+        "#DensityFunctionalTheory",
+        "#Phonons",
+        "#BerryPhase",
+        "#ReproducibleResearch"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-31-arxiv-prayoga_an_open_reproducible_web_platform_from_density_functional_theory_and_phonons_to_be",
+      "paper_title": "PRAYOGA: an open, reproducible web platform from density functional theory and phonons to Berry-phase and transport properties",
+      "paper_date": "2026-12-31",
+      "paper_category": "Crystal and Structure",
+      "generated_at": "2027-01-02T17:15:21",
       "generator": "openai"
     }
   },
@@ -619,23 +673,23 @@
         "url": "https://arxiv.org/pdf/2612.45901v1"
       }
     ],
-    "score": 70,
+    "score": 65,
     "infographic": {
       "key_insight": "Fast, duplicate-free uniform designs combined with response-aware double sampling improve peptide property prediction, especially for rare extremes, while reducing simulation demand.",
-      "engineering_relevance": "The approach could make peptide screening for drug discovery and materials design more simulation-efficient while improving prediction of extreme properties.",
+      "engineering_relevance": "The approach could make computational screening of peptide drug and materials candidates more efficient by targeting costly simulations toward underrepresented property ranges.",
       "method": [
-        "Construct peptide libraries using fast algebraic uniform designs.",
-        "Use a D1-inclusive warped-quantile second sample to target underrepresented response regions.",
+        "Construct peptide training sets using fast algebraic uniform designs.",
+        "Apply D1-inclusive warped-quantile double sampling to enrich rare response tails.",
         "Evaluate prediction errors, learning curves, and full-library cluster coverage."
       ],
-      "evidence_signal": "Across tetrapeptides and 3.2 million pentapeptides, the abstract reports 33% fewer simulations to match a one-shot tetrapeptide baseline and 30.6–41.4% lower pentapeptide tail RMSE.",
-      "watch_item": "Uniform sampling better preserves global cluster shares, while double sampling enriches extremes; choose the design according to whether exploration or tail prediction is the priority.",
+      "evidence_signal": "Across tetrapeptides and 3.2 million pentapeptides, the abstract reports 33% fewer simulations to match a tetrapeptide AP baseline, 61–73% lower pI-cliff RMSE, and 30.6–41.4% lower pentapeptide tail RMSE.",
+      "watch_item": "Response-tail enrichment changes library representation: double sampling favors extreme clusters, whereas one-shot uniform design better preserves overall cluster shares.",
       "hashtags": [
         "#PeptideDesign",
         "#MaterialsInformatics",
+        "#MachineLearning",
         "#UniformDesign",
-        "#AdaptiveSampling",
-        "#PropertyPrediction"
+        "#AdaptiveSampling"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -643,7 +697,7 @@
       "paper_title": "Fast Algebraic Uniform Design and Data-Driven Inverse-Response Double Sampling for Tetrapeptide and Pentapeptide Property Prediction",
       "paper_date": "2026-12-29",
       "paper_category": "Property Prediction",
-      "generated_at": "2027-01-01T18:43:39",
+      "generated_at": "2027-01-02T17:15:23",
       "generator": "openai"
     }
   },
@@ -672,23 +726,23 @@
         "url": "https://arxiv.org/pdf/2612.44685v1"
       }
     ],
-    "score": 69,
+    "score": 64,
     "infographic": {
-      "key_insight": "ShiftMind combines a frozen molecular specialist with a reasoning language model to identify structures from NMR spectra, including answers overlooked by the specialist.",
-      "engineering_relevance": "This dual-system approach could help chemists evaluate candidate structures and request missing evidence during NMR-based molecular identification.",
+      "key_insight": "ShiftMind combines a frozen NMR specialist with RL-trained language-model reasoning, achieving Top-1 accuracy that exceeds the specialist’s top-20 coverage by 4.01 percentage points on Spectune-524.",
+      "engineering_relevance": "The approach could assist molecular characterization by ranking candidate structures, requesting missing evidence, and recovering overlooked molecules.",
       "method": [
-        "A frozen specialist proposes candidates; a reasoning language model verifies and revises them.",
-        "Dual-reward reinforcement learning rewards correct identification and recovery when no specialist call ranks the answer first.",
-        "Evidence-based curriculum training and alignment RL teach evidence requests and ranking explanations."
+        "A frozen specialist proposes structures; a reasoning language model verifies and revises them.",
+        "Dual rewards credit correct identification and add a bonus when every specialist call ranks another molecule first.",
+        "Curriculum-based mixed RL and alignment RL train evidence requests and ranking explanations."
       ],
-      "evidence_signal": "Using 23,808 bilingual question pairs derived from 400,613 molecular records, ShiftMind-176B achieves 91.41% Top-1 accuracy on Spectune-524 and 90.20% on FairNMR-500 with formula; on Spectune-524, it exceeds specialist top-20 coverage by 4.01 percentage points.",
-      "watch_item": "The abstract does not establish performance on prospective laboratory spectra or quantify the inference cost of recursive self-improvement.",
+      "evidence_signal": "From 400,613 molecular records, the authors construct 23,808 bilingual question pairs; ShiftMind-176B reports Top-1 accuracies of 91.41% on Spectune-524 and 90.20% on FairNMR-500 with formula evidence.",
+      "watch_item": "Robustness to noisy experimental spectra and generalization beyond NMR are not established by the abstract.",
       "hashtags": [
-        "#AIForScience",
         "#NMR",
         "#StructureElucidation",
         "#ReinforcementLearning",
-        "#ScientificAgents"
+        "#ScientificAI",
+        "#ComputationalChemistry"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -696,7 +750,7 @@
       "paper_title": "ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation",
       "paper_date": "2026-12-28",
       "paper_category": "Crystal and Structure",
-      "generated_at": "2027-01-01T18:43:41",
+      "generated_at": "2027-01-02T17:15:27",
       "generator": "openai"
     }
   },
@@ -726,19 +780,19 @@
         "url": "https://arxiv.org/pdf/2612.50927v1"
       }
     ],
-    "score": 68,
+    "score": 63,
     "infographic": {
-      "key_insight": "UniQSENet learns a many-body self-energy operator across crystals to predict GW-level quasiparticle electronic structure at a computational cost comparable to semilocal DFT.",
-      "engineering_relevance": "The model enables large-scale screening for semiconductor gaps and carrier properties that semilocal DFT may mispredict.",
+      "key_insight": "UniQSENet learns the GW many-body self-energy operator to predict quasiparticle electronic structure at a computational cost comparable to semilocal DFT.",
+      "engineering_relevance": "The model enables large-scale screening for semiconductor gaps and carrier properties that semilocal DFT can misestimate or miss.",
       "method": [
         "Learn real-space GW self-energies using the one-particle density matrix.",
-        "Refine with a static correction jointly constrained by self-energies and quasiparticle energies.",
+        "Refine predictions with a static correction constrained by self-energies and quasiparticle energies.",
         "Use learned features and wavefunctions for low-rank adaptive quadrature without material-specific tuning."
       ],
-      "evidence_signal": "The dataset spans 17,169 crystals and 64 elements; evaluation on 1,062 unseen crystals yields 81.2 meV quasiparticle-energy MAE, with 112.3 meV band-gap MAE for 363 DFT-identified semiconductors.",
-      "watch_item": "Predictions target one-shot GW rather than experimental truth; screening validation confirmed band separation at selected wavevectors, not necessarily a full fundamental gap.",
+      "evidence_signal": "Trained on a GW dataset covering 17,169 crystals and 64 elements, the model achieved 81.2 meV quasiparticle-energy MAE across 1,062 unseen crystals and 112.3 meV band-gap MAE for 363 DFT-identified semiconductors.",
+      "watch_item": "Screening validation confirmed band separation at predicted band-edge wavevectors in 44 of 47 candidates, but this alone does not establish a positive global band gap.",
       "hashtags": [
-        "#AIMaterials",
+        "#AIforMaterials",
         "#Quasiparticles",
         "#GWApproximation",
         "#ElectronicStructure",
@@ -750,7 +804,7 @@
       "paper_title": "A universal model for quasiparticle electronic structure",
       "paper_date": "2026-12-31",
       "paper_category": "Crystal and Structure",
-      "generated_at": "2027-01-01T18:43:43",
+      "generated_at": "2027-01-02T17:15:28",
       "generator": "openai"
     }
   },
@@ -779,23 +833,23 @@
         "url": "https://arxiv.org/pdf/2612.49901v1"
       }
     ],
-    "score": 66,
+    "score": 61,
     "infographic": {
-      "key_insight": "Symmetry-controlled nonlinear optical signatures distinguish AA from 3R MoS₂ bilayers, even though their normal-incidence second harmonic generation patterns are identical.",
-      "engineering_relevance": "These signatures could enable complementary optical identification of bilayer stacking for optoelectronic material characterization.",
+      "key_insight": "Symmetry-controlled nonlinear optical responses distinguish AA from 3R MoS₂ bilayers even though their normal-incidence second-harmonic generation patterns are identical.",
+      "engineering_relevance": "These optical signatures could complement electron diffraction and microscopy for identifying stacking in bilayer MoS₂ devices.",
       "method": [
-        "Ab initio density functional theory calculations",
-        "Symmetry analysis of second-order optical responses",
-        "Comparison of AA, 3R and monolayer MoS₂"
+        "Combine ab initio density functional theory with symmetry analysis.",
+        "Compare second-harmonic generation, shift currents, and injection currents across AA, 3R, and monolayer MoS₂.",
+        "Identify stacking-dependent signatures under normal and oblique illumination."
       ],
-      "evidence_signal": "Calculations predict a 3R vertical shift-current conductivity at 532 nm more than ten times a model estimate, while the calculated in-plane SHG two-photon resonance matches experiment without an energy shift.",
+      "evidence_signal": "At 532 nm, the calculated 3R vertical shift-current conductivity exceeds a model estimate by more than tenfold, while the calculated SHG two-photon resonance matches experiment without an energy shift.",
       "watch_item": "Oblique-incidence SHG signatures depend on wavelength, so stacking identification requires controlled illumination geometry and spectral selection.",
       "hashtags": [
         "#MoS2",
+        "#StackingOrder",
         "#NonlinearOptics",
-        "#StackingSymmetry",
-        "#FirstPrinciples",
-        "#Optoelectronics"
+        "#DensityFunctionalTheory",
+        "#MaterialsCharacterization"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -803,7 +857,7 @@
       "paper_title": "Nonlinear Optical Hallmarks of Layer-Stacking in MoS$_2$ Bilayers",
       "paper_date": "2026-12-31",
       "paper_category": "Crystal and Structure",
-      "generated_at": "2027-01-01T18:43:45",
+      "generated_at": "2027-01-02T17:15:30",
       "generator": "openai"
     }
   },
@@ -832,22 +886,22 @@
         "url": "https://arxiv.org/pdf/2612.46237v1"
       }
     ],
-    "score": 66,
+    "score": 61,
     "infographic": {
-      "key_insight": "DPA4-OpenMD enables accurate, efficient finite-temperature molecular dynamics across diverse materials using a universal machine-learning interatomic potential.",
-      "engineering_relevance": "The model supports screening thermal-management materials and, after fine-tuning, probing lithium transport in solid electrolytes.",
+      "key_insight": "DPA4-OpenMD generally matches or outperforms tested universal potentials for finite-temperature materials simulations, using 97% fewer training configurations than OMat24.",
+      "engineering_relevance": "It enables thermal-management and electrolyte studies, identifying tantalum as the most effective of five tested scandium-nitride dopants for lowering lattice thermal conductivity.",
       "method": [
-        "Build OpenMD from diverse crystals and molecular dynamics configurations spanning 83 elements, 50–4000 K and 0–10 GPa.",
-        "Train DPA4-OpenMD on 3.1 million density-functional-theory-labeled configurations.",
-        "Evaluate materials properties, benchmark GPU throughput and apply the model to alloy screening and lithium diffusion."
+        "Assemble diverse crystals and molecular-dynamics snapshots spanning 83 elements, 50–4000 K and 0–10 GPa.",
+        "Train a universal machine-learning interatomic potential on 3.1 million DFT-labeled configurations.",
+        "Evaluate defect energetics, solid–solid phase transitions, melting points and lattice thermal conductivity."
       ],
-      "evidence_signal": "With 97% fewer training configurations than OMat24, DPA4-OpenMD generally matches or outperforms tested alternatives on materials-property benchmarks and delivers 4.3–19.5× their estimated saturated throughput on a single GPU.",
-      "watch_item": "Validate accuracy for each target chemistry and operating regime; the reported room-temperature lithium-diffusion results required fine-tuning.",
+      "evidence_signal": "On one GPU, DPA4-OpenMD achieves 4.3–19.5× the estimated saturated throughput of MACE-OMat, PET-MAD and MatterSim while accommodating at least twice as many atoms.",
+      "watch_item": "Room-temperature lithium self-diffusion predictions used a fine-tuned model, so equivalent accuracy without fine-tuning should not be assumed.",
       "hashtags": [
-        "#AIMaterials",
+        "#AIforMaterials",
         "#MolecularDynamics",
         "#MachineLearningPotentials",
-        "#ThermalConductivity",
+        "#ThermalTransport",
         "#SolidElectrolytes"
       ],
       "model": "gpt-6.1-sol",
@@ -856,7 +910,7 @@
       "paper_title": "Accurate and efficient finite-temperature molecular dynamics across materials with a universal interatomic potential",
       "paper_date": "2026-12-29",
       "paper_category": "Crystal and Structure",
-      "generated_at": "2027-01-01T18:43:46",
+      "generated_at": "2027-01-02T17:15:35",
       "generator": "openai"
     }
   },
@@ -885,23 +939,23 @@
         "url": "https://arxiv.org/pdf/2612.46209v1"
       }
     ],
-    "score": 66,
+    "score": 61,
     "infographic": {
-      "key_insight": "Wireless AI4Science proposes using LLM agents both to study wireless systems and to turn wireless networks into instruments for scientific discovery.",
-      "engineering_relevance": "The paradigm could support wireless engineering and distributed physical-world experimentation, but the abstract does not establish a materials-discovery application.",
+      "key_insight": "Wireless AI4Science positions wireless systems both as subjects of AI-assisted research and as instruments for scientific discovery.",
+      "engineering_relevance": "LLM agents could connect wireless modeling and design with distributed sensing and edge computing to support physical-world experiments.",
       "method": [
-        "Use LLM agents to propose hypotheses, prove theorems, and design experiments on wireless systems.",
-        "Exploit wireless sensing and edge computing to conduct physical-world experiments.",
-        "Illustrate both directions with representative examples and identify open challenges."
+        "Define two complementary directions: science of and science through wireless systems.",
+        "Use LLM agents for hypothesis generation, theorem proving, and experimental design and execution.",
+        "Illustrate applications spanning channel modeling, information theory, signal processing, and hardware."
       ],
-      "evidence_signal": "The abstract describes a conceptual framework and representative examples, without reporting datasets, quantitative benchmarks, or experimental results.",
-      "watch_item": "Agent-generated hypotheses, proofs, and experimental actions require independent validation before deployment.",
+      "evidence_signal": "The abstract describes a conceptual framework and representative examples, but reports no datasets, quantitative benchmarks, or measured performance gains.",
+      "watch_item": "Agent-generated claims and autonomous physical experiments require independent validation and operational safeguards.",
       "hashtags": [
         "#WirelessAI4Science",
         "#LLMAgents",
-        "#WirelessResearch",
-        "#DistributedSensing",
-        "#EdgeComputing"
+        "#WirelessSystems",
+        "#EdgeComputing",
+        "#ScientificDiscovery"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -909,21 +963,21 @@
       "paper_title": "Wireless AI for Science: Toward a New Paradigm for Wireless Research",
       "paper_date": "2026-12-29",
       "paper_category": "Materials Discovery",
-      "generated_at": "2027-01-01T18:43:48",
+      "generated_at": "2027-01-02T17:15:37",
       "generator": "openai"
     }
   },
   {
-    "id": "2026-12-31-arxiv-prayoga_an_open_reproducible_web_platform_from_density_functional_theory_and_phonons_to_be",
-    "arxiv_id": "2612.51106v1",
+    "id": "2026-12-31-arxiv-flexible_pvdf_basn_0_05_ti_0_95_o_3_composites_for_integrated_energy_storage_harvesting_an",
+    "arxiv_id": "2612.51056v1",
     "date": "2026-12-31",
-    "title": "PRAYOGA: an open, reproducible web platform from density functional theory and phonons to Berry-phase and transport properties",
-    "authors": "Sundeep Kapila, Bhaskaran Muralidharan",
-    "abstract": "PRAYOGA is an open-source web platform that takes a material from a density functional theory (DFT) calculation to its phonons and to Berry-phase and transport properties, a chain of codes whose separate inputs, conventions and failure modes make results hard to reproduce and to teach. It runs on a shared server or on the user's own hardware: Quantum ESPRESSO band structures, relaxations and phonons (by density functional perturbation theory or by finite displacements with phonopy), tight-binding models from Slater-Koster fits or Wannier90, and Berry curvature, Chern numbers, anomalous and spin Hall conductivities and Boltzmann transport on interchangeable engines (native, WannierBerri, postw90). Three plain recipe files record every input, so a result can be rerun and checked against stored values. Engines agree to 0.4% or better on the same model; the two phonon methods agree to within 2 cm^-1 once the supercell contains the path's points, and both match experiment for Si and MgO, as DFPT does for Ni and for most modes of Fe. The cross-checks show where method choices change an answer. Classes, assignments and illustrative projects support teaching.",
-    "category": "Crystal and Structure",
+    "title": "Flexible PVDF-BaSn$_{0.05}$Ti$_{0.95}$O$_{3}$ composites for integrated energy Storage, harvesting, and sensing",
+    "authors": "Subhasis Sarangi, Saurabh Kumar Mishra, Archana Hota, Amritendu Roy, P. M. Sarun",
+    "abstract": "In this work, flexible PVDF--BaSn$_{0.05}$Ti$_{0.95}$O$_{3}$ (PVDF--BST) composites were prepared by the solution casting method. The phase purity of BST and the development of composite films containing both PVDF and BST phases are confirmed by XRD analysis. The lattice vibrations of the filler BST are confirmed by Raman spectroscopy. FESEM analysis shows well--defined grains at higher filler loadings. FTIR analysis reveals a systematic enhancement of the electroactive {$β$}--phase from {\\textasciitilde} 75 \\% to {\\textasciitilde} 90 \\% with the incorporation of BST filler. Dielectric analysis confirms an increase in dielectric constant with controlled dielectric loss, while electrical analysis provides insight into charge transport and relaxation mechanisms. The d$_{33}$--coefficient increases from {\\textasciitilde} 3 pC/N to {\\textasciitilde} 13 pC/N with increasing BST, indicating a stronger electromechanical coupling of PVDF--25 wt\\% BST. PE--loop reveals a higher remnant polarization and energy storage (W$_{store}$) property of 0.0351 $μ$C/cm$^{2}$ and 12.754 mJ/cm$^{3}$ for PVDF--25 wt\\% BST, respectively. Under load--dependent conditions, PVDF--25 wt\\% BST composites produce an output voltage of 28.18 {\\textpm} 1.47 V and current of 0.406 {\\textpm} 0.034 $μ$A at an ideal resistance of 10 k$Ω$, resulting in a maximum power output of 11.44 {\\textpm} 1.13 $μ$W. Furthermore, finger--tapping generates an open--circuit voltage of {\\textasciitilde} 1.5 V. Energy storage, energy harvesting, and finger--tapping--based biomechanical energy harvesting demonstrate the integrated multifunctionality.",
+    "category": "Microstructure",
     "source": "arXiv",
-    "published": "2026-12-31T18:37:06Z",
-    "updated": "2026-12-31T18:37:06Z",
+    "published": "2026-12-31T18:16:30Z",
+    "updated": "2026-12-31T18:16:30Z",
     "primary_category": "cond-mat.mtrl-sci",
     "categories": [
       "cond-mat.mtrl-sci"
@@ -931,38 +985,38 @@
     "links": [
       {
         "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.51106v1"
+        "url": "https://arxiv.org/abs/2612.51056v1"
       },
       {
         "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.51106v1"
+        "url": "https://arxiv.org/pdf/2612.51056v1"
       }
     ],
-    "score": 65,
+    "score": 60,
     "infographic": {
-      "key_insight": "PRAYOGA connects DFT, phonons, and Berry-phase and transport calculations in an open-source web platform with reproducible, recipe-based workflows.",
-      "engineering_relevance": "Shared-server or local deployment helps researchers and students run, compare, and reproduce materials-property calculations across multiple computational engines.",
+      "key_insight": "Adding BST ceramic filler to flexible PVDF increases its electroactive β-phase content and piezoelectric response, supporting integrated energy storage, harvesting, and sensing.",
+      "engineering_relevance": "The 25 wt% BST composite is a promising flexible material for biomechanical energy harvesters and touch-responsive devices.",
       "method": [
-        "Run Quantum ESPRESSO electronic-structure calculations and phonons via DFPT or finite displacements with phonopy.",
-        "Build tight-binding models using Slater–Koster fits or Wannier90, then compute Berry-phase and transport properties with interchangeable engines.",
-        "Record every input in three plain recipe files for reruns and checks against stored results."
+        "Prepare PVDF–BaSn₀.₀₅Ti₀.₉₅O₃ films by solution casting.",
+        "Characterize phases, microstructure, and molecular vibrations using XRD, FESEM, Raman, and FTIR.",
+        "Evaluate dielectric, polarization, piezoelectric, and mechanical energy-harvesting responses."
       ],
-      "evidence_signal": "On the same model, engines agree within 0.4%; phonon methods agree within 2 cm⁻¹ when the supercell accommodates the sampled path points, with experimental comparisons for Si, MgO, Ni, and Fe.",
-      "watch_item": "Results remain sensitive to method choices and supercell compatibility; agreement across engines does not establish universal accuracy.",
+      "evidence_signal": "The abstract reports β-phase enrichment from approximately 75% to 90%, d₃₃ increasing from approximately 3 to 13 pC/N, and approximately 1.5 V open-circuit output under finger tapping.",
+      "watch_item": "The reported voltage, current, and 10 kΩ load appear inconsistent under Ohm’s law and require clarification before power-output benchmarking.",
       "hashtags": [
-        "#ComputationalMaterials",
-        "#DensityFunctionalTheory",
-        "#Phonons",
-        "#BerryPhase",
-        "#ReproducibleResearch"
+        "#PVDFComposites",
+        "#Microstructure",
+        "#PiezoelectricMaterials",
+        "#EnergyHarvesting",
+        "#FlexibleSensors"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
-      "paper_id": "2026-12-31-arxiv-prayoga_an_open_reproducible_web_platform_from_density_functional_theory_and_phonons_to_be",
-      "paper_title": "PRAYOGA: an open, reproducible web platform from density functional theory and phonons to Berry-phase and transport properties",
+      "paper_id": "2026-12-31-arxiv-flexible_pvdf_basn_0_05_ti_0_95_o_3_composites_for_integrated_energy_storage_harvesting_an",
+      "paper_title": "Flexible PVDF-BaSn$_{0.05}$Ti$_{0.95}$O$_{3}$ composites for integrated energy Storage, harvesting, and sensing",
       "paper_date": "2026-12-31",
-      "paper_category": "Crystal and Structure",
-      "generated_at": "2027-01-01T18:43:49",
+      "paper_category": "Microstructure",
+      "generated_at": "2027-01-02T17:15:40",
       "generator": "openai"
     }
   },
@@ -991,17 +1045,17 @@
         "url": "https://arxiv.org/pdf/2612.47590v1"
       }
     ],
-    "score": 65,
+    "score": 60,
     "infographic": {
-      "key_insight": "Physics-informed, uncertainty-aware machine learning maps magnetocrystalline anisotropy landscapes to prioritize permanent-magnet candidates with chemistry-dependent property trade-offs.",
-      "engineering_relevance": "The workflow narrows large composition spaces to candidates for site-resolved relativistic calculations, supporting more targeted permanent-magnet design.",
+      "key_insight": "Physics-informed, uncertainty-aware machine learning prioritizes permanent-magnet candidates by predicting magnetocrystalline anisotropy and identifying chemistry-dependent property trade-offs.",
+      "engineering_relevance": "The workflow narrows large composition spaces to candidates for costly site-resolved relativistic calculations rather than establishing ready-to-manufacture magnets.",
       "method": [
-        "Curate magnetic compounds with anisotropy, Curie temperature, and saturation magnetization data; refine the cohort through a cross-fitted residual audit.",
-        "Train Extra-Trees/random-forest ensembles with physics-guided descriptors, chemistry-aware validation, and calibrated uncertainty.",
-        "Screen prototype-constrained compositions and use Pareto ranking to balance competing magnetic properties."
+        "Curate magnetic-compound data with Curie temperature and saturation magnetization, then refine the cohort using a cross-fitted residual audit.",
+        "Train Extra-Trees/random-forest models with physics-guided descriptors, chemistry-aware validation, and calibrated uncertainty.",
+        "Screen Fe-Co-X compositions and substitutions using Pareto ranking to balance competing properties."
       ],
-      "evidence_signal": "The abstract reports 1,779 curated compounds, a refined 1,423-compound training cohort, held-out and element-set-grouped evaluation, and screening of 6,888 Fe-Co-X compositions plus 1,740 substitutions, but leaves performance metrics unspecified.",
-      "watch_item": "Predictions are conditional on imposed structural prototypes and do not establish phase stability or synthesizability.",
+      "evidence_signal": "The abstract reports 1,779 curated compounds, a refined 1,423-compound cohort, held-out and element-set-grouped evaluation, and screening of 6,888 compositions plus 1,740 substitutions, but leaves performance metrics unspecified.",
+      "watch_item": "Predictions are conditional on imposed crystal prototypes and do not establish phase stability or synthesizability.",
       "hashtags": [
         "#MaterialsDiscovery",
         "#PermanentMagnets",
@@ -1015,60 +1069,7 @@
       "paper_title": "Learning complex magnetocrystalline anisotropy energy landscapes with physics-informed uncertainty-aware machine learning",
       "paper_date": "2026-12-30",
       "paper_category": "Materials Discovery",
-      "generated_at": "2027-01-01T18:43:51",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-29-arxiv-contact_in_strain_gradient_elasticity_the_rigid_flat_punch_problem",
-    "arxiv_id": "2612.47346v1",
-    "date": "2026-12-29",
-    "title": "Contact in strain gradient elasticity: The rigid flat punch problem",
-    "authors": "P. A. Gourgiotis, Th. Zisis, A. E. Giannakopoulos, H. G. Georgiadis",
-    "abstract": "This work revisits the classical flat-punch indentation problem within the framework of Mindlin's form-II strain-gradient elasticity, uncovering new phenomena driven by the interplay between contact geometry and material length scale. The analysis is carried out under plane strain conditions, and the corresponding mixed boundary value problem is solved using integral equation techniques. Two distinct contact regimes are examined. In the first, assuming full contact beneath the rigid indenter, the pressure distribution exhibits hypersingular behavior with tensile (adhesive-like) tractions near the contact edges. These arise purely from kinematic constraints, without invoking any cohesive law or surface energy. The second regime emerges by relaxing the flatness assumption, allowing for partial separation beneath the punch. In this case, contact is sustained only within a central region, flanked by separation gaps near the edges and balanced by concentrated edge reactions. The resulting pressure is entirely positive and exhibits a classical square-root singularity. Both the contact width and edge forces are shown to depend sensitively on Poisson's ratio and the material length scale. Beyond a critical length, the contact region collapses, and the problem reduces to the superposition of two Flamant-type concentrated contact solutions. These findings reveal a rich class of indentation responses naturally captured by strain gradient elasticity - phenomena inaccessible to classical continuum models. They may have important implications for nano/micro-indentation experiments on materials with pronounced internal length scales, such as polymers, ceramics, composites, cellular solids, masonry, and biological tissues.",
-    "category": "Polymers and Composites",
-    "source": "arXiv",
-    "published": "2026-12-29T20:47:07Z",
-    "updated": "2026-12-29T20:47:07Z",
-    "primary_category": "math-ph",
-    "categories": [
-      "math-ph"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.47346v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.47346v1"
-      }
-    ],
-    "score": 65,
-    "infographic": {
-      "key_insight": "Strain-gradient elasticity predicts two flat-punch contact regimes: full contact with tensile edge tractions, or central contact with edge gaps and concentrated edge reactions.",
-      "engineering_relevance": "Internal material length scales may substantially alter nano/micro-indentation responses in polymers, composites, and other microstructured materials.",
-      "method": [
-        "Model rigid flat-punch indentation using Mindlin form-II strain-gradient elasticity under plane strain.",
-        "Solve the mixed boundary value problem using integral equation techniques.",
-        "Compare enforced full contact with partial separation beneath the punch."
-      ],
-      "evidence_signal": "The analytical results show contact width and edge forces depend on Poisson’s ratio and material length scale, with central contact collapsing beyond a critical length; the abstract reports no experimental validation.",
-      "watch_item": "Singular pressures and concentrated edge reactions require careful numerical treatment and experimental interpretation.",
-      "hashtags": [
-        "#StrainGradientElasticity",
-        "#ContactMechanics",
-        "#MicroIndentation",
-        "#MaterialsModeling",
-        "#ComputationalMechanics"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-29-arxiv-contact_in_strain_gradient_elasticity_the_rigid_flat_punch_problem",
-      "paper_title": "Contact in strain gradient elasticity: The rigid flat punch problem",
-      "paper_date": "2026-12-29",
-      "paper_category": "Polymers and Composites",
-      "generated_at": "2027-01-01T18:43:53",
+      "generated_at": "2027-01-02T17:15:42",
       "generator": "openai"
     }
   }

@@ -1,19 +1,19 @@
 {
-  "key_insight": "ShiftMind combines a frozen molecular specialist with a reasoning language model to identify structures from NMR spectra, including answers overlooked by the specialist.",
-  "engineering_relevance": "This dual-system approach could help chemists evaluate candidate structures and request missing evidence during NMR-based molecular identification.",
+  "key_insight": "ShiftMind combines a frozen NMR specialist with RL-trained language-model reasoning, achieving Top-1 accuracy that exceeds the specialist’s top-20 coverage by 4.01 percentage points on Spectune-524.",
+  "engineering_relevance": "The approach could assist molecular characterization by ranking candidate structures, requesting missing evidence, and recovering overlooked molecules.",
   "method": [
-    "A frozen specialist proposes candidates; a reasoning language model verifies and revises them.",
-    "Dual-reward reinforcement learning rewards correct identification and recovery when no specialist call ranks the answer first.",
-    "Evidence-based curriculum training and alignment RL teach evidence requests and ranking explanations."
+    "A frozen specialist proposes structures; a reasoning language model verifies and revises them.",
+    "Dual rewards credit correct identification and add a bonus when every specialist call ranks another molecule first.",
+    "Curriculum-based mixed RL and alignment RL train evidence requests and ranking explanations."
   ],
-  "evidence_signal": "Using 23,808 bilingual question pairs derived from 400,613 molecular records, ShiftMind-176B achieves 91.41% Top-1 accuracy on Spectune-524 and 90.20% on FairNMR-500 with formula; on Spectune-524, it exceeds specialist top-20 coverage by 4.01 percentage points.",
-  "watch_item": "The abstract does not establish performance on prospective laboratory spectra or quantify the inference cost of recursive self-improvement.",
+  "evidence_signal": "From 400,613 molecular records, the authors construct 23,808 bilingual question pairs; ShiftMind-176B reports Top-1 accuracies of 91.41% on Spectune-524 and 90.20% on FairNMR-500 with formula evidence.",
+  "watch_item": "Robustness to noisy experimental spectra and generalization beyond NMR are not established by the abstract.",
   "hashtags": [
-    "#AIForScience",
     "#NMR",
     "#StructureElucidation",
     "#ReinforcementLearning",
-    "#ScientificAgents"
+    "#ScientificAI",
+    "#ComputationalChemistry"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation",
   "paper_date": "2026-12-28",
   "paper_category": "Crystal and Structure",
-  "generated_at": "2027-01-01T18:43:41",
+  "generated_at": "2027-01-02T17:15:27",
   "generator": "openai"
 }
