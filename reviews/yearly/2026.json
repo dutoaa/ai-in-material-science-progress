@@ -1,0 +1,56 @@
+{
+  "repo_title": "AI in Material Science",
+  "period": "year",
+  "label": "2026",
+  "author": "William Sun with help from OpenAI",
+  "paper_count": 1541,
+  "analysis": {
+    "author": "William Sun with help from OpenAI",
+    "period": "2026",
+    "executive_summary": "The supplied 2026 papers portray AI in materials science moving from isolated property predictors toward integrated, physics-grounded discovery workflows. Generative models increasingly target structures, compositions, adsorption configurations, and microstructures under explicit design objectives, while machine-learning interatomic potentials provide rapid simulation and feedback. Foundation-model adaptation, electronic-structure-aware representations, and improved training data address limitations in transferability and physical fidelity. LLM-based agents extend these capabilities into iterative search, literature extraction, and synthesis planning, although demonstrated autonomy remains task-specific. Open software and reliability-gated workflows indicate growing attention to reproducibility and deployment. This assessment is based on the supplied metadata and frequently truncated abstracts, covering May–December rather than a complete independently verified annual literature survey; reported results should be understood within their stated benchmarks.",
+    "major_themes": [
+      "Physics-grounded inverse design: Diffusion, autoregressive, flow-based, and latent-optimization methods propose candidates conditioned on target properties, with relaxation and physical constraints used to assess feasibility.",
+      "Foundation models with specialized adaptation: Materials-specific backbones, diffusion pretraining, and data-efficient fine-tuning seek transferable representations without eliminating the need for domain-specific validation.",
+      "Neural sampling of disorder: ATLAS and JANUS address difficult equilibrium sampling, extending generative modeling beyond candidate generation toward thermodynamic observables and coupled structural-compositional disorder.",
+      "Closed-loop scientific agents: Systems such as AdsMind, PerovAgent, PolyCoSci, and GBClaw connect language-model planning to simulations, feedback, and iterative revision.",
+      "Richer physical representations: Electronic Hamiltonians, orbital-projected density of states, magnetic configurations, and crystal symmetries broaden what models encode beyond atomic geometry alone.",
+      "Training-data quality and coverage: Synthetic structures, non-equilibrium molecular configurations, and finite-temperature sampling target weaknesses caused by narrow or equilibrium-dominated datasets.",
+      "Experimental interpretation and synthesis: Diffraction analysis, microscopy, and human–LLM synthesis collaboration connect computational proposals with experimentally accessible evidence.",
+      "Infrastructure and trustworthy evaluation: Unified toolkits, provenance tracking, reliability gates, and critical benchmarking receive increasing emphasis alongside predictive accuracy."
+    ],
+    "notable_papers": [
+      "ATLAS: A Foundation Neural Sampler for Amorphous Materials — Introduces an equivariant diffusion sampler trained directly from a target energy function, addressing scarce equilibrium reference data and proposing transfer across system size, temperature, and composition.",
+      "JANUS: A Multi-modal Foundation Neural Sampler for Disordered Materials — Couples continuous and discrete diffusion for structural and compositional sampling. The abstract reports reference-quality equilibrium observables with more than three orders of magnitude fewer energy evaluations on its benchmark systems.",
+      "MatMind: A Structure-Activity Knowledge-Driven Generative Foundation Model for Materials Science — Proposes a shared generative backbone for crystal representation, quantitative prediction, and structure–activity reasoning. Its significance is architectural integration; the supplied excerpt does not establish comparative performance.",
+      "AdsMind: A Physics-Grounded Multi-Agent System for Self-Correcting Discovery of Adsorption Configurations on Heterogeneous Catalyst Surfaces — Uses force-field relaxation feedback to correct agent proposals, reporting search success rates of 100% on AA20 and 98.8% on OCD-GMAE62.",
+      "PerovAgent: Autonomous Ligand Design for Halide Perovskite Nanocrystals — Extends agentic optimization toward testable design principles. Across ten computational campaigns, the abstract reports 19 prospectively supported principles among 35 formulated, without establishing experimental synthesis success.",
+      "High-throughput Discovery of Magnetic Rare Earth Transition Metal Alloys — Combines generative structures, ML-potential screening, and spin-polarized DFT. Approximately 240,000 generated structures yield over 300 candidates within 0.1 eV/atom of the convex hull, including five reported thermodynamically stable phases.",
+      "Finite-Temperature Potential Energy Surfaces for Universal Machine Learning Interatomic Potentials — Targets potential softening through one-shot frozen-phonon configurations and the FiTPES dataset, emphasizing physically relevant training coverage rather than dataset size alone.",
+      "InvDesMobility: a reliability-gated first-principles feedback framework for closed-loop materials discovery — Makes quality control, evidence stratification, and provenance explicit components of automated discovery; the supplied abstract reports 280 quality-control-passed materials from 516 candidates.",
+      "Physics-Guided Crystal Structure Elucidation from Powder X-Ray Diffraction with Universal Machine-Learning Interatomic Potentials — Integrates diffraction constraints, symmetry-aware evolutionary search, and ML-assisted relaxation, recovering 71 of 77 database-derived benchmark structures.",
+      "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery — Introduces CatPass and a dataset of 239,000 periodic transition pathways, extending generative catalyst modeling toward activation barriers through force-informed pathway generation."
+    ],
+    "field_progress": [
+      "Discovery workflows increasingly combine generation, screening, relaxation, and higher-fidelity validation rather than treating candidate proposal as the endpoint.",
+      "Materials modeling broadens from static structures and scalar properties toward finite-temperature behavior, disorder, magnetism, electronic structure, and reaction kinetics.",
+      "Agents demonstrate bounded, feedback-driven scientific tasks, while autonomy taxonomies and reliability gates help distinguish workflow automation from validated discovery.",
+      "MLIP Studio, PaddleMaterials, IANN, and PolyGraphPy address practical fragmentation through shared interfaces, benchmarking, model deployment, and domain-specific workflows.",
+      "Experimental connections become more visible through diffraction-constrained inference and laboratory evaluation of synthesis recipes, although the supplied evidence does not establish broadly autonomous experimental discovery.",
+      "Evaluation becomes more critical: the supplied property-prediction survey highlights inflated performance from redundant random splits and sensitivity of model rankings to benchmark design."
+    ],
+    "open_questions": [
+      "How well do foundation models and generative workflows generalize to genuinely new chemistries, phases, pressures, and temperatures under leakage-resistant evaluation?",
+      "Can computationally promising candidates be synthesized reproducibly while meeting processing, stability, cost, and application-level constraints?",
+      "How should uncertainty and model error propagate through multistage pipelines involving generation, relaxation, property prediction, and agent decisions?",
+      "When do neural samplers reproduce equilibrium distributions and rare-event behavior reliably outside their demonstrated benchmark regimes?",
+      "Can agent-generated design principles survive independent computational checks and prospective experimental tests rather than merely improve a surrogate objective?",
+      "What shared standards should govern provenance, physical units, benchmark splits, computational budgets, and reproducibility across integrated materials-AI systems?"
+    ],
+    "outlook": "The next major gains are likely to come from connecting stronger models with trustworthy scientific workflows rather than scaling generators alone. Priorities include physically representative training data, calibrated uncertainty, adaptive high-fidelity calculations, and prospective experimental validation. LLM agents may be most useful as coordinators of established simulation and analysis tools when their decisions remain auditable and their feedback is quality-controlled. Open infrastructure can make these systems easier to compare and reproduce. Progress should ultimately be judged by independently validated materials and mechanisms, reliable transfer to unfamiliar conditions, and reductions in total discovery cost—not solely by candidate counts or benchmark accuracy.",
+    "model": "gpt-6.1-sol",
+    "service_tier": "ultrafast",
+    "generator": "openai"
+  },
+  "markdown_file": "2026.md",
+  "generated_at": "2027-01-02T08:55:02"
+}
